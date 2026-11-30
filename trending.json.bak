@@ -1,6 +1,15 @@
 {
   "movies": [
     {
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "date": "2026-11-03",
+      "score": 95,
+      "poster": "https://image.tmdb.org/t/p/w342/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
+      "tmdb_id": 1381071,
+      "imdb_id": "tt34384661"
+    },
+    {
       "title": "Hypotéza lásky",
       "year": 2026,
       "date": "2026-09-23",
@@ -8,6 +17,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/1T7oeObdTrIr2t2ZtpUxdXTC8Pt.jpg",
       "tmdb_id": 1032863,
       "imdb_id": "tt22526100"
+    },
+    {
+      "title": "Neskutečná máma",
+      "year": 2026,
+      "date": "2026-10-07",
+      "score": 91,
+      "poster": "https://image.tmdb.org/t/p/w342/wC63aSSosgURJpfDLadm4gbDpxd.jpg",
+      "tmdb_id": 1400837,
+      "imdb_id": "tt36586020"
     },
     {
       "title": "The Social Reckoning",
@@ -19,49 +37,22 @@
       "imdb_id": "tt37510326"
     },
     {
-      "title": "Já, Rocky",
+      "title": "Rolling Loud: Bez zábran",
       "year": 2026,
-      "date": "2026-11-06",
+      "date": "2026-10-02",
       "score": 87,
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "tmdb_id": 1286656,
-      "imdb_id": "tt11995650"
+      "poster": "https://image.tmdb.org/t/p/w342/8NMYWNLrwLuiNgRKfuWNhzBH9pO.jpg",
+      "tmdb_id": 1336166,
+      "imdb_id": "tt33184695"
     },
     {
-      "title": "Runner",
+      "title": "Divoký kůň Devítka",
       "year": 2026,
-      "date": "2026-09-07",
-      "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/yBKMAIj7clP42UkFejhGDBBoTpb.jpg",
-      "tmdb_id": 1377237,
-      "imdb_id": "tt31349844"
-    },
-    {
-      "title": "Resident Evil",
-      "year": 2026,
-      "date": "2026-09-16",
-      "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
-      "tmdb_id": 1423191,
-      "imdb_id": "tt35538033"
-    },
-    {
-      "title": "Psí Vánoce",
-      "year": 2026,
-      "date": "2026-11-04",
-      "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/wCBlcfbVPiK0mc13mgJDEoxRBHB.jpg",
-      "tmdb_id": 1570488,
-      "imdb_id": "tt38515310"
-    },
-    {
-      "title": "Ebenezer: Vánoční koleda",
-      "year": 2026,
-      "date": "2026-11-11",
-      "score": 83,
-      "poster": "https://image.tmdb.org/t/p/w342/wbTHJ5VzOjEq02PYHkLAL7yhhBn.jpg",
-      "tmdb_id": 1567605,
-      "imdb_id": "tt38773219"
+      "date": "2026-10-30",
+      "score": 82,
+      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "tmdb_id": 891621,
+      "imdb_id": "tt15799564"
     },
     {
       "title": "Další (ne)zdary Cliffa Boothe",
@@ -80,6 +71,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
       "tmdb_id": 1299329,
       "imdb_id": "tt32321285"
+    },
+    {
+      "title": "V srdci divočiny",
+      "year": 2026,
+      "date": "2026-09-19",
+      "score": 79,
+      "poster": "https://image.tmdb.org/t/p/w342/vIQY7fG0AzSCUhO8BIOusCdhjAz.jpg",
+      "tmdb_id": 1263337,
+      "imdb_id": "tt7526136"
     },
     {
       "title": "Šance závodit",
@@ -111,15 +111,6 @@
       "imdb_id": "tt44974627"
     },
     {
-      "title": "Tall Tales & Murder",
-      "year": 2026,
-      "date": "2026-09-27",
-      "score": 76,
-      "poster": "https://image.tmdb.org/t/p/w342/1fgKe9YOxRIkAicES7RVAscmgus.jpg",
-      "tmdb_id": 293116,
-      "imdb_id": "tt37187505"
-    },
-    {
       "title": "Akademie Minerva",
       "year": 2026,
       "date": "2026-09-22",
@@ -127,6 +118,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/cTTXRklz5tJWX6wrN3XrjHo34H1.jpg",
       "tmdb_id": 312557,
       "imdb_id": "tt28765828"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "year": 2026,
+      "date": "2026-09-06",
+      "score": 67,
+      "poster": "https://image.tmdb.org/t/p/w342/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+      "tmdb_id": 301626,
+      "imdb_id": "tt38128417"
     },
     {
       "title": "Skandál",
@@ -138,15 +138,6 @@
       "imdb_id": "tt36347588"
     },
     {
-      "title": "Poslední případ",
-      "year": 2026,
-      "date": "2026-09-25",
-      "score": 63,
-      "poster": "https://image.tmdb.org/t/p/w342/jVHx7Yxh41Xf1txD5AsX5MZ4E1e.jpg",
-      "tmdb_id": 290720,
-      "imdb_id": "tt36832679"
-    },
-    {
       "title": "Filter",
       "year": 2026,
       "date": "2026-09-02",
@@ -154,6 +145,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/3QFQKxdoCtZvtKAyuNg7o0XtbjZ.jpg",
       "tmdb_id": 312978,
       "imdb_id": "tt38267578"
+    },
+    {
+      "title": "Poslední případ",
+      "year": 2026,
+      "date": "2026-09-25",
+      "score": 63,
+      "poster": "https://image.tmdb.org/t/p/w342/jVHx7Yxh41Xf1txD5AsX5MZ4E1e.jpg",
+      "tmdb_id": 290720,
+      "imdb_id": "tt36832679"
     },
     {
       "title": "Čističi",
@@ -192,20 +192,20 @@
       "rawg_id": 994600
     },
     {
-      "title": "Servant of the Lake",
-      "year": 2026,
-      "date": "2026-08-13",
-      "score": 86,
-      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
-      "rawg_id": 1019497
-    },
-    {
       "title": "Star Wars Zero Company",
       "year": 2026,
       "date": "2026-08-27",
       "score": 86,
       "poster": "https://media.rawg.io/media/resize/640/-/games/dae/dae6fd03dd5edbf15b193f20bec3cd58.jpg",
       "rawg_id": 1002691
+    },
+    {
+      "title": "Servant of the Lake",
+      "year": 2026,
+      "date": "2026-08-13",
+      "score": 86,
+      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
+      "rawg_id": 1019497
     },
     {
       "title": "S.T.A.L.K.E.R. 2: Cost of Hope",
@@ -266,20 +266,19 @@
   ],
   "recentlyAdded": {
     "movie": {
-      "title": "Hrbáč, duch města Paříže",
-      "year": 2026,
-      "score": 72,
-      "backdrop": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "tmdb_id": 1480665,
-      "imdb_id": "tt37267166"
-    },
-    "show": {
-      "title": "Blade Runner 2099",
+      "title": "První hvězda",
       "year": 2026,
       "score": null,
-      "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "tmdb_id": 171802,
-      "imdb_id": "tt18224594"
+      "backdrop": "",
+      "tmdb_id": 1791792
+    },
+    "show": {
+      "title": "V pohotovosti",
+      "year": 2026,
+      "score": null,
+      "backdrop": "https://image.tmdb.org/t/p/w500/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "tmdb_id": 338930,
+      "imdb_id": "tt36951910"
     },
     "game": {
       "title": "Grand Theft Auto VI",
