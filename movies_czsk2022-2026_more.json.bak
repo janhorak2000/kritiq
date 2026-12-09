@@ -72404,5 +72404,82 @@
     },
     "actors": [],
     "reviews": []
+  },
+  {
+    "title": "Tři týdny pod mořem",
+    "tmdb_id": 1796982,
+    "imdb_id": "tt31014896",
+    "original_language": "cs",
+    "year": 2026,
+    "date": "2026-12-09",
+    "score": null,
+    "box": null,
+    "box_currency": null,
+    "country": "Česko",
+    "genre": "Drama",
+    "runtime": 162,
+    "poster": "https://image.tmdb.org/t/p/w342/qARIF5IPtyr2Xsc1RRQcCajjI8d.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/4KGX4X8Z0HuNMKo3WM38oglgfim.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 2525632,
+      "name": "Martin Kuba",
+      "image": ""
+    },
+    "composer": {
+      "id": 2282485,
+      "name": "Pjoni",
+      "image": ""
+    },
+    "writer": {
+      "id": 2525632,
+      "name": "Martin Kuba",
+      "image": ""
+    },
+    "actors": [
+      {
+        "id": 3006493,
+        "name": "Makar Tikhomirov",
+        "birthday": "1997-01-06",
+        "deathday": null,
+        "age": 29,
+        "image": "https://image.tmdb.org/t/p/w300/44aRLCBdyo4AWcqBCulBUu8ZU3J.jpg"
+      },
+      {
+        "id": 1308875,
+        "name": "Vytautas Kaniušonis",
+        "birthday": "1963-10-20",
+        "deathday": null,
+        "age": 63,
+        "image": "https://image.tmdb.org/t/p/w300/5rVxBzhmr3CWJk2kGa6ZZIjthGL.jpg"
+      },
+      {
+        "id": 1122543,
+        "name": "Tinatin Dalakishvili",
+        "birthday": "1991-03-02",
+        "deathday": null,
+        "age": 35,
+        "image": "https://image.tmdb.org/t/p/w300/ulnFxigewurjUXWEZLLgva47XH8.jpg"
+      },
+      {
+        "id": 137489,
+        "name": "Juhan Ulfsak",
+        "birthday": "1973-04-18",
+        "deathday": null,
+        "age": 53,
+        "image": "https://image.tmdb.org/t/p/w300/tZRQgyZg7kKVCAtyaUwJhCYpA32.jpg"
+      },
+      {
+        "id": 3134993,
+        "name": "Hannusya Yarmolenko",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/e83O03bSljTZHpXfmKQn2p0Jvws.jpg"
+      }
+    ],
+    "reviews": []
   }
 ]

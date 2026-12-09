@@ -2535,6 +2535,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1452168",
+        "type": "movie",
+        "title": "Behemot!",
+        "year": 2026,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
         "id": "mt1300968",
         "type": "movie",
         "title": "Hunger Games: Úsvit sklizně",
@@ -20769,23 +20780,23 @@
         ]
       },
       {
-        "id": "st94997",
-        "type": "show",
-        "title": "Rod Draka",
-        "year": 2022,
-        "score": 83,
-        "poster": "https://image.tmdb.org/t/p/w342/qT9apXmRW5SrHIb3a2mGlTQ3tBJ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st119845",
         "type": "show",
         "title": "Power Book IV: Force",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/yzL4Tqbw2JA9MCsHJWFC4xV1IYU.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st94997",
+        "type": "show",
+        "title": "Rod Draka",
+        "year": 2022,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/qT9apXmRW5SrHIb3a2mGlTQ3tBJ.jpg",
         "roles": [
           "actor"
         ]
@@ -31578,6 +31589,17 @@
         ]
       },
       {
+        "id": "st81723",
+        "type": "show",
+        "title": "Pozlacený věk",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st116799",
         "type": "show",
         "title": "Advokát",
@@ -31606,17 +31628,6 @@
         "year": 2022,
         "score": 83,
         "poster": "https://image.tmdb.org/t/p/w342/6B9hTge98t52bQofyvs1M370k7n.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st81723",
-        "type": "show",
-        "title": "Pozlacený věk",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
         "roles": [
           "actor"
         ]
@@ -220567,23 +220578,23 @@
         ]
       },
       {
-        "id": "st250923",
-        "type": "show",
-        "title": "Tohle nikdo nechce",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/cvGpkCyUFvweJmQ2e2B6SUMvPMJ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st226174",
         "type": "show",
         "title": "Matlock",
         "year": 2024,
         "score": 75,
         "poster": "https://image.tmdb.org/t/p/w342/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st250923",
+        "type": "show",
+        "title": "Tohle nikdo nechce",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/cvGpkCyUFvweJmQ2e2B6SUMvPMJ.jpg",
         "roles": [
           "actor"
         ]
@@ -261942,6 +261953,37 @@
       }
     ]
   },
+  "p2050903": {
+    "name": "Ariane Naziri",
+    "img": "/jFct4q79Rg242btvof0042aUcDN.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt966488",
+        "type": "movie",
+        "title": "Není co ztratit",
+        "year": 2023,
+        "score": 65,
+        "poster": "https://image.tmdb.org/t/p/w342/cOaqlu0R6QSzNF9zG1nMplOP4yd.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p126888": {
     "name": "Scoop Wasserstein",
     "img": "/sgDuj2URbfMHEaKxVY2pUMFqljv.jpg",
@@ -266647,22 +266689,22 @@
       }
     ]
   },
-  "p3060219": {
-    "name": "Petro Zhyrun",
-    "img": null,
+  "p2818891": {
+    "name": "Sam H. Freeman",
+    "img": "/s5OVEDGVA6Wkg8nO8hX5sfLYNEB.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt815029",
+        "id": "mt976581",
         "type": "movie",
-        "title": "Dovbuš",
+        "title": "Femme",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
         "roles": [
-          "actor"
+          "director"
         ]
       }
     ]
@@ -267753,37 +267795,6 @@
         "year": 2023,
         "score": 78,
         "poster": "https://image.tmdb.org/t/p/w342/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2050903": {
-    "name": "Ariane Naziri",
-    "img": "/jFct4q79Rg242btvof0042aUcDN.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt966488",
-        "type": "movie",
-        "title": "Není co ztratit",
-        "year": 2023,
-        "score": 65,
-        "poster": "https://image.tmdb.org/t/p/w342/cOaqlu0R6QSzNF9zG1nMplOP4yd.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt889699",
-        "type": "movie",
-        "title": "Svatý pavouk",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
         "roles": [
           "actor"
         ]
@@ -275652,37 +275663,6 @@
       }
     ]
   },
-  "p4596908": {
-    "name": "Osian Morgan",
-    "img": "/zmXYOcd2BsAdITcpJ2SdWgANYoY.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st262262",
-        "type": "show",
-        "title": "Under Salt Marsh",
-        "year": 2026,
-        "score": 63,
-        "poster": "https://image.tmdb.org/t/p/w342/dZQUJiG2scf8APdnMnMilB8A9GS.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1242454",
-        "type": "movie",
-        "title": "Mr. Burton",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/muqpAjCaMSmswtITLfubqxz4bks.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3473918": {
     "name": "Mark Taqqaugaq",
     "img": null,
@@ -275697,6 +275677,26 @@
         "year": 2025,
         "score": 71,
         "poster": "https://image.tmdb.org/t/p/w342/kbaIzwmL4L9U4B8DRUmA5wsL1Yh.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6261835": {
+    "name": "Marina Lipnickaja",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1257406",
+        "type": "movie",
+        "title": "Dva prokurátoři",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/cicxxhkJcW1XAFjqL4wZhjbfVJF.jpg",
         "roles": [
           "actor"
         ]
@@ -326555,22 +326555,22 @@
       }
     ]
   },
-  "p2818891": {
-    "name": "Sam H. Freeman",
-    "img": "/s5OVEDGVA6Wkg8nO8hX5sfLYNEB.jpg",
+  "p3060219": {
+    "name": "Petro Zhyrun",
+    "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt976581",
+        "id": "mt815029",
         "type": "movie",
-        "title": "Femme",
+        "title": "Dovbuš",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
         "roles": [
-          "director"
+          "actor"
         ]
       }
     ]
@@ -327020,20 +327020,31 @@
       }
     ]
   },
-  "p6261835": {
-    "name": "Marina Lipnickaja",
-    "img": null,
+  "p4596908": {
+    "name": "Osian Morgan",
+    "img": "/zmXYOcd2BsAdITcpJ2SdWgANYoY.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt1257406",
+        "id": "st262262",
+        "type": "show",
+        "title": "Under Salt Marsh",
+        "year": 2026,
+        "score": 63,
+        "poster": "https://image.tmdb.org/t/p/w342/dZQUJiG2scf8APdnMnMilB8A9GS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1242454",
         "type": "movie",
-        "title": "Dva prokurátoři",
+        "title": "Mr. Burton",
         "year": 2025,
         "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/cicxxhkJcW1XAFjqL4wZhjbfVJF.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/muqpAjCaMSmswtITLfubqxz4bks.jpg",
         "roles": [
           "actor"
         ]
@@ -371293,42 +371304,20 @@
       }
     ]
   },
-  "p3195937": {
-    "name": "Tasuku Kaito",
-    "img": "/eDtru6RxBnCtuYtU2mIXidKekJv.jpg",
-    "birthday": "1997-09-15",
+  "p5060459": {
+    "name": "Dylan Kiedman",
+    "img": "/uAlCFjK4je8W0amgUKKPkFBZxG8.jpg",
+    "birthday": null,
     "deathday": null,
-    "age": 29,
+    "age": null,
     "works": [
       {
-        "id": "st287591",
+        "id": "st139397",
         "type": "show",
-        "title": "うるわしの宵の月",
-        "year": 2026,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/3061lEeTTSb5NtX0ASXnRSO7Mo5.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st240411",
-        "type": "show",
-        "title": "Dandadan",
-        "year": 2024,
-        "score": 83,
-        "poster": "https://image.tmdb.org/t/p/w342/dse3OM0apuA6HZt4gznRMmUirM3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st131041",
-        "type": "show",
-        "title": "Blue Lock",
+        "title": "Svět podle nás",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
         "roles": [
           "actor"
         ]
@@ -374949,20 +374938,20 @@
       }
     ]
   },
-  "p3733090": {
-    "name": "Anosh McAdam",
-    "img": null,
+  "p5144939": {
+    "name": "Masato Koike",
+    "img": "/nhzDrLnA3mstD8VsoLwopR4EH5d.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st250923",
+        "id": "st236994",
         "type": "show",
-        "title": "Tohle nikdo nechce",
+        "title": "ドラゴンボールDAIMA",
         "year": 2024,
         "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/cvGpkCyUFvweJmQ2e2B6SUMvPMJ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
         "roles": [
           "actor"
         ]
@@ -376108,6 +376097,26 @@
       }
     ]
   },
+  "p3040925": {
+    "name": "Matias De La Flor",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st241609",
+        "type": "show",
+        "title": "Sousedská tajemství",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p4291526": {
     "name": "Louis Anthoni Soriano",
     "img": "/lMAvDufXmVLbMtudziZTxR0rWvD.jpg",
@@ -376849,6 +376858,48 @@
         "year": 2020,
         "score": 85,
         "poster": "https://image.tmdb.org/t/p/w342/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3195937": {
+    "name": "Tasuku Kaito",
+    "img": "/eDtru6RxBnCtuYtU2mIXidKekJv.jpg",
+    "birthday": "1997-09-15",
+    "deathday": null,
+    "age": 29,
+    "works": [
+      {
+        "id": "st287591",
+        "type": "show",
+        "title": "うるわしの宵の月",
+        "year": 2026,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/3061lEeTTSb5NtX0ASXnRSO7Mo5.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st240411",
+        "type": "show",
+        "title": "Dandadan",
+        "year": 2024,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dse3OM0apuA6HZt4gznRMmUirM3.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st131041",
+        "type": "show",
+        "title": "Blue Lock",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
         "roles": [
           "actor"
         ]
@@ -378473,26 +378524,6 @@
       }
     ]
   },
-  "p5060459": {
-    "name": "Dylan Kiedman",
-    "img": "/uAlCFjK4je8W0amgUKKPkFBZxG8.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st139397",
-        "type": "show",
-        "title": "Svět podle nás",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1190736": {
     "name": "Junko Goda",
     "img": "/cMs2JIuI52WD1Lei2OfZbpHDq3G.jpg",
@@ -378646,20 +378677,20 @@
       }
     ]
   },
-  "p5144939": {
-    "name": "Masato Koike",
-    "img": "/nhzDrLnA3mstD8VsoLwopR4EH5d.jpg",
+  "p3733090": {
+    "name": "Anosh McAdam",
+    "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st236994",
+        "id": "st250923",
         "type": "show",
-        "title": "ドラゴンボールDAIMA",
+        "title": "Tohle nikdo nechce",
         "year": 2024,
         "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/cvGpkCyUFvweJmQ2e2B6SUMvPMJ.jpg",
         "roles": [
           "actor"
         ]
@@ -378820,26 +378851,6 @@
         "year": 2025,
         "score": 77,
         "poster": "https://image.tmdb.org/t/p/w342/bNPVb2Sv4N3CO7l6AdfjxNkMTfN.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3040925": {
-    "name": "Matias De La Flor",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st241609",
-        "type": "show",
-        "title": "Sousedská tajemství",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
         "roles": [
           "actor"
         ]

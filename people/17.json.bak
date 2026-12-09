@@ -19847,23 +19847,23 @@
     "age": 59,
     "works": [
       {
-        "id": "mt1242454",
-        "type": "movie",
-        "title": "Mr. Burton",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/muqpAjCaMSmswtITLfubqxz4bks.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "mt975615",
         "type": "movie",
         "title": "Words of War",
         "year": 2025,
         "score": 61,
         "poster": "https://image.tmdb.org/t/p/w342/fszN3PSB40FYsFzkHvNZrXLes0M.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1242454",
+        "type": "movie",
+        "title": "Mr. Burton",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/muqpAjCaMSmswtITLfubqxz4bks.jpg",
         "roles": [
           "actor"
         ]
@@ -136479,23 +136479,23 @@
         ]
       },
       {
-        "id": "st128095",
-        "type": "show",
-        "title": "Ve jménu nebes",
-        "year": 2022,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/rcbslMYgxuGyTIsxd64tixqQ9XE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st81723",
         "type": "show",
         "title": "Pozlacený věk",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st128095",
+        "type": "show",
+        "title": "Ve jménu nebes",
+        "year": 2022,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/rcbslMYgxuGyTIsxd64tixqQ9XE.jpg",
         "roles": [
           "actor"
         ]
@@ -288158,37 +288158,6 @@
       }
     ]
   },
-  "p3390756": {
-    "name": "Grímur Hlynsson",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1258509",
-        "type": "movie",
-        "title": "Co nám zbylo z lásky",
-        "year": 2025,
-        "score": 68,
-        "poster": "https://image.tmdb.org/t/p/w342/j2m7Vqy3kmhH94BZg6fLl9pmOcN.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt928747",
-        "type": "movie",
-        "title": "Hnízdečko",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/7yOuTddGIINNwL7fciq2naTrpzs.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p557778": {
     "name": "Liana Blackburn",
     "img": null,
@@ -294021,6 +293990,99 @@
       }
     ]
   },
+  "p1906186": {
+    "name": "Adriano Tardiolo",
+    "img": "/dBZlZ3QDPaNmhhjhO5gwHmet2KE.jpg",
+    "birthday": "1998-01-01",
+    "deathday": null,
+    "age": 28,
+    "works": [
+      {
+        "id": "mt837335",
+        "type": "movie",
+        "title": "Chiméra",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt481432",
+        "type": "movie",
+        "title": "Šťastný Lazzaro",
+        "year": 2018,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/b4XwXDuMtUCFECdrkkn5Zk29bNq.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5225908": {
+    "name": "Mary Clare Mitchell",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt928480",
+        "type": "movie",
+        "title": "Monster Summer",
+        "year": 2024,
+        "score": 57,
+        "poster": "https://image.tmdb.org/t/p/w342/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt555285",
+        "type": "movie",
+        "title": "To jsem já, Margaret!",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt846961",
+        "type": "movie",
+        "title": "One True Loves",
+        "year": 2023,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/6MF3JvIZkluUijw9rvDKNqPT8kC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2219081": {
+    "name": "Ryan Walker-Edwards",
+    "img": "/1e6f2EoZJ6NYesmdQ0C5DlbdRAo.jpg",
+    "birthday": "1994-12-01",
+    "deathday": null,
+    "age": 31,
+    "works": [
+      {
+        "id": "mt976581",
+        "type": "movie",
+        "title": "Femme",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p234125": {
     "name": "Eero Ritala",
     "img": "/2Xsm8y75440lTDqIeuRcCrq1jgq.jpg",
@@ -296942,48 +297004,6 @@
         "year": 2023,
         "score": 55,
         "poster": "https://image.tmdb.org/t/p/w342/6MF3JvIZkluUijw9rvDKNqPT8kC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5225908": {
-    "name": "Mary Clare Mitchell",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt928480",
-        "type": "movie",
-        "title": "Monster Summer",
-        "year": 2024,
-        "score": 57,
-        "poster": "https://image.tmdb.org/t/p/w342/zD2UZkh0DwbDEMuOKIR7jgwgulZ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt846961",
-        "type": "movie",
-        "title": "One True Loves",
-        "year": 2023,
-        "score": 55,
-        "poster": "https://image.tmdb.org/t/p/w342/6MF3JvIZkluUijw9rvDKNqPT8kC.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt555285",
-        "type": "movie",
-        "title": "To jsem já, Margaret!",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
         "roles": [
           "actor"
         ]
@@ -304502,6 +304522,26 @@
       }
     ]
   },
+  "p6261833": {
+    "name": "Laimonis Grincevics",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1257406",
+        "type": "movie",
+        "title": "Dva prokurátoři",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/cicxxhkJcW1XAFjqL4wZhjbfVJF.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1949152": {
     "name": "Mike Holt",
     "img": "/nVYqfMfDKggT7wiAAI5lXPu9kn5.jpg",
@@ -304746,6 +304786,37 @@
         "year": 2025,
         "score": 68,
         "poster": "https://image.tmdb.org/t/p/w342/jZJ7KHymYEB7j455CieCirYW2Y5.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3390756": {
+    "name": "Grímur Hlynsson",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1258509",
+        "type": "movie",
+        "title": "Co nám zbylo z lásky",
+        "year": 2025,
+        "score": 68,
+        "poster": "https://image.tmdb.org/t/p/w342/j2m7Vqy3kmhH94BZg6fLl9pmOcN.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt928747",
+        "type": "movie",
+        "title": "Hnízdečko",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/7yOuTddGIINNwL7fciq2naTrpzs.jpg",
         "roles": [
           "actor"
         ]
@@ -307377,42 +307448,20 @@
       }
     ]
   },
-  "p1529491": {
-    "name": "Rachel Hroncich",
+  "p6364848": {
+    "name": "Francesca Baker",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt1204680",
+        "id": "mt1329016",
         "type": "movie",
-        "title": "Kojot vrací úder",
+        "title": "Tony",
         "year": 2026,
         "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/fFjf76Ngjf8BXCDsGPhIqpZUAkY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt83869",
-        "type": "movie",
-        "title": "Naši a já",
-        "year": 2013,
-        "score": 58,
-        "poster": "https://image.tmdb.org/t/p/w342/izoKkDJCbYhIkrPzpCcwrqg2K90.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt41402",
-        "type": "movie",
-        "title": "Ať vejde ten pravý",
-        "year": 2010,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/rgNb9nwPKwV45c5PTvFqFmpzGt0.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/gkcJYUSaJPYzAN7f5NsxcLmi95S.jpg",
         "roles": [
           "actor"
         ]
@@ -314889,37 +314938,6 @@
         "year": 2018,
         "score": 75,
         "poster": "https://image.tmdb.org/t/p/w342/snIsqVPmlu4LPjvToHpDotxa7Eh.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1906186": {
-    "name": "Adriano Tardiolo",
-    "img": "/dBZlZ3QDPaNmhhjhO5gwHmet2KE.jpg",
-    "birthday": "1998-01-01",
-    "deathday": null,
-    "age": 28,
-    "works": [
-      {
-        "id": "mt837335",
-        "type": "movie",
-        "title": "Chiméra",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt481432",
-        "type": "movie",
-        "title": "Šťastný Lazzaro",
-        "year": 2018,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/b4XwXDuMtUCFECdrkkn5Zk29bNq.jpg",
         "roles": [
           "actor"
         ]
@@ -330706,6 +330724,48 @@
         "year": 2013,
         "score": 58,
         "poster": "https://image.tmdb.org/t/p/w342/wH9k8A3RBZ8Pjjq4J1CZSXAnCKJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1529491": {
+    "name": "Rachel Hroncich",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1204680",
+        "type": "movie",
+        "title": "Kojot vrací úder",
+        "year": 2026,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/fFjf76Ngjf8BXCDsGPhIqpZUAkY.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt83869",
+        "type": "movie",
+        "title": "Naši a já",
+        "year": 2013,
+        "score": 58,
+        "poster": "https://image.tmdb.org/t/p/w342/izoKkDJCbYhIkrPzpCcwrqg2K90.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt41402",
+        "type": "movie",
+        "title": "Ať vejde ten pravý",
+        "year": 2010,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/rgNb9nwPKwV45c5PTvFqFmpzGt0.jpg",
         "roles": [
           "actor"
         ]
@@ -360563,26 +360623,6 @@
       }
     ]
   },
-  "p2219081": {
-    "name": "Ryan Walker-Edwards",
-    "img": "/1e6f2EoZJ6NYesmdQ0C5DlbdRAo.jpg",
-    "birthday": "1994-12-01",
-    "deathday": null,
-    "age": 31,
-    "works": [
-      {
-        "id": "mt976581",
-        "type": "movie",
-        "title": "Femme",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p5069818": {
     "name": "Kifah Adara",
     "img": null,
@@ -361262,26 +361302,6 @@
       }
     ]
   },
-  "p6261833": {
-    "name": "Laimonis Grincevics",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1257406",
-        "type": "movie",
-        "title": "Dva prokurátoři",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/cicxxhkJcW1XAFjqL4wZhjbfVJF.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p128558": {
     "name": "Courtney Scheuerman",
     "img": "/9Zq5X8jKDSAEbrhZIDgo6hO4T8F.jpg",
@@ -361449,26 +361469,6 @@
         "year": 2026,
         "score": 78,
         "poster": "https://image.tmdb.org/t/p/w342/51VDtNQFuD2I86hrT4ekytg9Dq3.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6364848": {
-    "name": "Francesca Baker",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1329016",
-        "type": "movie",
-        "title": "Tony",
-        "year": 2026,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/gkcJYUSaJPYzAN7f5NsxcLmi95S.jpg",
         "roles": [
           "actor"
         ]
@@ -410519,106 +410519,164 @@
       }
     ]
   },
-  "p3380867": {
-    "name": "James Keene",
-    "img": null,
+  "p4032804": {
+    "name": "Emilie Kouatchou",
+    "img": "/orUduCmqZEuRTYdirzJOf01yHUS.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st155537",
+        "id": "st81723",
         "type": "show",
-        "title": "Volavka",
+        "title": "Pozlacený věk",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/waW5NMQmpd3Pox7lHGjXZt14Xrp.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st107113",
+        "type": "show",
+        "title": "Jen vraždy v budově",
+        "year": 2021,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/mMiPuUbxePDAZlLRELniVGyHeGu.jpg",
         "roles": [
           "actor"
         ]
       }
     ]
   },
-  "p4012905": {
-    "name": "Kim Ryeo-eun",
-    "img": "/tpOgsIcM4eDvPQ4dBu7JqJzMITQ.jpg",
-    "birthday": null,
+  "p3055916": {
+    "name": "Stephen Carlile",
+    "img": "/xUHtNgpbWECeE5gkOjxzHMxReZ0.jpg",
+    "birthday": "1978-04-19",
     "deathday": null,
-    "age": null,
+    "age": 48,
     "works": [
       {
-        "id": "st215720",
+        "id": "st81723",
         "type": "show",
-        "title": "Královna slz",
-        "year": 2024,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/3x8GHyMTMsuXVX8pZ1OhUUHgOBx.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st154825",
-        "type": "show",
-        "title": "Obchodní návrh",
+        "title": "Pozlacený věk",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/lOa1IUp3AFVo6h9b17KA20r4E5s.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "st99480",
+        "id": "st100350",
         "type": "show",
-        "title": "Dobrej detektiv",
-        "year": 2020,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/51iYzWkefsyFv6aEirPuzUScXxY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st96102",
-        "type": "show",
-        "title": "Nemocniční playlist",
-        "year": 2020,
-        "score": 87,
-        "poster": "https://image.tmdb.org/t/p/w342/zy0FJYPsKkfOrZG5r5lFtTIx1up.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st64840",
-        "type": "show",
-        "title": "Signál",
-        "year": 2016,
-        "score": 84,
-        "poster": "https://image.tmdb.org/t/p/w342/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+        "title": "Girls5eva",
+        "year": 2021,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/1RplQ2ooky3kONomTNhsptZxqAV.jpg",
         "roles": [
           "actor"
         ]
       }
     ]
   },
-  "p3055927": {
-    "name": "Tetsuaki Watanabe",
+  "p4180314": {
+    "name": "Kwon Do-ha",
+    "img": "/lL0vw001LpEXB6ziJwZJcTC7TPA.jpg",
+    "birthday": "1988-09-29",
+    "deathday": null,
+    "age": 37,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6075405": {
+    "name": "Kim Dong-su",
+    "img": "/jTZY5kI6TWOQ0C2AbtiRmZBjw8d.jpg",
+    "birthday": "1970-06-05",
+    "deathday": null,
+    "age": 56,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1928087": {
+    "name": "Do Ki-seok",
+    "img": "/en1w368AFJu7kxmP6Z0gGXTVT30.jpg",
+    "birthday": "1974-09-16",
+    "deathday": null,
+    "age": 52,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5060479": {
+    "name": "Erica Acevedo",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st131041",
+        "id": "st139397",
         "type": "show",
-        "title": "Blue Lock",
+        "title": "Svět podle nás",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
         "roles": [
-          "director"
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p202885": {
+    "name": "Henry Barrial",
+    "img": "/ct9Cq2D1VmTtDhHbSpNK001qReo.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st139397",
+        "type": "show",
+        "title": "Svět podle nás",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
+        "roles": [
+          "actor"
         ]
       }
     ]
@@ -418840,164 +418898,106 @@
       }
     ]
   },
-  "p4032804": {
-    "name": "Emilie Kouatchou",
-    "img": "/orUduCmqZEuRTYdirzJOf01yHUS.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st81723",
-        "type": "show",
-        "title": "Pozlacený věk",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st107113",
-        "type": "show",
-        "title": "Jen vraždy v budově",
-        "year": 2021,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/mMiPuUbxePDAZlLRELniVGyHeGu.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3055916": {
-    "name": "Stephen Carlile",
-    "img": "/xUHtNgpbWECeE5gkOjxzHMxReZ0.jpg",
-    "birthday": "1978-04-19",
-    "deathday": null,
-    "age": 48,
-    "works": [
-      {
-        "id": "st81723",
-        "type": "show",
-        "title": "Pozlacený věk",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st100350",
-        "type": "show",
-        "title": "Girls5eva",
-        "year": 2021,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/1RplQ2ooky3kONomTNhsptZxqAV.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4180314": {
-    "name": "Kwon Do-ha",
-    "img": "/lL0vw001LpEXB6ziJwZJcTC7TPA.jpg",
-    "birthday": "1988-09-29",
-    "deathday": null,
-    "age": 37,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6075405": {
-    "name": "Kim Dong-su",
-    "img": "/jTZY5kI6TWOQ0C2AbtiRmZBjw8d.jpg",
-    "birthday": "1970-06-05",
-    "deathday": null,
-    "age": 56,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1928087": {
-    "name": "Do Ki-seok",
-    "img": "/en1w368AFJu7kxmP6Z0gGXTVT30.jpg",
-    "birthday": "1974-09-16",
-    "deathday": null,
-    "age": 52,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5060479": {
-    "name": "Erica Acevedo",
+  "p3380867": {
+    "name": "James Keene",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st139397",
+        "id": "st155537",
         "type": "show",
-        "title": "Svět podle nás",
+        "title": "Volavka",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/waW5NMQmpd3Pox7lHGjXZt14Xrp.jpg",
         "roles": [
           "actor"
         ]
       }
     ]
   },
-  "p202885": {
-    "name": "Henry Barrial",
-    "img": "/ct9Cq2D1VmTtDhHbSpNK001qReo.jpg",
+  "p4012905": {
+    "name": "Kim Ryeo-eun",
+    "img": "/tpOgsIcM4eDvPQ4dBu7JqJzMITQ.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "st139397",
+        "id": "st215720",
         "type": "show",
-        "title": "Svět podle nás",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/bh7OXB05LgElZDMOoxFNSJL9o4h.jpg",
+        "title": "Královna slz",
+        "year": 2024,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/3x8GHyMTMsuXVX8pZ1OhUUHgOBx.jpg",
         "roles": [
           "actor"
+        ]
+      },
+      {
+        "id": "st154825",
+        "type": "show",
+        "title": "Obchodní návrh",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/lOa1IUp3AFVo6h9b17KA20r4E5s.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st99480",
+        "type": "show",
+        "title": "Dobrej detektiv",
+        "year": 2020,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/51iYzWkefsyFv6aEirPuzUScXxY.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st96102",
+        "type": "show",
+        "title": "Nemocniční playlist",
+        "year": 2020,
+        "score": 87,
+        "poster": "https://image.tmdb.org/t/p/w342/zy0FJYPsKkfOrZG5r5lFtTIx1up.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st64840",
+        "type": "show",
+        "title": "Signál",
+        "year": 2016,
+        "score": 84,
+        "poster": "https://image.tmdb.org/t/p/w342/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3055927": {
+    "name": "Tetsuaki Watanabe",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st131041",
+        "type": "show",
+        "title": "Blue Lock",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
+        "roles": [
+          "director"
         ]
       }
     ]

@@ -822553,6 +822553,75 @@
     "reviews": []
   },
   {
+    "title": "Bight",
+    "tmdb_id": 1351772,
+    "imdb_id": "tt33320124",
+    "original_language": "en",
+    "year": 2026,
+    "date": "2026-01-28",
+    "score": 49,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Drama",
+    "runtime": 93,
+    "poster": "https://image.tmdb.org/t/p/w342/jaUEZi2kKNDfgeVQttsIRveH9y0.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 144288,
+      "name": "Maiara Walsh",
+      "image": "https://image.tmdb.org/t/p/w300/iVWJl7hthoGMl8TqJhl0IOv25Mv.jpg"
+    },
+    "composer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "writer": {
+      "id": 144288,
+      "name": "Maiara Walsh",
+      "image": "https://image.tmdb.org/t/p/w300/iVWJl7hthoGMl8TqJhl0IOv25Mv.jpg"
+    },
+    "actors": [
+      {
+        "id": 144288,
+        "name": "Maiara Walsh",
+        "birthday": "1988-02-18",
+        "deathday": null,
+        "age": 38,
+        "image": "https://image.tmdb.org/t/p/w300/iVWJl7hthoGMl8TqJhl0IOv25Mv.jpg"
+      },
+      {
+        "id": 207509,
+        "name": "Mark Hapka",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/a7ST5UIS6oNfFfuZQBPmGBjhMEE.jpg"
+      },
+      {
+        "id": 1924458,
+        "name": "Cameron Cowperthwaite",
+        "birthday": "1992-06-25",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/uT8SXIWieodbiVxjzSavuVr5rM1.jpg"
+      },
+      {
+        "id": 238609,
+        "name": "Maya Stojan",
+        "birthday": "1986-06-28",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/peqvjTecu9GHD6PVGJfMyK0UL6u.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
     "title": "Scary Movie",
     "tmdb_id": 1273221,
     "imdb_id": "tt32093575",
