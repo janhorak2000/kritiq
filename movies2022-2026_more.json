@@ -758217,6 +758217,227 @@
     "reviews": []
   },
   {
+    "title": "Bídníci",
+    "tmdb_id": 1241803,
+    "imdb_id": "tt35518109",
+    "original_language": "fr",
+    "year": 2026,
+    "date": "2026-10-14",
+    "score": 70,
+    "box": null,
+    "box_currency": null,
+    "country": "Francie",
+    "genre": "Historický",
+    "runtime": 178,
+    "poster": "https://image.tmdb.org/t/p/w342/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 77008,
+      "name": "Fred Cavayé",
+      "image": "https://image.tmdb.org/t/p/w300/pVOiQRUiE84lt6irEjPPTPFxz7.jpg"
+    },
+    "composer": {
+      "id": 109523,
+      "name": "Christophe Julien",
+      "image": "https://image.tmdb.org/t/p/w300/6j5rmaK92i6VVB7Ue6MhYcNCJHr.jpg"
+    },
+    "writer": {
+      "id": 77008,
+      "name": "Fred Cavayé",
+      "image": "https://image.tmdb.org/t/p/w300/pVOiQRUiE84lt6irEjPPTPFxz7.jpg"
+    },
+    "actors": [
+      {
+        "id": 5443,
+        "name": "Vincent Lindon",
+        "birthday": "1959-07-15",
+        "deathday": null,
+        "age": 67,
+        "image": "https://image.tmdb.org/t/p/w300/tjRKMKfsIH7MrqtN7cMPIZubSXa.jpg"
+      },
+      {
+        "id": 81051,
+        "name": "Tahar Rahim",
+        "birthday": "1981-07-04",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/r1SJ9nkG9q4JbPHbtcvcVxmRcHw.jpg"
+      },
+      {
+        "id": 1348474,
+        "name": "Camille Cottin",
+        "birthday": "1978-12-01",
+        "deathday": null,
+        "age": 48,
+        "image": "https://image.tmdb.org/t/p/w300/ArBIA46esEk1qMlSwoVPR1SxPvc.jpg"
+      },
+      {
+        "id": 1159954,
+        "name": "Benjamin Lavernhe",
+        "birthday": "1984-08-14",
+        "deathday": null,
+        "age": 42,
+        "image": "https://image.tmdb.org/t/p/w300/e0wFxLvNHS0XmdRKpMeIytDFZmO.jpg"
+      },
+      {
+        "id": 1385600,
+        "name": "Noémie Merlant",
+        "birthday": "1988-11-27",
+        "deathday": null,
+        "age": 38,
+        "image": "https://image.tmdb.org/t/p/w300/l9ECDc9GGIESuKuT5zxIJknAD33.jpg"
+      },
+      {
+        "id": 125839,
+        "name": "Vassili Schneider",
+        "birthday": "1999-01-09",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/z2kYjGGgDi0YzMO4OvoWbClgmr4.jpg"
+      },
+      {
+        "id": 1367720,
+        "name": "Megan Northam",
+        "birthday": "1995-01-01",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/docdyrz3Jph8jYNH1hWY8659UkF.jpg"
+      },
+      {
+        "id": 1793110,
+        "name": "Marie Colomb",
+        "birthday": "1995-01-01",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/yALH4PtvI9IrgAabjq9OLehW6Bw.jpg"
+      },
+      {
+        "id": 2447101,
+        "name": "Louis Peres",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/otfeN9M56LsCG60MDrMlLGcYgmr.jpg"
+      },
+      {
+        "id": 9005,
+        "name": "Frédéric Pierrot",
+        "birthday": "1960-09-17",
+        "deathday": null,
+        "age": 66,
+        "image": "https://image.tmdb.org/t/p/w300/rMC51zZ11vrpP4Hu0R23tvcSrOk.jpg"
+      },
+      {
+        "id": 3343573,
+        "name": "Léonard Signoret",
+        "birthday": "2011-02-11",
+        "deathday": null,
+        "age": 15,
+        "image": "https://image.tmdb.org/t/p/w300/eoeXOmt75CqWt5f7M78ztmDNXYH.jpg"
+      },
+      {
+        "id": 120571,
+        "name": "Myriam Boyer",
+        "birthday": "1948-05-23",
+        "deathday": null,
+        "age": 78,
+        "image": "https://image.tmdb.org/t/p/w300/rxVlSO2z2BvTqLf9kwZZI8HtBVM.jpg"
+      },
+      {
+        "id": 2661126,
+        "name": "Joaquim Fossi",
+        "birthday": "1998-08-12",
+        "deathday": null,
+        "age": 28,
+        "image": "https://image.tmdb.org/t/p/w300/kINxTGEhLRu0A5WJxacSrSwb92p.jpg"
+      },
+      {
+        "id": 1679669,
+        "name": "Jean Chevalier",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/909AnOWaAYiT6WZRtbW91tAt5hE.jpg"
+      },
+      {
+        "id": 3936734,
+        "name": "Juliette Gasquet",
+        "birthday": "2006-08-18",
+        "deathday": null,
+        "age": 20,
+        "image": "https://image.tmdb.org/t/p/w300/eoNHYcLKFl1ao3gCsGNEPX8tVkW.jpg"
+      },
+      {
+        "id": 35077,
+        "name": "Didier Flamand",
+        "birthday": "1947-03-12",
+        "deathday": null,
+        "age": 79,
+        "image": ""
+      },
+      {
+        "id": 5007624,
+        "name": "Giulia Sagner",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/kNLvkD0Pd0gjMxe3XyV35Iy1KGb.jpg"
+      },
+      {
+        "id": 6128139,
+        "name": "Ninon Veys",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/wmh8fx4UtLoez39dfzGk8gK5Uc8.jpg"
+      },
+      {
+        "id": 1572626,
+        "name": "Maryne Bertieaux",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/gGOuXL3KMahHFw4sGd5PhMFbKw9.jpg"
+      },
+      {
+        "id": 5695204,
+        "name": "Ryan Fartout",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1203205,
+        "name": "Giorgia Sinicorni",
+        "birthday": "1983-11-26",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/9WUwennFaUBbnXrTHRcY7pX7qJD.jpg"
+      },
+      {
+        "id": 1607019,
+        "name": "Vincent Colombe",
+        "birthday": "1972-07-14",
+        "deathday": null,
+        "age": 54,
+        "image": "https://image.tmdb.org/t/p/w300/gX6p0VVA8PDmh9R1svg0ssky9za.jpg"
+      },
+      {
+        "id": 5789510,
+        "name": "Agostino Bruzzone",
+        "birthday": "1986-09-05",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/9wSGFvcN6UkCz4z2kRRSfgjzux0.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
     "title": "By Any Means",
     "tmdb_id": 1380417,
     "imdb_id": "tt34379051",

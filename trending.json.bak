@@ -1,6 +1,15 @@
 {
   "movies": [
     {
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "date": "2026-11-03",
+      "score": 95,
+      "poster": "https://image.tmdb.org/t/p/w342/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
+      "tmdb_id": 1381071,
+      "imdb_id": "tt34384661"
+    },
+    {
       "title": "Hypotéza lásky",
       "year": 2026,
       "date": "2026-09-23",
@@ -10,31 +19,13 @@
       "imdb_id": "tt22526100"
     },
     {
-      "title": "Frequency of Fear",
-      "year": 2026,
-      "date": "2026-11-05",
-      "score": 92,
-      "poster": "https://image.tmdb.org/t/p/w342/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
-      "tmdb_id": 1570467,
-      "imdb_id": "tt38789002"
-    },
-    {
-      "title": "Ghost Soldier",
-      "year": 2026,
-      "date": "2026-11-06",
-      "score": 90,
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "tmdb_id": 1562642,
-      "imdb_id": "tt38686316"
-    },
-    {
-      "title": "The Social Reckoning",
+      "title": "Neskutečná máma",
       "year": 2026,
       "date": "2026-10-07",
-      "score": 89,
-      "poster": "https://image.tmdb.org/t/p/w342/nZ8cQbjAQHRuSqwxvuYhOfxyhfW.jpg",
-      "tmdb_id": 1281331,
-      "imdb_id": "tt37510326"
+      "score": 91,
+      "poster": "https://image.tmdb.org/t/p/w342/wC63aSSosgURJpfDLadm4gbDpxd.jpg",
+      "tmdb_id": 1400837,
+      "imdb_id": "tt36586020"
     },
     {
       "title": "Rolling Loud: Bez zábran",
@@ -46,22 +37,22 @@
       "imdb_id": "tt33184695"
     },
     {
-      "title": "Psí Vánoce",
+      "title": "Resident Evil",
       "year": 2026,
-      "date": "2026-11-04",
+      "date": "2026-09-16",
       "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/wCBlcfbVPiK0mc13mgJDEoxRBHB.jpg",
-      "tmdb_id": 1570488,
-      "imdb_id": "tt38515310"
+      "poster": "https://image.tmdb.org/t/p/w342/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg",
+      "tmdb_id": 1423191,
+      "imdb_id": "tt35538033"
     },
     {
-      "title": "Divoký kůň Devítka",
+      "title": "The Fix",
       "year": 2026,
-      "date": "2026-10-30",
+      "date": "2026-09-10",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "tmdb_id": 891621,
-      "imdb_id": "tt15799564"
+      "poster": "https://image.tmdb.org/t/p/w342/yopXjun3ICFfJci2ukcEzceZjUs.jpg",
+      "tmdb_id": 1228834,
+      "imdb_id": "tt9601292"
     },
     {
       "title": "The Stunt Driver",
@@ -82,24 +73,33 @@
       "imdb_id": "tt24818230"
     },
     {
-      "title": "Clayface",
+      "title": "Elsinore",
       "year": 2026,
-      "date": "2026-10-19",
+      "date": "2026-11-20",
       "score": 80,
-      "poster": "https://image.tmdb.org/t/p/w342/5jCpQnWPikggmQZoDp1eAi6BI6w.jpg",
-      "tmdb_id": 1400940,
-      "imdb_id": "tt34890576"
+      "poster": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "tmdb_id": 1599230,
+      "imdb_id": "tt37363222"
+    },
+    {
+      "title": "V srdci divočiny",
+      "year": 2026,
+      "date": "2026-09-19",
+      "score": 79,
+      "poster": "https://image.tmdb.org/t/p/w342/vIQY7fG0AzSCUhO8BIOusCdhjAz.jpg",
+      "tmdb_id": 1263337,
+      "imdb_id": "tt7526136"
     }
   ],
   "shows": [
     {
-      "title": "포핸즈",
+      "title": "Rytíř Sedmi království",
       "year": 2026,
-      "date": "2026-08-29",
-      "score": 87,
-      "poster": "https://image.tmdb.org/t/p/w342/sdvxrJMzACBUG87YS1YYKmRzTN8.jpg",
-      "tmdb_id": 305644,
-      "imdb_id": "tt39368345"
+      "date": "2026-01-18",
+      "score": 86,
+      "poster": "https://image.tmdb.org/t/p/w342/49HuUcsWajw6Ca3zc3xLARvm5Xm.jpg",
+      "tmdb_id": 224372,
+      "imdb_id": "tt27497448"
     },
     {
       "title": "모두가 자신의 무가치함과 싸우고 있다",
@@ -120,49 +120,49 @@
       "imdb_id": "tt34809853"
     },
     {
-      "title": "スーパーの裏でヤニ吸うふたり",
+      "title": "Jedna ze sester Bennetových",
       "year": 2026,
-      "date": "2026-07-09",
+      "date": "2026-03-15",
       "score": 83,
-      "poster": "https://image.tmdb.org/t/p/w342/v8BEP2T5OvZvbLREIxSYWaPW3yR.jpg",
-      "tmdb_id": 296286,
-      "imdb_id": "tt37614297"
+      "poster": "https://image.tmdb.org/t/p/w342/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
+      "tmdb_id": 273866,
+      "imdb_id": "tt37022512"
     },
     {
-      "title": "Ranč Duttonových",
+      "title": "正反対な君と僕",
       "year": 2026,
-      "date": "2026-05-15",
+      "date": "2026-01-11",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/szh9GIeSy3WLYAP5YsTgGpDto0B.jpg",
-      "tmdb_id": 299167,
-      "imdb_id": "tt34991493"
+      "poster": "https://image.tmdb.org/t/p/w342/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg",
+      "tmdb_id": 278043,
+      "imdb_id": "tt36034547"
     },
     {
-      "title": "Small Prophets",
+      "title": "Tip Toe",
       "year": 2026,
-      "date": "2026-02-09",
+      "date": "2026-05-31",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/dwa5S9efdYhnxMBjUtRdrmlHT5e.jpg",
-      "tmdb_id": 312693,
-      "imdb_id": "tt38504111"
+      "poster": "https://image.tmdb.org/t/p/w342/nhOm2TM9iarJmsSMBkX0hHqA58j.jpg",
+      "tmdb_id": 286617,
+      "imdb_id": "tt35768911"
     },
     {
-      "title": "Svědectví",
+      "title": "Poloviční chlap",
       "year": 2026,
-      "date": "2026-04-08",
-      "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/2rznVGGn4vaMScIBDumMVzalhcA.jpg",
-      "tmdb_id": 287527,
-      "imdb_id": "tt10970762"
+      "date": "2026-04-28",
+      "score": 80,
+      "poster": "https://image.tmdb.org/t/p/w342/gEB5aqQBbOKdk8ZqPvNcS8ezUI5.jpg",
+      "tmdb_id": 257994,
+      "imdb_id": "tt32767294"
     },
     {
-      "title": "Druhá světová válka s Tomem Hanksem",
+      "title": "The Vampire Lestat",
       "year": 2026,
-      "date": "2026-05-25",
-      "score": 81,
-      "poster": "https://image.tmdb.org/t/p/w342/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
-      "tmdb_id": 316992,
-      "imdb_id": "tt40385200"
+      "date": "2026-06-07",
+      "score": 80,
+      "poster": "https://image.tmdb.org/t/p/w342/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+      "tmdb_id": 323411,
+      "imdb_id": "tt43717420"
     },
     {
       "title": "ガンバレ！中村くん！！",
@@ -185,20 +185,20 @@
   ],
   "games": [
     {
-      "title": "Servant of the Lake",
-      "year": 2026,
-      "date": "2026-08-13",
-      "score": 86,
-      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
-      "rawg_id": 1019497
-    },
-    {
       "title": "Star Wars Zero Company",
       "year": 2026,
       "date": "2026-08-27",
       "score": 86,
       "poster": "https://media.rawg.io/media/resize/640/-/games/dae/dae6fd03dd5edbf15b193f20bec3cd58.jpg",
       "rawg_id": 1002691
+    },
+    {
+      "title": "Servant of the Lake",
+      "year": 2026,
+      "date": "2026-08-13",
+      "score": 86,
+      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
+      "rawg_id": 1019497
     },
     {
       "title": "Onimusha: Way Of The Sword",
@@ -209,20 +209,20 @@
       "rawg_id": 994600
     },
     {
+      "title": "S.T.A.L.K.E.R. 2: Cost of Hope",
+      "year": 2026,
+      "date": "2026-08-20",
+      "score": 85,
+      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/dfd/dfd84af21deeef2b53d2781023e484bc.jpg",
+      "rawg_id": 1018108
+    },
+    {
       "title": "Mortal Shell II",
       "year": 2026,
       "date": "2026-08-20",
       "score": 84,
       "poster": "https://media.rawg.io/media/resize/640/-/games/c86/c8696c763ec825c6e4d49efbf2635a26.jpg",
       "rawg_id": 1004515
-    },
-    {
-      "title": "The Blood Of Dawnwalker",
-      "year": 2026,
-      "date": "2026-09-03",
-      "score": 83,
-      "poster": "https://media.rawg.io/media/resize/640/-/games/319/319d18680fd0233e0ff724f234c97d17.jpg",
-      "rawg_id": 996046
     },
     {
       "title": "Resonance: A Plague Tale Legacy",
@@ -267,12 +267,12 @@
   ],
   "recentlyAdded": {
     "movie": {
-      "title": "Galeristka",
+      "title": "Tři týdny pod mořem",
       "year": 2026,
-      "score": 45,
-      "backdrop": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
-      "tmdb_id": 1379537,
-      "imdb_id": "tt34382912"
+      "score": null,
+      "backdrop": "https://image.tmdb.org/t/p/w500/4KGX4X8Z0HuNMKo3WM38oglgfim.jpg",
+      "tmdb_id": 1796982,
+      "imdb_id": "tt31014896"
     },
     "show": {
       "title": "Anežka",
