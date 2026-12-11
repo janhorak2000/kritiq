@@ -102561,23 +102561,23 @@
     "age": 51,
     "works": [
       {
-        "id": "st231280",
-        "type": "show",
-        "title": "Hodný hoch",
-        "year": 2025,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/cARQJDG8E2wY854UjVQPtFsjuvE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st227191",
         "type": "show",
         "title": "Devět Hádanek",
         "year": 2025,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/3odibmWnSpFf0fwA1KT1SO3yVfX.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st231280",
+        "type": "show",
+        "title": "Hodný hoch",
+        "year": 2025,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/cARQJDG8E2wY854UjVQPtFsjuvE.jpg",
         "roles": [
           "actor"
         ]
@@ -121835,17 +121835,6 @@
         ]
       },
       {
-        "id": "st203085",
-        "type": "show",
-        "title": "Star Wars: Příběhy rytířů Jedi",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
         "id": "st128904",
         "type": "show",
         "title": "Dark Winds",
@@ -121863,6 +121852,17 @@
         "year": 2022,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/eYzbGcYnOUlvj2fa76pTgIXogd7.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "st203085",
+        "type": "show",
+        "title": "Star Wars: Příběhy rytířů Jedi",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
         "roles": [
           "composer"
         ]
@@ -145100,23 +145100,23 @@
         ]
       },
       {
-        "id": "st131041",
-        "type": "show",
-        "title": "Blue Lock",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st119495",
         "type": "show",
         "title": "陰の実力者になりたくて！",
         "year": 2022,
         "score": 77,
         "poster": "https://image.tmdb.org/t/p/w342/r3IHw82QFkLmggTG9QpBFpYArVM.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st131041",
+        "type": "show",
+        "title": "Blue Lock",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
         "roles": [
           "actor"
         ]
@@ -184794,23 +184794,23 @@
     "age": 50,
     "works": [
       {
-        "id": "st203085",
-        "type": "show",
-        "title": "Star Wars: Příběhy rytířů Jedi",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st135934",
         "type": "show",
         "title": "Legenda jménem Vox Machina",
         "year": 2022,
         "score": 84,
         "poster": "https://image.tmdb.org/t/p/w342/4i668rjrqbTacNs7tIYl9HfvGJJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st203085",
+        "type": "show",
+        "title": "Star Wars: Příběhy rytířů Jedi",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
         "roles": [
           "actor"
         ]
@@ -418423,17 +418423,6 @@
         ]
       },
       {
-        "id": "st241259",
-        "type": "show",
-        "title": "Sobík",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/e0I3aUxQiDvjClyxa4ZfuhitbQp.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st219971",
         "type": "show",
         "title": "The Agency",
@@ -418462,6 +418451,17 @@
         "year": 2024,
         "score": 43,
         "poster": "https://image.tmdb.org/t/p/w342/ppjz87pHQ3n8UMaX6a27MuSfoLE.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st241259",
+        "type": "show",
+        "title": "Sobík",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/e0I3aUxQiDvjClyxa4ZfuhitbQp.jpg",
         "roles": [
           "actor"
         ]
@@ -503624,6 +503624,68 @@
       }
     ]
   },
+  "p5032432": {
+    "name": "Valentina Kamenova",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1408207",
+        "type": "movie",
+        "title": "Zero A.D.: The Birth of Christ",
+        "year": 2026,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1380415",
+        "type": "movie",
+        "title": "Poslední večeře",
+        "year": 2025,
+        "score": 51,
+        "poster": "https://image.tmdb.org/t/p/w342/iUvHaP2JvZ0AprnGB9dYeCEUnHA.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5107628": {
+    "name": "Mayssae El Halla",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1408207",
+        "type": "movie",
+        "title": "Zero A.D.: The Birth of Christ",
+        "year": 2026,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1380415",
+        "type": "movie",
+        "title": "Poslední večeře",
+        "year": 2025,
+        "score": 51,
+        "poster": "https://image.tmdb.org/t/p/w342/iUvHaP2JvZ0AprnGB9dYeCEUnHA.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p3064279": {
     "name": "Kevin Saunders",
     "img": "/57eDnVs1Uj4ovYmCEqVi3tKuurB.jpg",
@@ -537051,23 +537113,23 @@
         ]
       },
       {
-        "id": "st197067",
-        "type": "show",
-        "title": "Výjimečná právnička U Jong-u",
-        "year": 2022,
-        "score": 85,
-        "poster": "https://image.tmdb.org/t/p/w342/yv57TccCkgdy3St7rspBPKROeRK.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st153496",
         "type": "show",
         "title": "Reborn Rich",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/lRtxdLhnmaKYc65WfMHPrE4TuuI.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st197067",
+        "type": "show",
+        "title": "Výjimečná právnička U Jong-u",
+        "year": 2022,
+        "score": 85,
+        "poster": "https://image.tmdb.org/t/p/w342/yv57TccCkgdy3St7rspBPKROeRK.jpg",
         "roles": [
           "actor"
         ]
@@ -553989,6 +554051,17 @@
     "age": 56,
     "works": [
       {
+        "id": "st209110",
+        "type": "show",
+        "title": "Cena přiznání",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st246473",
         "type": "show",
         "title": "Made in Korea",
@@ -554006,17 +554079,6 @@
         "year": 2025,
         "score": 90,
         "poster": "https://image.tmdb.org/t/p/w342/koMkV9qm0PEZHDmX5dRpBpMH1FY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st209110",
-        "type": "show",
-        "title": "Cena přiznání",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
         "roles": [
           "actor"
         ]
@@ -554066,6 +554128,17 @@
         ]
       },
       {
+        "id": "st153496",
+        "type": "show",
+        "title": "Reborn Rich",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/lRtxdLhnmaKYc65WfMHPrE4TuuI.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st155231",
         "type": "show",
         "title": "Pouto: Láska, jídlo a vraždy",
@@ -554083,17 +554156,6 @@
         "year": 2022,
         "score": 64,
         "poster": "https://image.tmdb.org/t/p/w342/4oh6P9jF9KoBq6Xw7dukjUQiPGJ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st153496",
-        "type": "show",
-        "title": "Reborn Rich",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/lRtxdLhnmaKYc65WfMHPrE4TuuI.jpg",
         "roles": [
           "actor"
         ]
@@ -624804,23 +624866,23 @@
         ]
       },
       {
-        "id": "st136699",
-        "type": "show",
-        "title": "Zásek",
-        "year": 2022,
-        "score": 65,
-        "poster": "https://image.tmdb.org/t/p/w342/9tKVQXrbzytCzXeCSAE9p2m8Pbx.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st211261",
         "type": "show",
         "title": "Specialisté Prvního Zásahu",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st136699",
+        "type": "show",
+        "title": "Zásek",
+        "year": 2022,
+        "score": 65,
+        "poster": "https://image.tmdb.org/t/p/w342/9tKVQXrbzytCzXeCSAE9p2m8Pbx.jpg",
         "roles": [
           "actor"
         ]
@@ -630208,49 +630270,9 @@
       }
     ]
   },
-  "p5032432": {
-    "name": "Valentina Kamenova",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1380415",
-        "type": "movie",
-        "title": "Poslední večeře",
-        "year": 2025,
-        "score": 51,
-        "poster": "https://image.tmdb.org/t/p/w342/iUvHaP2JvZ0AprnGB9dYeCEUnHA.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p4476228": {
     "name": "Salma Sairi",
     "img": "/7wD8eRIWenebV2plGOhui8WYcCE.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1380415",
-        "type": "movie",
-        "title": "Poslední večeře",
-        "year": 2025,
-        "score": 51,
-        "poster": "https://image.tmdb.org/t/p/w342/iUvHaP2JvZ0AprnGB9dYeCEUnHA.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5107628": {
-    "name": "Mayssae El Halla",
-    "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
@@ -639220,6 +639242,17 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st292696",
+        "type": "show",
+        "title": "The First Jasmine",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/pRPDAGXmoUnWlRj34BHQ1Gt05ai.jpg",
         "roles": [
           "actor"
         ]
@@ -783760,37 +783793,6 @@
       }
     ]
   },
-  "p3279626": {
-    "name": "Haruna Mikawa",
-    "img": "/nsrFjmDDzo4FDMhxyvuVk4mPEH3.jpg",
-    "birthday": "1998-02-23",
-    "deathday": null,
-    "age": 28,
-    "works": [
-      {
-        "id": "st127532",
-        "type": "show",
-        "title": "俺だけレベルアップな件",
-        "year": 2024,
-        "score": 85,
-        "poster": "https://image.tmdb.org/t/p/w342/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st131041",
-        "type": "show",
-        "title": "Blue Lock",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3533803": {
     "name": "Rosaria Mokkhavesa",
     "img": null,
@@ -783925,6 +783927,154 @@
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/yzL4Tqbw2JA9MCsHJWFC4xV1IYU.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1123505": {
+    "name": "Kim Jung-nan",
+    "img": "/guaDtVcObvkRj2Jmku4kGw1HOVD.jpg",
+    "birthday": "1971-07-16",
+    "deathday": null,
+    "age": 55,
+    "works": [
+      {
+        "id": "st215720",
+        "type": "show",
+        "title": "Královna slz",
+        "year": 2024,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/3x8GHyMTMsuXVX8pZ1OhUUHgOBx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st201019",
+        "type": "show",
+        "title": "Tale of the Nine-Tailed 1938",
+        "year": 2023,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/gho6kNdp5C9yB40a05sKZ9fMNBz.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st153496",
+        "type": "show",
+        "title": "Reborn Rich",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/lRtxdLhnmaKYc65WfMHPrE4TuuI.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st117378",
+        "type": "show",
+        "title": "Mouse",
+        "year": 2021,
+        "score": 86,
+        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st108291",
+        "type": "show",
+        "title": "Snowdrop",
+        "year": 2021,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/eJkd9O0VNzPFtjmkb9vEdPwxW23.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st108284",
+        "type": "show",
+        "title": "Tale of the Nine Tailed",
+        "year": 2020,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/toZBZ9XS9U3Xle13ZobiUf5vpGB.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st94796",
+        "type": "show",
+        "title": "Láska padá z nebe",
+        "year": 2019,
+        "score": 87,
+        "poster": "https://image.tmdb.org/t/p/w342/mvy18bPg93JNLwTQHHP2ZjPYP0A.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st87187",
+        "type": "show",
+        "title": "Doctor Prisoner",
+        "year": 2019,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/67FLhynveUGytuBetOQANZRmNKQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st84327",
+        "type": "show",
+        "title": "SKY Castle",
+        "year": 2018,
+        "score": 84,
+        "poster": "https://image.tmdb.org/t/p/w342/zpH8PTBJiKsJIzjSL9d3gJ3kAEM.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1771405": {
+    "name": "Shin Kyung-soo",
+    "img": "/x9x76pNxuhZ6cXsPHVD9k2iR1x4.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "director"
+        ]
+      }
+    ]
+  },
+  "p4196344": {
+    "name": "Kim Hae-ri",
+    "img": "/nStjIDCAhKTdHGrmN1jlXpoMjJI.jpg",
+    "birthday": "1996-07-12",
+    "deathday": null,
+    "age": 30,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
         "roles": [
           "actor"
         ]
@@ -798309,23 +798459,23 @@
     "age": 46,
     "works": [
       {
-        "id": "st259486",
-        "type": "show",
-        "title": "Gwi-gong",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/kjp97iwFZ2iAG2AVPsgQeVsUMHK.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st224819",
         "type": "show",
         "title": "Drahý Hongnangu",
         "year": 2025,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/bmWzKsD5iRUBR9uvOzuTMM6EYn1.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st259486",
+        "type": "show",
+        "title": "Gwi-gong",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/kjp97iwFZ2iAG2AVPsgQeVsUMHK.jpg",
         "roles": [
           "actor"
         ]
@@ -798519,119 +798669,6 @@
         "year": 2024,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/nieddhYsoTt8QPKAv9ozhCRFC5G.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2784956": {
-    "name": "Han So-eun",
-    "img": "/bUSbP6JslXHPeiZJPAxCczdCxWs.jpg",
-    "birthday": "1993-07-08",
-    "deathday": null,
-    "age": 33,
-    "works": [
-      {
-        "id": "st259486",
-        "type": "show",
-        "title": "Gwi-gong",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/kjp97iwFZ2iAG2AVPsgQeVsUMHK.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st99654",
-        "type": "show",
-        "title": "18 Again",
-        "year": 2020,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/djWxHGEz6RCGf68mmJxf4igj4n6.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st99491",
-        "type": "show",
-        "title": "Tajemný pop-up bar",
-        "year": 2020,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/4xjtsQgxLkVKfkig5p6MoVoz6PH.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2156944": {
-    "name": "Elan Zafir",
-    "img": "/qT6hKuh8T5Ph9RbCUb7cjEW8YXg.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st241609",
-        "type": "show",
-        "title": "Sousedská tajemství",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st3471",
-        "type": "show",
-        "title": "Vlkodlak Tommy",
-        "year": 1999,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/vc6kIm1FUNIgF85um9GUh94cdOv.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3127716": {
-    "name": "Rachel Nichols",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st241609",
-        "type": "show",
-        "title": "Sousedská tajemství",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3030476": {
-    "name": "Brian Myers Cooper",
-    "img": "/flBqr36W5ZZexSoDvxKuRcG01CS.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st241609",
-        "type": "show",
-        "title": "Sousedská tajemství",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
         "roles": [
           "actor"
         ]
@@ -801340,6 +801377,46 @@
       }
     ]
   },
+  "p6059887": {
+    "name": "Lucien Guo",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st255661",
+        "type": "show",
+        "title": "Mladý Sherlock",
+        "year": 2026,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/7qHP3oZh9sZGM4bRw88iABg3SwN.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4297467": {
+    "name": "Edward Cartwright",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st255661",
+        "type": "show",
+        "title": "Mladý Sherlock",
+        "year": 2026,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/7qHP3oZh9sZGM4bRw88iABg3SwN.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p3152752": {
     "name": "James Lontayao",
     "img": "/8yEDrC6Y1k9EVrHk01wpRRQVmkQ.jpg",
@@ -803248,6 +803325,26 @@
         "poster": "https://image.tmdb.org/t/p/w342/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
         "roles": [
           "director"
+        ]
+      }
+    ]
+  },
+  "p6549915": {
+    "name": "Sun Yuxuan",
+    "img": "/8Sx5MeBhJt8nntxQKDsq2TCty9m.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st274660",
+        "type": "show",
+        "title": "Melodie lásky",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
+        "roles": [
+          "actor"
         ]
       }
     ]
@@ -807369,6 +807466,37 @@
       }
     ]
   },
+  "p2156944": {
+    "name": "Elan Zafir",
+    "img": "/qT6hKuh8T5Ph9RbCUb7cjEW8YXg.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st241609",
+        "type": "show",
+        "title": "Sousedská tajemství",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st3471",
+        "type": "show",
+        "title": "Vlkodlak Tommy",
+        "year": 1999,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/vc6kIm1FUNIgF85um9GUh94cdOv.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1221427": {
     "name": "Youto Kazama",
     "img": "/iPv6Ip2EOfCDogjnvSF1LyC5hUI.jpg",
@@ -810185,114 +810313,6 @@
       }
     ]
   },
-  "p1123505": {
-    "name": "Kim Jung-nan",
-    "img": "/guaDtVcObvkRj2Jmku4kGw1HOVD.jpg",
-    "birthday": "1971-07-16",
-    "deathday": null,
-    "age": 55,
-    "works": [
-      {
-        "id": "st215720",
-        "type": "show",
-        "title": "Královna slz",
-        "year": 2024,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/3x8GHyMTMsuXVX8pZ1OhUUHgOBx.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st201019",
-        "type": "show",
-        "title": "Tale of the Nine-Tailed 1938",
-        "year": 2023,
-        "score": 88,
-        "poster": "https://image.tmdb.org/t/p/w342/gho6kNdp5C9yB40a05sKZ9fMNBz.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st153496",
-        "type": "show",
-        "title": "Reborn Rich",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/lRtxdLhnmaKYc65WfMHPrE4TuuI.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st117378",
-        "type": "show",
-        "title": "Mouse",
-        "year": 2021,
-        "score": 86,
-        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st108291",
-        "type": "show",
-        "title": "Snowdrop",
-        "year": 2021,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/eJkd9O0VNzPFtjmkb9vEdPwxW23.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st108284",
-        "type": "show",
-        "title": "Tale of the Nine Tailed",
-        "year": 2020,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/toZBZ9XS9U3Xle13ZobiUf5vpGB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st94796",
-        "type": "show",
-        "title": "Láska padá z nebe",
-        "year": 2019,
-        "score": 87,
-        "poster": "https://image.tmdb.org/t/p/w342/mvy18bPg93JNLwTQHHP2ZjPYP0A.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st87187",
-        "type": "show",
-        "title": "Doctor Prisoner",
-        "year": 2019,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/67FLhynveUGytuBetOQANZRmNKQ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st84327",
-        "type": "show",
-        "title": "SKY Castle",
-        "year": 2018,
-        "score": 84,
-        "poster": "https://image.tmdb.org/t/p/w342/zpH8PTBJiKsJIzjSL9d3gJ3kAEM.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p544790": {
     "name": "Hu Ke",
     "img": "/3LMCJlrifOO1Me47sjeQ3xAu22o.jpg",
@@ -811801,6 +811821,48 @@
         "year": 2020,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/2tTMci6Hq99gkagpYe19RulNXRr.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2784956": {
+    "name": "Han So-eun",
+    "img": "/bUSbP6JslXHPeiZJPAxCczdCxWs.jpg",
+    "birthday": "1993-07-08",
+    "deathday": null,
+    "age": 33,
+    "works": [
+      {
+        "id": "st259486",
+        "type": "show",
+        "title": "Gwi-gong",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/kjp97iwFZ2iAG2AVPsgQeVsUMHK.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st99654",
+        "type": "show",
+        "title": "18 Again",
+        "year": 2020,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/djWxHGEz6RCGf68mmJxf4igj4n6.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st99491",
+        "type": "show",
+        "title": "Tajemný pop-up bar",
+        "year": 2020,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/4xjtsQgxLkVKfkig5p6MoVoz6PH.jpg",
         "roles": [
           "actor"
         ]
@@ -828064,40 +828126,31 @@
       }
     ]
   },
-  "p1771405": {
-    "name": "Shin Kyung-soo",
-    "img": "/x9x76pNxuhZ6cXsPHVD9k2iR1x4.jpg",
-    "birthday": null,
+  "p3279626": {
+    "name": "Haruna Mikawa",
+    "img": "/nsrFjmDDzo4FDMhxyvuVk4mPEH3.jpg",
+    "birthday": "1998-02-23",
     "deathday": null,
-    "age": null,
+    "age": 28,
     "works": [
       {
-        "id": "st211261",
+        "id": "st127532",
         "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "title": "俺だけレベルアップな件",
+        "year": 2024,
+        "score": 85,
+        "poster": "https://image.tmdb.org/t/p/w342/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg",
         "roles": [
-          "director"
+          "actor"
         ]
-      }
-    ]
-  },
-  "p4196344": {
-    "name": "Kim Hae-ri",
-    "img": "/nStjIDCAhKTdHGrmN1jlXpoMjJI.jpg",
-    "birthday": "1996-07-12",
-    "deathday": null,
-    "age": 30,
-    "works": [
+      },
       {
-        "id": "st211261",
+        "id": "st131041",
         "type": "show",
-        "title": "Specialisté Prvního Zásahu",
+        "title": "Blue Lock",
         "year": 2022,
         "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
         "roles": [
           "actor"
         ]
@@ -830168,6 +830221,46 @@
       }
     ]
   },
+  "p3127716": {
+    "name": "Rachel Nichols",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st241609",
+        "type": "show",
+        "title": "Sousedská tajemství",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3030476": {
+    "name": "Brian Myers Cooper",
+    "img": "/flBqr36W5ZZexSoDvxKuRcG01CS.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st241609",
+        "type": "show",
+        "title": "Sousedská tajemství",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1258618": {
     "name": "Ye Zuxin",
     "img": "/qOuDI8KauaPnNcbFsnqxKmQnYeX.jpg",
@@ -830428,6 +830521,26 @@
       }
     ]
   },
+  "p5233985": {
+    "name": "Liu Qing",
+    "img": "/5r6iBJs41epMLGMcDk2LI1HGIHO.jpg",
+    "birthday": "1996-04-18",
+    "deathday": null,
+    "age": 30,
+    "works": [
+      {
+        "id": "st292696",
+        "type": "show",
+        "title": "The First Jasmine",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/pRPDAGXmoUnWlRj34BHQ1Gt05ai.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p6416804": {
     "name": "Cairo Cash Lee",
     "img": "/7zUYY8CwUAauGlaivzUabPHM5Zq.jpg",
@@ -830602,46 +830715,6 @@
         "year": 2026,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/1fgKe9YOxRIkAicES7RVAscmgus.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6059887": {
-    "name": "Lucien Guo",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st255661",
-        "type": "show",
-        "title": "Mladý Sherlock",
-        "year": 2026,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/7qHP3oZh9sZGM4bRw88iABg3SwN.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4297467": {
-    "name": "Edward Cartwright",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st255661",
-        "type": "show",
-        "title": "Mladý Sherlock",
-        "year": 2026,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/7qHP3oZh9sZGM4bRw88iABg3SwN.jpg",
         "roles": [
           "actor"
         ]

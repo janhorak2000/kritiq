@@ -130715,6 +130715,17 @@
     "age": null,
     "works": [
       {
+        "id": "st270596",
+        "type": "show",
+        "title": "Vražda JonBenét Ramseyové",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+        "roles": [
+          "director"
+        ]
+      },
+      {
         "id": "st139064",
         "type": "show",
         "title": "Skandál po britsku",
@@ -223823,23 +223834,23 @@
         ]
       },
       {
-        "id": "st259710",
-        "type": "show",
-        "title": "Královna podvodnic",
-        "year": 2025,
-        "score": 63,
-        "poster": "https://image.tmdb.org/t/p/w342/ccY3OWkCS7ClA3QFB4zNKn3jgkB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st227191",
         "type": "show",
         "title": "Devět Hádanek",
         "year": 2025,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/3odibmWnSpFf0fwA1KT1SO3yVfX.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st259710",
+        "type": "show",
+        "title": "Královna podvodnic",
+        "year": 2025,
+        "score": 63,
+        "poster": "https://image.tmdb.org/t/p/w342/ccY3OWkCS7ClA3QFB4zNKn3jgkB.jpg",
         "roles": [
           "actor"
         ]
@@ -260298,6 +260309,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1408207",
+        "type": "movie",
+        "title": "Zero A.D.: The Birth of Christ",
+        "year": 2026,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1193128",
         "type": "movie",
         "title": "Byl jsem cizincem",
@@ -294392,59 +294414,6 @@
       }
     ]
   },
-  "p1718361": {
-    "name": "Kelsey Leos Montoya",
-    "img": "/oPafmakrQzxesLSdnSeLf5SJHov.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1204680",
-        "type": "movie",
-        "title": "Kojot vrací úder",
-        "year": 2026,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/fFjf76Ngjf8BXCDsGPhIqpZUAkY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1514364",
-        "type": "movie",
-        "title": "Kill Me Again",
-        "year": 2025,
-        "score": 57,
-        "poster": "https://image.tmdb.org/t/p/w342/tPUC1q4zfxxoAPvz9ssF5QQ0sYk.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt397278",
-        "type": "movie",
-        "title": "Fender Bender",
-        "year": 2016,
-        "score": 49,
-        "poster": "https://image.tmdb.org/t/p/w342/92VjZqSkaUDpXvrAiMZRGIxBFLU.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt241848",
-        "type": "movie",
-        "title": "The Guest",
-        "year": 2014,
-        "score": 67,
-        "poster": "https://image.tmdb.org/t/p/w342/gvlEFHu9FuYLmBZwsARTtuNIiDO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p80922": {
     "name": "Sune Mangs",
     "img": "/32P3B00I331Ba9vFhpk2Gk8Jpp2.jpg",
@@ -324680,6 +324649,59 @@
         "year": 2014,
         "score": 67,
         "poster": "https://image.tmdb.org/t/p/w342/gSr79jDrR073FmLjIrZWar1lFD2.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1718361": {
+    "name": "Kelsey Leos Montoya",
+    "img": "/oPafmakrQzxesLSdnSeLf5SJHov.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1204680",
+        "type": "movie",
+        "title": "Kojot vrací úder",
+        "year": 2026,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/fFjf76Ngjf8BXCDsGPhIqpZUAkY.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1514364",
+        "type": "movie",
+        "title": "Kill Me Again",
+        "year": 2025,
+        "score": 57,
+        "poster": "https://image.tmdb.org/t/p/w342/tPUC1q4zfxxoAPvz9ssF5QQ0sYk.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt397278",
+        "type": "movie",
+        "title": "Fender Bender",
+        "year": 2016,
+        "score": 49,
+        "poster": "https://image.tmdb.org/t/p/w342/92VjZqSkaUDpXvrAiMZRGIxBFLU.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt241848",
+        "type": "movie",
+        "title": "The Guest",
+        "year": 2014,
+        "score": 67,
+        "poster": "https://image.tmdb.org/t/p/w342/gvlEFHu9FuYLmBZwsARTtuNIiDO.jpg",
         "roles": [
           "actor"
         ]
@@ -419734,26 +419756,6 @@
       }
     ]
   },
-  "p3055927": {
-    "name": "Tetsuaki Watanabe",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st131041",
-        "type": "show",
-        "title": "Blue Lock",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
-        "roles": [
-          "director"
-        ]
-      }
-    ]
-  },
   "p4032804": {
     "name": "Emilie Kouatchou",
     "img": "/orUduCmqZEuRTYdirzJOf01yHUS.jpg",
@@ -419810,6 +419812,66 @@
         "year": 2021,
         "score": 73,
         "poster": "https://image.tmdb.org/t/p/w342/1RplQ2ooky3kONomTNhsptZxqAV.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4180314": {
+    "name": "Kwon Do-ha",
+    "img": "/lL0vw001LpEXB6ziJwZJcTC7TPA.jpg",
+    "birthday": "1988-09-29",
+    "deathday": null,
+    "age": 37,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6075405": {
+    "name": "Kim Dong-su",
+    "img": "/jTZY5kI6TWOQ0C2AbtiRmZBjw8d.jpg",
+    "birthday": "1970-06-05",
+    "deathday": null,
+    "age": 56,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1928087": {
+    "name": "Do Ki-seok",
+    "img": "/en1w368AFJu7kxmP6Z0gGXTVT30.jpg",
+    "birthday": "1974-09-16",
+    "deathday": null,
+    "age": 52,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
         "roles": [
           "actor"
         ]
@@ -433224,66 +433286,6 @@
       }
     ]
   },
-  "p4180314": {
-    "name": "Kwon Do-ha",
-    "img": "/lL0vw001LpEXB6ziJwZJcTC7TPA.jpg",
-    "birthday": "1988-09-29",
-    "deathday": null,
-    "age": 37,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6075405": {
-    "name": "Kim Dong-su",
-    "img": "/jTZY5kI6TWOQ0C2AbtiRmZBjw8d.jpg",
-    "birthday": "1970-06-05",
-    "deathday": null,
-    "age": 56,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1928087": {
-    "name": "Do Ki-seok",
-    "img": "/en1w368AFJu7kxmP6Z0gGXTVT30.jpg",
-    "birthday": "1974-09-16",
-    "deathday": null,
-    "age": 52,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p5060479": {
     "name": "Erica Acevedo",
     "img": null,
@@ -433340,6 +433342,26 @@
         "poster": "https://image.tmdb.org/t/p/w342/waW5NMQmpd3Pox7lHGjXZt14Xrp.jpg",
         "roles": [
           "actor"
+        ]
+      }
+    ]
+  },
+  "p3055927": {
+    "name": "Tetsuaki Watanabe",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st131041",
+        "type": "show",
+        "title": "Blue Lock",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
+        "roles": [
+          "director"
         ]
       }
     ]
@@ -434329,6 +434351,46 @@
         "year": 2026,
         "score": 80,
         "poster": "https://image.tmdb.org/t/p/w342/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5196901": {
+    "name": "Li Hongquan",
+    "img": "/7NLfQVCY6MQfNk1dexxYRFnj7KJ.jpg",
+    "birthday": "1968-06-29",
+    "deathday": null,
+    "age": 58,
+    "works": [
+      {
+        "id": "st292696",
+        "type": "show",
+        "title": "The First Jasmine",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/pRPDAGXmoUnWlRj34BHQ1Gt05ai.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2582938": {
+    "name": "Yuan Hangming",
+    "img": "/xeX2V74QjZOAjhZPtFFnqdMHeBH.jpg",
+    "birthday": "1988-11-09",
+    "deathday": null,
+    "age": 38,
+    "works": [
+      {
+        "id": "st292696",
+        "type": "show",
+        "title": "The First Jasmine",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/pRPDAGXmoUnWlRj34BHQ1Gt05ai.jpg",
         "roles": [
           "actor"
         ]

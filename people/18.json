@@ -16580,23 +16580,23 @@
         ]
       },
       {
-        "id": "st203085",
-        "type": "show",
-        "title": "Star Wars: Příběhy rytířů Jedi",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st92830",
         "type": "show",
         "title": "Obi-Wan Kenobi",
         "year": 2022,
         "score": 70,
         "poster": "https://image.tmdb.org/t/p/w342/xleD0VJzltw6lr4WPJELhqmi7Bz.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st203085",
+        "type": "show",
+        "title": "Star Wars: Příběhy rytířů Jedi",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/g2JsYEIyZGJy8slnVxmaH7j97bB.jpg",
         "roles": [
           "actor"
         ]
@@ -38231,6 +38231,17 @@
     "deathday": null,
     "age": null,
     "works": [
+      {
+        "id": "mt1408207",
+        "type": "movie",
+        "title": "Zero A.D.: The Birth of Christ",
+        "year": 2026,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1381221",
         "type": "movie",
@@ -110523,17 +110534,6 @@
         ]
       },
       {
-        "id": "st131041",
-        "type": "show",
-        "title": "Blue Lock",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st119495",
         "type": "show",
         "title": "陰の実力者になりたくて！",
@@ -110551,6 +110551,17 @@
         "year": 2022,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st131041",
+        "type": "show",
+        "title": "Blue Lock",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9aICTTHECyRwB2pBHm3rAj1SgGg.jpg",
         "roles": [
           "actor"
         ]
@@ -391811,6 +391822,26 @@
       }
     ]
   },
+  "p4180326": {
+    "name": "Baek In-joo",
+    "img": "/dJYOxJjOzfnEVX8OdBylc1d9Esm.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st211261",
+        "type": "show",
+        "title": "Specialisté Prvního Zásahu",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p557713": {
     "name": "María Abadi",
     "img": "/oa99vjSXHXp1HkV9BFpqTM2c5Ow.jpg",
@@ -403882,26 +403913,6 @@
         "year": 2022,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/mrOxruke1FI0Sx6v6BOdpu4yppZ.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4180326": {
-    "name": "Baek In-joo",
-    "img": "/dJYOxJjOzfnEVX8OdBylc1d9Esm.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st211261",
-        "type": "show",
-        "title": "Specialisté Prvního Zásahu",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/xjFftT9cBkFQA9qA9eRbXb5tmUC.jpg",
         "roles": [
           "actor"
         ]
