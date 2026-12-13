@@ -149097,6 +149097,17 @@
     "age": 44,
     "works": [
       {
+        "id": "st209110",
+        "type": "show",
+        "title": "Cena přiznání",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st285770",
         "type": "show",
         "title": "Těšilo mě, bohužel",
@@ -149114,17 +149125,6 @@
         "year": 2025,
         "score": 90,
         "poster": "https://image.tmdb.org/t/p/w342/koMkV9qm0PEZHDmX5dRpBpMH1FY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st209110",
-        "type": "show",
-        "title": "Cena přiznání",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
         "roles": [
           "actor"
         ]
@@ -174071,6 +174071,17 @@
         ]
       },
       {
+        "id": "st236994",
+        "type": "show",
+        "title": "ドラゴンボールDAIMA",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st127532",
         "type": "show",
         "title": "俺だけレベルアップな件",
@@ -174099,17 +174110,6 @@
         "year": 2024,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/A6JOsCdFFTxtbDnKAfE0iY6jOiE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st236994",
-        "type": "show",
-        "title": "ドラゴンボールDAIMA",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
         "roles": [
           "actor"
         ]
@@ -406735,6 +406735,26 @@
       }
     ]
   },
+  "p5074766": {
+    "name": "Anyier Anei",
+    "img": "/3jjM2S7X13ONA4s45nr2o4HkDZE.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p143285": {
     "name": "Larisa Shepitko",
     "img": "/xIlTGpHdmkJZGfyoJd7yd2Hzj2o.jpg",
@@ -482698,6 +482718,59 @@
       }
     ]
   },
+  "p3042989": {
+    "name": "Seon Ah Rin",
+    "img": "/xr5q1rkz5SP6pphzhwDFLBExbMl.jpg",
+    "birthday": "1992-01-18",
+    "deathday": null,
+    "age": 34,
+    "works": [
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st209275",
+        "type": "show",
+        "title": "Mohu vám pomoci?",
+        "year": 2022,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/4WRmW8ATNfKbacwh9eeL8i4SpSl.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st117378",
+        "type": "show",
+        "title": "Mouse",
+        "year": 2021,
+        "score": 86,
+        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st116386",
+        "type": "show",
+        "title": "Doom at Your Service",
+        "year": 2021,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/9szerhScQy1QVNgkTmAwsF62nGo.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1381868": {
     "name": "Gracy Goldman",
     "img": null,
@@ -483407,59 +483480,6 @@
         "year": 2022,
         "score": 86,
         "poster": "https://image.tmdb.org/t/p/w342/1qbiyfmJe7tu4QpqCz5flW93mKj.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3042989": {
-    "name": "Seon Ah Rin",
-    "img": "/xr5q1rkz5SP6pphzhwDFLBExbMl.jpg",
-    "birthday": "1992-01-18",
-    "deathday": null,
-    "age": 34,
-    "works": [
-      {
-        "id": "st209275",
-        "type": "show",
-        "title": "Mohu vám pomoci?",
-        "year": 2022,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/4WRmW8ATNfKbacwh9eeL8i4SpSl.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st117378",
-        "type": "show",
-        "title": "Mouse",
-        "year": 2021,
-        "score": 86,
-        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st116386",
-        "type": "show",
-        "title": "Doom at Your Service",
-        "year": 2021,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/9szerhScQy1QVNgkTmAwsF62nGo.jpg",
         "roles": [
           "actor"
         ]
@@ -485739,23 +485759,23 @@
         ]
       },
       {
-        "id": "st281006",
-        "type": "show",
-        "title": "City na jazyku",
-        "year": 2025,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/i4AkVeH64zvm2CL33FtYfzZqMup.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st209110",
         "type": "show",
         "title": "Cena přiznání",
         "year": 2025,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st281006",
+        "type": "show",
+        "title": "City na jazyku",
+        "year": 2025,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/i4AkVeH64zvm2CL33FtYfzZqMup.jpg",
         "roles": [
           "actor"
         ]
@@ -486526,6 +486546,17 @@
     "deathday": null,
     "age": null,
     "works": [
+      {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "st203164",
         "type": "show",
@@ -489108,26 +489139,6 @@
       }
     ]
   },
-  "p1846190": {
-    "name": "Geoffrey Murphy",
-    "img": "/oUpTzxjpUx4plloKTLz0jUQInjK.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st241609",
-        "type": "show",
-        "title": "Sousedská tajemství",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3094227": {
     "name": "Paola Montes De Oca",
     "img": "/AnaNOPWsAZ2al0ivMYYbpqz6j49.jpg",
@@ -491104,6 +491115,57 @@
       }
     ]
   },
+  "p6277957": {
+    "name": "조용원",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "director"
+        ]
+      }
+    ]
+  },
+  "p4670813": {
+    "name": "Oh Dae-seok",
+    "img": "/z1JUADTPBhkRN7ZNLPlPPgC4D16.jpg",
+    "birthday": "1974-01-01",
+    "deathday": null,
+    "age": 52,
+    "works": [
+      {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st281004",
+        "type": "show",
+        "title": "Právní cesta",
+        "year": 2025,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/y9SDvLKABqz0FWymCz6IGhpYoFs.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p6095148": {
     "name": "Myles Low",
     "img": null,
@@ -492051,6 +492113,26 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6496813": {
+    "name": "Giovanna Cremonezi",
+    "img": "/sH0QsQdQeVFO7Bs6MPINec7EP6D.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st336108",
+        "type": "show",
+        "title": "Podvodníci",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
         "roles": [
           "actor"
         ]
@@ -503335,26 +503417,6 @@
       }
     ]
   },
-  "p4670813": {
-    "name": "Oh Dae-seok",
-    "img": "/z1JUADTPBhkRN7ZNLPlPPgC4D16.jpg",
-    "birthday": "1974-01-01",
-    "deathday": null,
-    "age": 52,
-    "works": [
-      {
-        "id": "st281004",
-        "type": "show",
-        "title": "Právní cesta",
-        "year": 2025,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/y9SDvLKABqz0FWymCz6IGhpYoFs.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p5447919": {
     "name": "Merrill D'Souza",
     "img": null,
@@ -503409,6 +503471,26 @@
         "year": 2025,
         "score": 77,
         "poster": "https://image.tmdb.org/t/p/w342/bNPVb2Sv4N3CO7l6AdfjxNkMTfN.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1846190": {
+    "name": "Geoffrey Murphy",
+    "img": "/oUpTzxjpUx4plloKTLz0jUQInjK.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st241609",
+        "type": "show",
+        "title": "Sousedská tajemství",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/93MNadrWFLXyNwRi8QOK4rSCxj1.jpg",
         "roles": [
           "actor"
         ]
