@@ -16429,6 +16429,17 @@
     "age": 66,
     "works": [
       {
+        "id": "mt1767284",
+        "type": "movie",
+        "title": "Scorpion",
+        "year": 2026,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1514682",
         "type": "movie",
         "title": "Above & Below",
@@ -84762,6 +84773,17 @@
     "deathday": null,
     "age": 49,
     "works": [
+      {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt982843",
         "type": "movie",
@@ -217715,6 +217737,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1767284",
+        "type": "movie",
+        "title": "Scorpion",
+        "year": 2026,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+        "roles": [
+          "director"
+        ]
+      },
+      {
         "id": "mt1293286",
         "type": "movie",
         "title": "Pistolníci",
@@ -250743,6 +250776,26 @@
         "year": 2019,
         "score": 65,
         "poster": "https://image.tmdb.org/t/p/w342/yScOKZTBlug31LF89M3Dccymw5b.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3804185": {
+    "name": "Kaitlyn Kemp",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1767284",
+        "type": "movie",
+        "title": "Scorpion",
+        "year": 2026,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
         "roles": [
           "actor"
         ]
@@ -369826,6 +369879,46 @@
       }
     ]
   },
+  "p3949154": {
+    "name": "Konami",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st90296",
+        "type": "show",
+        "title": "Tokyo Vice",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p557408": {
+    "name": "Yoo Jang-hee",
+    "img": "/rxATUhQDGDehl2JqlE14i3PHlxD.jpg",
+    "birthday": "1993-09-17",
+    "deathday": null,
+    "age": 33,
+    "works": [
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p3809542": {
     "name": "Facundo Calvo",
     "img": null,
@@ -373449,6 +373542,59 @@
       }
     ]
   },
+  "p3290539": {
+    "name": "Yudai Mino",
+    "img": "/ndM2zeVSLsb80JUBRCMF1BOUgai.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st287591",
+        "type": "show",
+        "title": "うるわしの宵の月",
+        "year": 2026,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/3061lEeTTSb5NtX0ASXnRSO7Mo5.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st278043",
+        "type": "show",
+        "title": "正反対な君と僕",
+        "year": 2026,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st236994",
+        "type": "show",
+        "title": "ドラゴンボールDAIMA",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st105556",
+        "type": "show",
+        "title": "Neškádli mě, Nagatoro!",
+        "year": 2021,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/k1z2xv3JjGobO9jfybHGo2tqAKC.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1754390": {
     "name": "Vivienne Medrano",
     "img": "/cco4rKedqE5n9jvOHanINDcyBJy.jpg",
@@ -375134,59 +375280,6 @@
       }
     ]
   },
-  "p3290539": {
-    "name": "Yudai Mino",
-    "img": "/ndM2zeVSLsb80JUBRCMF1BOUgai.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st287591",
-        "type": "show",
-        "title": "うるわしの宵の月",
-        "year": 2026,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/3061lEeTTSb5NtX0ASXnRSO7Mo5.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st278043",
-        "type": "show",
-        "title": "正反対な君と僕",
-        "year": 2026,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/lLjcMT7fwuO5fgswb2drlbFwoTJ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st236994",
-        "type": "show",
-        "title": "ドラゴンボールDAIMA",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st105556",
-        "type": "show",
-        "title": "Neškádli mě, Nagatoro!",
-        "year": 2021,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/k1z2xv3JjGobO9jfybHGo2tqAKC.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1916673": {
     "name": "Irene Maiorino",
     "img": "/8WmjhMAOgx7dP9T3BZpnRxA6viZ.jpg",
@@ -375212,6 +375305,103 @@
         "year": 2018,
         "score": 86,
         "poster": "https://image.tmdb.org/t/p/w342/9B4NWN2lwlhdksimiAyv30hjRTQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2506031": {
+    "name": "Hwang Hee",
+    "img": "/jbsK0zA0ujSGtnAuhK7VKh4UsXc.jpg",
+    "birthday": "1988-10-18",
+    "deathday": null,
+    "age": 38,
+    "works": [
+      {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st201019",
+        "type": "show",
+        "title": "Tale of the Nine-Tailed 1938",
+        "year": 2023,
+        "score": 88,
+        "poster": "https://image.tmdb.org/t/p/w342/gho6kNdp5C9yB40a05sKZ9fMNBz.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st131026",
+        "type": "show",
+        "title": "Dali and Cocky Prince",
+        "year": 2021,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/2BuwNyTiMjlStKweY1VRIBsusRJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st127358",
+        "type": "show",
+        "title": "The Veil",
+        "year": 2021,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/stIsbtXpWpEZPfKGt4sKfOQRtuX.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st108284",
+        "type": "show",
+        "title": "Tale of the Nine Tailed",
+        "year": 2020,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/toZBZ9XS9U3Xle13ZobiUf5vpGB.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st113710",
+        "type": "show",
+        "title": "Zamilovaní ve městě",
+        "year": 2020,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/oC0P5Kcq4p33Ic6fKQ4SFQ5QHAx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st90706",
+        "type": "show",
+        "title": "Doctor John",
+        "year": 2019,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/wMKgkgWt4jzZfPlCSsi0ESbyRiE.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st68250",
+        "type": "show",
+        "title": "Zítra s tebou",
+        "year": 2017,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/vM0BhKkY0OextIweDKCPrqpltSX.jpg",
         "roles": [
           "actor"
         ]
@@ -375902,6 +376092,26 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/9mmOjx2bWuLd9NnVpC71OUEXBym.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6496819": {
+    "name": "Nilo",
+    "img": "/A00iIsK5yiBjkAbJLrTTwDOmkVj.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st336108",
+        "type": "show",
+        "title": "Podvodníci",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
         "roles": [
           "actor"
         ]
@@ -378713,92 +378923,6 @@
         "year": 2021,
         "score": 80,
         "poster": "https://image.tmdb.org/t/p/w342/xXSG9DwLefmmvyHyxpS8M2LJ0TU.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2506031": {
-    "name": "Hwang Hee",
-    "img": "/jbsK0zA0ujSGtnAuhK7VKh4UsXc.jpg",
-    "birthday": "1988-10-18",
-    "deathday": null,
-    "age": 37,
-    "works": [
-      {
-        "id": "st201019",
-        "type": "show",
-        "title": "Tale of the Nine-Tailed 1938",
-        "year": 2023,
-        "score": 88,
-        "poster": "https://image.tmdb.org/t/p/w342/gho6kNdp5C9yB40a05sKZ9fMNBz.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st131026",
-        "type": "show",
-        "title": "Dali and Cocky Prince",
-        "year": 2021,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/2BuwNyTiMjlStKweY1VRIBsusRJ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st127358",
-        "type": "show",
-        "title": "The Veil",
-        "year": 2021,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/stIsbtXpWpEZPfKGt4sKfOQRtuX.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st108284",
-        "type": "show",
-        "title": "Tale of the Nine Tailed",
-        "year": 2020,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/toZBZ9XS9U3Xle13ZobiUf5vpGB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st113710",
-        "type": "show",
-        "title": "Zamilovaní ve městě",
-        "year": 2020,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/oC0P5Kcq4p33Ic6fKQ4SFQ5QHAx.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st90706",
-        "type": "show",
-        "title": "Doctor John",
-        "year": 2019,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/wMKgkgWt4jzZfPlCSsi0ESbyRiE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st68250",
-        "type": "show",
-        "title": "Zítra s tebou",
-        "year": 2017,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/vM0BhKkY0OextIweDKCPrqpltSX.jpg",
         "roles": [
           "actor"
         ]
@@ -383616,46 +383740,6 @@
         "year": 2022,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/eYzbGcYnOUlvj2fa76pTgIXogd7.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3949154": {
-    "name": "Konami",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st90296",
-        "type": "show",
-        "title": "Tokyo Vice",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p557408": {
-    "name": "Yoo Jang-hee",
-    "img": "/rxATUhQDGDehl2JqlE14i3PHlxD.jpg",
-    "birthday": "1993-09-17",
-    "deathday": null,
-    "age": 33,
-    "works": [
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
         "roles": [
           "actor"
         ]

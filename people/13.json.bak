@@ -306194,23 +306194,23 @@
     "age": 35,
     "works": [
       {
-        "id": "st224414",
-        "type": "show",
-        "title": "Ty a všechno ostatní",
-        "year": 2025,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/ajuo9fH8hI6xbZKpUwVIqCbouQE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st209110",
         "type": "show",
         "title": "Cena přiznání",
         "year": 2025,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st224414",
+        "type": "show",
+        "title": "Ty a všechno ostatní",
+        "year": 2025,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/ajuo9fH8hI6xbZKpUwVIqCbouQE.jpg",
         "roles": [
           "actor"
         ]
@@ -318704,6 +318704,18 @@
     "deathday": null,
     "age": null,
     "works": [
+      {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "director",
+          "writer"
+        ]
+      },
       {
         "id": "mt915931",
         "type": "movie",
@@ -358228,6 +358240,17 @@
         ]
       },
       {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st99048",
         "type": "show",
         "title": "Start-Up",
@@ -361010,23 +361033,23 @@
         ]
       },
       {
-        "id": "st133775",
-        "type": "show",
-        "title": "Sny o druhé svatbě",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/xYcCKWsqeqYgaTbhsqozdztMepy.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st136369",
         "type": "show",
         "title": "Zítra je taky den",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st133775",
+        "type": "show",
+        "title": "Sny o druhé svatbě",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/xYcCKWsqeqYgaTbhsqozdztMepy.jpg",
         "roles": [
           "actor"
         ]
@@ -405460,6 +405483,17 @@
     "deathday": null,
     "age": 58,
     "works": [
+      {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt641",
         "type": "movie",
@@ -565050,6 +565084,57 @@
       }
     ]
   },
+  "p1053956": {
+    "name": "Ryosuke Watabe",
+    "img": "/qqcvI4KHjb7wtdzcekwUtrgPGPy.jpg",
+    "birthday": "1971-12-29",
+    "deathday": null,
+    "age": 54,
+    "works": [
+      {
+        "id": "st90296",
+        "type": "show",
+        "title": "Tokyo Vice",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4050697": {
+    "name": "Kim Jin-sub",
+    "img": "/jaN1kTdUJQ47qIgVNv30gTsmGiw.jpg",
+    "birthday": "1988-01-01",
+    "deathday": null,
+    "age": 38,
+    "works": [
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st117376",
+        "type": "show",
+        "title": "Vincenzo",
+        "year": 2021,
+        "score": 84,
+        "poster": "https://image.tmdb.org/t/p/w342/mWYW3xNeV2IM06aUl2xMUdLicpa.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p2271645": {
     "name": "Ashionye Michelle Raccah",
     "img": "/kN3y72RQu3gtn2jAdcgw29Bj8Hn.jpg",
@@ -581813,37 +581898,6 @@
       }
     ]
   },
-  "p4050697": {
-    "name": "Kim Jin-sub",
-    "img": "/jaN1kTdUJQ47qIgVNv30gTsmGiw.jpg",
-    "birthday": "1988-01-01",
-    "deathday": null,
-    "age": 38,
-    "works": [
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st117376",
-        "type": "show",
-        "title": "Vincenzo",
-        "year": 2021,
-        "score": 84,
-        "poster": "https://image.tmdb.org/t/p/w342/mWYW3xNeV2IM06aUl2xMUdLicpa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p4050664": {
     "name": "Choi Young-min",
     "img": "/ylSCtkkZH9FaFmvO5bHujIfFOAH.jpg",
@@ -590758,26 +590812,6 @@
         "year": 2022,
         "score": 82,
         "poster": "https://image.tmdb.org/t/p/w342/mrOxruke1FI0Sx6v6BOdpu4yppZ.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1053956": {
-    "name": "Ryosuke Watabe",
-    "img": "/qqcvI4KHjb7wtdzcekwUtrgPGPy.jpg",
-    "birthday": "1971-12-29",
-    "deathday": null,
-    "age": 54,
-    "works": [
-      {
-        "id": "st90296",
-        "type": "show",
-        "title": "Tokyo Vice",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
         "roles": [
           "actor"
         ]

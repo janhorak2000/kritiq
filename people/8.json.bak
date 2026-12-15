@@ -30035,6 +30035,17 @@
     "age": 51,
     "works": [
       {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1038263",
         "type": "movie",
         "title": "Maria",
@@ -39209,6 +39220,17 @@
     "deathday": null,
     "age": 58,
     "works": [
+      {
+        "id": "mt1767284",
+        "type": "movie",
+        "title": "Scorpion",
+        "year": 2026,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1792170",
         "type": "movie",
@@ -249492,23 +249514,23 @@
     "age": 74,
     "works": [
       {
-        "id": "st240411",
-        "type": "show",
-        "title": "Dandadan",
-        "year": 2024,
-        "score": 83,
-        "poster": "https://image.tmdb.org/t/p/w342/dse3OM0apuA6HZt4gznRMmUirM3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st236994",
         "type": "show",
         "title": "ドラゴンボールDAIMA",
         "year": 2024,
         "score": 77,
         "poster": "https://image.tmdb.org/t/p/w342/u8GIA3ue6qsgA0QVxku5tg4IPVG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st240411",
+        "type": "show",
+        "title": "Dandadan",
+        "year": 2024,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dse3OM0apuA6HZt4gznRMmUirM3.jpg",
         "roles": [
           "actor"
         ]
@@ -411886,6 +411908,17 @@
         ]
       },
       {
+        "id": "st260458",
+        "type": "show",
+        "title": "Dospělost",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/vZ47HyTXazxFWZ77BK0C1g5cEZe.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st255055",
         "type": "show",
         "title": "Doktorka",
@@ -411903,17 +411936,6 @@
         "year": 2025,
         "score": 62,
         "poster": "https://image.tmdb.org/t/p/w342/nLCpxH7BhFwP50lF0VFpxeeFjmM.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st260458",
-        "type": "show",
-        "title": "Dospělost",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/vZ47HyTXazxFWZ77BK0C1g5cEZe.jpg",
         "roles": [
           "actor"
         ]
@@ -425471,6 +425493,17 @@
     "age": 36,
     "works": [
       {
+        "id": "st284495",
+        "type": "show",
+        "title": "異世界の沙汰は社畜次第",
+        "year": 2026,
+        "score": 64,
+        "poster": "https://image.tmdb.org/t/p/w342/6qHQE99ZdgJ2R4QxHXOw9CcJflg.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st154916",
         "type": "show",
         "title": "Makanai: Jak se vaří pro Maiko",
@@ -428103,6 +428136,17 @@
     "deathday": null,
     "age": null,
     "works": [
+      {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt661935",
         "type": "movie",
@@ -661819,6 +661863,26 @@
       }
     ]
   },
+  "p2684756": {
+    "name": "François Philippi",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1271069": {
     "name": "Frazer Diamond",
     "img": null,
@@ -808942,23 +809006,23 @@
         ]
       },
       {
-        "id": "st155226",
-        "type": "show",
-        "title": "Velká huba",
-        "year": 2022,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/8HTCtxyJWyjVMnxF14tSWJ0GYj4.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st136369",
         "type": "show",
         "title": "Zítra je taky den",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st155226",
+        "type": "show",
+        "title": "Velká huba",
+        "year": 2022,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/8HTCtxyJWyjVMnxF14tSWJ0GYj4.jpg",
         "roles": [
           "actor"
         ]
@@ -812079,6 +812143,247 @@
       }
     ]
   },
+  "p1306929": {
+    "name": "Sarah Sawyer",
+    "img": "/8KTOzs0SV7wKzmcANq9ORWtMXkt.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st90296",
+        "type": "show",
+        "title": "Tokyo Vice",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3372894": {
+    "name": "Syu Sekimoto",
+    "img": null,
+    "birthday": "1994-12-16",
+    "deathday": null,
+    "age": 31,
+    "works": [
+      {
+        "id": "st90296",
+        "type": "show",
+        "title": "Tokyo Vice",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3533868": {
+    "name": "Masashi Oka",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st90296",
+        "type": "show",
+        "title": "Tokyo Vice",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4058777": {
+    "name": "Kim Ji-hoon",
+    "img": "/xSU9zZC7YOAYgb5YXEecZJSrbtT.jpg",
+    "birthday": "2013-11-05",
+    "deathday": null,
+    "age": 12,
+    "works": [
+      {
+        "id": "st289423",
+        "type": "show",
+        "title": "Postarej se o mé srdce",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/p5UJ0xS2NVmqtUfy9i0DMIJ1Lf3.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st209275",
+        "type": "show",
+        "title": "Mohu vám pomoci?",
+        "year": 2022,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/4WRmW8ATNfKbacwh9eeL8i4SpSl.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st113268",
+        "type": "show",
+        "title": "Záhadný lovec",
+        "year": 2020,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/xwXgYXqxLRAYfVGUaS1STEFnmzZ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st99491",
+        "type": "show",
+        "title": "Tajemný pop-up bar",
+        "year": 2020,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/4xjtsQgxLkVKfkig5p6MoVoz6PH.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3574238": {
+    "name": "Noh Ha-yeon",
+    "img": "/hmzkCqE8orvLLHlukEQn8GWcaVm.jpg",
+    "birthday": "2015-05-23",
+    "deathday": null,
+    "age": 11,
+    "works": [
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st146102",
+        "type": "show",
+        "title": "Through the Darkness",
+        "year": 2022,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/rE8zEZtwmg6J6zj5wBLciYtnQzc.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st138251",
+        "type": "show",
+        "title": "Eve",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/uSlcDkSzgTcANPYMZ1amNUNE2Gn.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2171694": {
+    "name": "Kim Borana",
+    "img": "/ir9jYlglHhdECG2we7OdcFZBa1N.jpg",
+    "birthday": "1972-10-16",
+    "deathday": null,
+    "age": 53,
+    "works": [
+      {
+        "id": "st273977",
+        "type": "show",
+        "title": "Iluze jménem Sarah",
+        "year": 2026,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/iKl0OerBhKKvsBG7ra64yu0rWZ4.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st259710",
+        "type": "show",
+        "title": "Královna podvodnic",
+        "year": 2025,
+        "score": 63,
+        "poster": "https://image.tmdb.org/t/p/w342/ccY3OWkCS7ClA3QFB4zNKn3jgkB.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st222233",
+        "type": "show",
+        "title": "Doktoři na dně",
+        "year": 2024,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/6z9AXyb66MsMcUHbiQ3UQVr9MEB.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st136369",
+        "type": "show",
+        "title": "Zítra je taky den",
+        "year": 2022,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st146102",
+        "type": "show",
+        "title": "Through the Darkness",
+        "year": 2022,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/rE8zEZtwmg6J6zj5wBLciYtnQzc.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st117378",
+        "type": "show",
+        "title": "Mouse",
+        "year": 2021,
+        "score": 86,
+        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p3799617": {
     "name": "Iman Marson",
     "img": "/z0dCju41UEYDLqMTYhnwiQPWfQ9.jpg",
@@ -812307,48 +812612,6 @@
       }
     ]
   },
-  "p3574238": {
-    "name": "Noh Ha-yeon",
-    "img": "/hmzkCqE8orvLLHlukEQn8GWcaVm.jpg",
-    "birthday": "2015-05-23",
-    "deathday": null,
-    "age": 11,
-    "works": [
-      {
-        "id": "st146102",
-        "type": "show",
-        "title": "Through the Darkness",
-        "year": 2022,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/rE8zEZtwmg6J6zj5wBLciYtnQzc.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st138251",
-        "type": "show",
-        "title": "Eve",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/uSlcDkSzgTcANPYMZ1amNUNE2Gn.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3212679": {
     "name": "Kim Deok-ju",
     "img": "/6oWH6R4N42WPsX9zzb9ysonUFlu.jpg",
@@ -812440,81 +812703,6 @@
         "year": 2021,
         "score": 74,
         "poster": "https://image.tmdb.org/t/p/w342/vFZ91xQrWqONOrfRDvMk3lr5nv5.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2171694": {
-    "name": "Kim Borana",
-    "img": "/ir9jYlglHhdECG2we7OdcFZBa1N.jpg",
-    "birthday": "1972-10-16",
-    "deathday": null,
-    "age": 53,
-    "works": [
-      {
-        "id": "st273977",
-        "type": "show",
-        "title": "Iluze jménem Sarah",
-        "year": 2026,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/iKl0OerBhKKvsBG7ra64yu0rWZ4.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st259710",
-        "type": "show",
-        "title": "Královna podvodnic",
-        "year": 2025,
-        "score": 63,
-        "poster": "https://image.tmdb.org/t/p/w342/ccY3OWkCS7ClA3QFB4zNKn3jgkB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st222233",
-        "type": "show",
-        "title": "Doktoři na dně",
-        "year": 2024,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/6z9AXyb66MsMcUHbiQ3UQVr9MEB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st146102",
-        "type": "show",
-        "title": "Through the Darkness",
-        "year": 2022,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/rE8zEZtwmg6J6zj5wBLciYtnQzc.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st117378",
-        "type": "show",
-        "title": "Mouse",
-        "year": 2021,
-        "score": 86,
-        "poster": "https://image.tmdb.org/t/p/w342/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
         "roles": [
           "actor"
         ]
@@ -813750,70 +813938,6 @@
         "year": 2022,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/pL7iPzx1PQSOoR7y6ZQ5Bl6c9rV.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4058777": {
-    "name": "Kim Ji-hoon",
-    "img": "/xSU9zZC7YOAYgb5YXEecZJSrbtT.jpg",
-    "birthday": "2013-11-05",
-    "deathday": null,
-    "age": 12,
-    "works": [
-      {
-        "id": "st289423",
-        "type": "show",
-        "title": "Postarej se o mé srdce",
-        "year": 2026,
-        "score": null,
-        "poster": "https://image.tmdb.org/t/p/w342/p5UJ0xS2NVmqtUfy9i0DMIJ1Lf3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st209275",
-        "type": "show",
-        "title": "Mohu vám pomoci?",
-        "year": 2022,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/4WRmW8ATNfKbacwh9eeL8i4SpSl.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st136369",
-        "type": "show",
-        "title": "Zítra je taky den",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st113268",
-        "type": "show",
-        "title": "Záhadný lovec",
-        "year": 2020,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/xwXgYXqxLRAYfVGUaS1STEFnmzZ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st99491",
-        "type": "show",
-        "title": "Tajemný pop-up bar",
-        "year": 2020,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/4xjtsQgxLkVKfkig5p6MoVoz6PH.jpg",
         "roles": [
           "actor"
         ]
@@ -824437,66 +824561,6 @@
       }
     ]
   },
-  "p4730723": {
-    "name": "Snow Feng",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st247522",
-        "type": "show",
-        "title": "Gumy, kam se podíváš",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3006429": {
-    "name": "Anthony Moore",
-    "img": "/lmsNT8yc6XvtK9xbDe25HopEcCT.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st247522",
-        "type": "show",
-        "title": "Gumy, kam se podíváš",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4730756": {
-    "name": "Mary Radzinski",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st247522",
-        "type": "show",
-        "title": "Gumy, kam se podíváš",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p4700737": {
     "name": "Charlie Holcomb",
     "img": null,
@@ -828654,6 +828718,57 @@
         "poster": "https://image.tmdb.org/t/p/w342/oY0KgCHdazbJcz727238WaKSul4.jpg",
         "roles": [
           "actor"
+        ]
+      }
+    ]
+  },
+  "p5860159": {
+    "name": "Lee Chae-yu",
+    "img": "/6OS6qNvXlYWiyFElvEZ6IcChNzP.jpg",
+    "birthday": "2019-04-13",
+    "deathday": null,
+    "age": 7,
+    "works": [
+      {
+        "id": "st314939",
+        "type": "show",
+        "title": "Láska jiná než tvá",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/mryeyCsFApnwYDpDcy3I6fYx2Dd.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st209110",
+        "type": "show",
+        "title": "Cena přiznání",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3167348": {
+    "name": "Ben Kronengold",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st260458",
+        "type": "show",
+        "title": "Dospělost",
+        "year": 2025,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/vZ47HyTXazxFWZ77BK0C1g5cEZe.jpg",
+        "roles": [
+          "writer"
         ]
       }
     ]
@@ -833715,37 +833830,6 @@
       }
     ]
   },
-  "p5860159": {
-    "name": "Lee Chae-yu",
-    "img": "/6OS6qNvXlYWiyFElvEZ6IcChNzP.jpg",
-    "birthday": "2019-04-13",
-    "deathday": null,
-    "age": 7,
-    "works": [
-      {
-        "id": "st314939",
-        "type": "show",
-        "title": "Láska jiná než tvá",
-        "year": 2026,
-        "score": null,
-        "poster": "https://image.tmdb.org/t/p/w342/mryeyCsFApnwYDpDcy3I6fYx2Dd.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st209110",
-        "type": "show",
-        "title": "Cena přiznání",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/6R7UMF0aAOy9p4v8dlGtCIPhwcS.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p6558934": {
     "name": "Park Joo-eun",
     "img": null,
@@ -834271,6 +834355,26 @@
         "year": 2023,
         "score": 80,
         "poster": "https://image.tmdb.org/t/p/w342/7eWgQuzsbgwUCKbwOWchLIf54XQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4601957": {
+    "name": "Traplaudo",
+    "img": "/czII91jWOLE3yOqC6Zo376elvxl.jpg",
+    "birthday": "1999-12-07",
+    "deathday": null,
+    "age": 27,
+    "works": [
+      {
+        "id": "st336108",
+        "type": "show",
+        "title": "Podvodníci",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
         "roles": [
           "actor"
         ]
@@ -860886,66 +860990,6 @@
       }
     ]
   },
-  "p1306929": {
-    "name": "Sarah Sawyer",
-    "img": "/8KTOzs0SV7wKzmcANq9ORWtMXkt.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st90296",
-        "type": "show",
-        "title": "Tokyo Vice",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3372894": {
-    "name": "Syu Sekimoto",
-    "img": null,
-    "birthday": "1994-12-16",
-    "deathday": null,
-    "age": 31,
-    "works": [
-      {
-        "id": "st90296",
-        "type": "show",
-        "title": "Tokyo Vice",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3533868": {
-    "name": "Masashi Oka",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st90296",
-        "type": "show",
-        "title": "Tokyo Vice",
-        "year": 2022,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/za5QWRfCLwgRLLVXUkx3NUSAm6G.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3044500": {
     "name": "Kevin Tre'von Patterson",
     "img": null,
@@ -862686,6 +862730,66 @@
       }
     ]
   },
+  "p4730723": {
+    "name": "Snow Feng",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st247522",
+        "type": "show",
+        "title": "Gumy, kam se podíváš",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3006429": {
+    "name": "Anthony Moore",
+    "img": "/lmsNT8yc6XvtK9xbDe25HopEcCT.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st247522",
+        "type": "show",
+        "title": "Gumy, kam se podíváš",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4730756": {
+    "name": "Mary Radzinski",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st247522",
+        "type": "show",
+        "title": "Gumy, kam se podíváš",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p5266643": {
     "name": "Paulina Szarek",
     "img": "/cfWVrL4eCkRPaQFK2FavY12INBK.jpg",
@@ -863402,26 +863506,6 @@
         "poster": "https://image.tmdb.org/t/p/w342/bNPVb2Sv4N3CO7l6AdfjxNkMTfN.jpg",
         "roles": [
           "actor"
-        ]
-      }
-    ]
-  },
-  "p3167348": {
-    "name": "Ben Kronengold",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st260458",
-        "type": "show",
-        "title": "Dospělost",
-        "year": 2025,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/vZ47HyTXazxFWZ77BK0C1g5cEZe.jpg",
-        "roles": [
-          "writer"
         ]
       }
     ]

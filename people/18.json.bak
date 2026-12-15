@@ -61887,6 +61887,17 @@
     "age": 43,
     "works": [
       {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st219652",
         "type": "show",
         "title": "Ticho po pěšině",
@@ -215798,6 +215809,17 @@
     "age": 46,
     "works": [
       {
+        "id": "st300727",
+        "type": "show",
+        "title": "Fond oprav",
+        "year": 2026,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/wR7y2h0ccbaTnU5KpUjKIesflng.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st296206",
         "type": "show",
         "title": "Reaktivace agenta Kima",
@@ -231260,6 +231282,17 @@
     "age": 50,
     "works": [
       {
+        "id": "mt1390382",
+        "type": "movie",
+        "title": "Coutures",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st287231",
         "type": "show",
         "title": "Vanished",
@@ -235646,6 +235679,17 @@
     "deathday": null,
     "age": 48,
     "works": [
+      {
+        "id": "mt1767284",
+        "type": "movie",
+        "title": "Scorpion",
+        "year": 2026,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1293286",
         "type": "movie",
@@ -287526,23 +287570,23 @@
         ]
       },
       {
-        "id": "st134465",
-        "type": "show",
-        "title": "Šílená romance",
-        "year": 2022,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/8U3foujYcmmFgqFIbTn2HNe656k.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "st136369",
         "type": "show",
         "title": "Zítra je taky den",
         "year": 2022,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/9rXf2AsOoqN4NkQPVuzcZ3dX7Dj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st134465",
+        "type": "show",
+        "title": "Šílená romance",
+        "year": 2022,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/8U3foujYcmmFgqFIbTn2HNe656k.jpg",
         "roles": [
           "actor"
         ]
@@ -394936,26 +394980,6 @@
       }
     ]
   },
-  "p4365709": {
-    "name": "Rachel Aspen",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st247522",
-        "type": "show",
-        "title": "Gumy, kam se podíváš",
-        "year": 2024,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p4061746": {
     "name": "Anthony Darrell",
     "img": null,
@@ -397183,6 +397207,26 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/znoLZauHNWfXHq1PcH8wRf42m2e.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6496816": {
+    "name": "MC Drika",
+    "img": "/pYd5DFVFLGDbWMdawWtRjWaU8nw.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st336108",
+        "type": "show",
+        "title": "Podvodníci",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
         "roles": [
           "actor"
         ]
@@ -404264,6 +404308,26 @@
         "year": 2024,
         "score": 85,
         "poster": "https://image.tmdb.org/t/p/w342/o4wiAJn7WmkDiTGFN20G6CuPVT7.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4365709": {
+    "name": "Rachel Aspen",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st247522",
+        "type": "show",
+        "title": "Gumy, kam se podíváš",
+        "year": 2024,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/6mRwM5lrwwYRlwpyTxkNnTTPfWO.jpg",
         "roles": [
           "actor"
         ]

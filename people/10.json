@@ -138336,6 +138336,17 @@
     "age": 43,
     "works": [
       {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1171145",
         "type": "movie",
         "title": "Cesta zločinu",
@@ -470186,134 +470197,6 @@
       }
     ]
   },
-  "p3465747": {
-    "name": "Talia Asseraf",
-    "img": "/qO9bluzeNVtHqVeF5x8vc7QxfPP.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt949536",
-        "type": "movie",
-        "title": "Kill Code",
-        "year": 2026,
-        "score": 43,
-        "poster": "https://image.tmdb.org/t/p/w342/bXvSKLCillha6wxY0yxoRCM2WQl.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1280450",
-        "type": "movie",
-        "title": "Unesená",
-        "year": 2025,
-        "score": 54,
-        "poster": "https://image.tmdb.org/t/p/w342/icxJJZWvNj4ug9YJ42fAB4Thdx3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1371151",
-        "type": "movie",
-        "title": "Mimo systém",
-        "year": 2025,
-        "score": 44,
-        "poster": "https://image.tmdb.org/t/p/w342/lyQBKh2SRLHemzXrcUxui1pYj4X.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1064375",
-        "type": "movie",
-        "title": "Paradox Effect",
-        "year": 2024,
-        "score": 58,
-        "poster": "https://image.tmdb.org/t/p/w342/koJFEW997sLjpu4e7wmFioA2mhL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1144911",
-        "type": "movie",
-        "title": "Skincare",
-        "year": 2024,
-        "score": 57,
-        "poster": "https://image.tmdb.org/t/p/w342/ikPzv7el0RcBhtXj3ElCoH54icd.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1215162",
-        "type": "movie",
-        "title": "Kill 'em All 2",
-        "year": 2024,
-        "score": 41,
-        "poster": "https://image.tmdb.org/t/p/w342/s5KZqIvyjwKpTRESCVrVGkT1JX3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt862552",
-        "type": "movie",
-        "title": "Rituální zabiják",
-        "year": 2023,
-        "score": 43,
-        "poster": "https://image.tmdb.org/t/p/w342/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt416149",
-        "type": "movie",
-        "title": "Mise Condor",
-        "year": 2016,
-        "score": 29,
-        "poster": "https://image.tmdb.org/t/p/w342/ovuUxrn7FckJXmH9aCy9msvavRK.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6598228": {
-    "name": "Irin Harel",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p53349": {
     "name": "Gary Olsen",
     "img": "/GRb8IxL4GNCDtMaw5v0PghLh0T.jpg",
@@ -543277,6 +543160,114 @@
       }
     ]
   },
+  "p3465747": {
+    "name": "Talia Asseraf",
+    "img": "/qO9bluzeNVtHqVeF5x8vc7QxfPP.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt949536",
+        "type": "movie",
+        "title": "Kill Code",
+        "year": 2026,
+        "score": 43,
+        "poster": "https://image.tmdb.org/t/p/w342/bXvSKLCillha6wxY0yxoRCM2WQl.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1280450",
+        "type": "movie",
+        "title": "Unesená",
+        "year": 2025,
+        "score": 54,
+        "poster": "https://image.tmdb.org/t/p/w342/icxJJZWvNj4ug9YJ42fAB4Thdx3.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1371151",
+        "type": "movie",
+        "title": "Mimo systém",
+        "year": 2025,
+        "score": 44,
+        "poster": "https://image.tmdb.org/t/p/w342/lyQBKh2SRLHemzXrcUxui1pYj4X.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1064375",
+        "type": "movie",
+        "title": "Paradox Effect",
+        "year": 2024,
+        "score": 58,
+        "poster": "https://image.tmdb.org/t/p/w342/koJFEW997sLjpu4e7wmFioA2mhL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1144911",
+        "type": "movie",
+        "title": "Skincare",
+        "year": 2024,
+        "score": 57,
+        "poster": "https://image.tmdb.org/t/p/w342/ikPzv7el0RcBhtXj3ElCoH54icd.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1215162",
+        "type": "movie",
+        "title": "Kill 'em All 2",
+        "year": 2024,
+        "score": 41,
+        "poster": "https://image.tmdb.org/t/p/w342/s5KZqIvyjwKpTRESCVrVGkT1JX3.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt862552",
+        "type": "movie",
+        "title": "Rituální zabiják",
+        "year": 2023,
+        "score": 43,
+        "poster": "https://image.tmdb.org/t/p/w342/1VtHaELqLMovl8EueBWHDtihhzF.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt416149",
+        "type": "movie",
+        "title": "Mise Condor",
+        "year": 2016,
+        "score": 29,
+        "poster": "https://image.tmdb.org/t/p/w342/ovuUxrn7FckJXmH9aCy9msvavRK.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p3651526": {
     "name": "P.J. Chesterton",
     "img": null,
@@ -587276,6 +587267,26 @@
         "year": 1964,
         "score": 85,
         "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6598228": {
+    "name": "Irin Harel",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]

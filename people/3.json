@@ -96564,6 +96564,17 @@
     "age": 47,
     "works": [
       {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt898704",
         "type": "movie",
         "title": "Desert Warrior",
@@ -545224,6 +545235,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1170608",
+        "type": "movie",
+        "title": "Duna: Část třetí",
+        "year": 2026,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/6O3gRxiEVdBTLX2a24Vnk8Obld9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt693134",
         "type": "movie",
         "title": "Duna: Část druhá",
@@ -549311,101 +549333,6 @@
         "year": 2026,
         "score": 77,
         "poster": "https://image.tmdb.org/t/p/w342/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p2310124": {
-    "name": "Carlisle J. Williams",
-    "img": "/4DrS0Ce9GybYw43zVcTlJVSO4Sa.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1071215",
-        "type": "movie",
-        "title": "Den díkůvzdání",
-        "year": 2023,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/t47BjxMQeeJFyiRmEKvORzXjedo.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st103516",
-        "type": "show",
-        "title": "Star Trek: Podivné nové světy",
-        "year": 2022,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/jpH6gsOgatdiVKh4RTiy5ZJwqEL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st103302",
-        "type": "show",
-        "title": "Clarice",
-        "year": 2021,
-        "score": 66,
-        "poster": "https://image.tmdb.org/t/p/w342/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st90795",
-        "type": "show",
-        "title": "Most Dangerous Game",
-        "year": 2020,
-        "score": 66,
-        "poster": "https://image.tmdb.org/t/p/w342/begeAFRPkHzrW05ZQXHrB9pqugt.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st73157",
-        "type": "show",
-        "title": "Návštěva z budoucnosti",
-        "year": 2017,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p6019489": {
-    "name": "Kenver Fetalco",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]
@@ -683206,6 +683133,81 @@
       }
     ]
   },
+  "p2310124": {
+    "name": "Carlisle J. Williams",
+    "img": "/4DrS0Ce9GybYw43zVcTlJVSO4Sa.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1071215",
+        "type": "movie",
+        "title": "Den díkůvzdání",
+        "year": 2023,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/t47BjxMQeeJFyiRmEKvORzXjedo.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st103516",
+        "type": "show",
+        "title": "Star Trek: Podivné nové světy",
+        "year": 2022,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/jpH6gsOgatdiVKh4RTiy5ZJwqEL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st103302",
+        "type": "show",
+        "title": "Clarice",
+        "year": 2021,
+        "score": 66,
+        "poster": "https://image.tmdb.org/t/p/w342/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st90795",
+        "type": "show",
+        "title": "Most Dangerous Game",
+        "year": 2020,
+        "score": 66,
+        "poster": "https://image.tmdb.org/t/p/w342/begeAFRPkHzrW05ZQXHrB9pqugt.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st73157",
+        "type": "show",
+        "title": "Návštěva z budoucnosti",
+        "year": 2017,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p4422993": {
     "name": "Daniel Beiser-Hunt",
     "img": null,
@@ -715223,6 +715225,26 @@
         "year": 2023,
         "score": 62,
         "poster": "https://image.tmdb.org/t/p/w342/c8SMPkLcGgmpCYl3o1w1no0h7ir.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6019489": {
+    "name": "Kenver Fetalco",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]
