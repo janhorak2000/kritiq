@@ -48478,6 +48478,17 @@
     "age": 71,
     "works": [
       {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1308767",
         "type": "movie",
         "title": "Young Washington",
@@ -348952,6 +348963,17 @@
     "age": 32,
     "works": [
       {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1241436",
         "type": "movie",
         "title": "Válka",
@@ -494493,92 +494515,6 @@
       }
     ]
   },
-  "p2156011": {
-    "name": "Nicolas Grimes",
-    "img": "/PmNf8Dx695QzaUHMFieQzeB3DT.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st83631",
-        "type": "show",
-        "title": "Co děláme v temnotách",
-        "year": 2019,
-        "score": 85,
-        "poster": "https://image.tmdb.org/t/p/w342/mOa7gvagTWBfknXzLIaCFTtowDV.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st81559",
-        "type": "show",
-        "title": "V Wars",
-        "year": 2019,
-        "score": 60,
-        "poster": "https://image.tmdb.org/t/p/w342/njOxOfBp0d7DgdrMnOH1VugC9yZ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st75450",
-        "type": "show",
-        "title": "Titans",
-        "year": 2018,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/8e6QiSexmYKaiHGPvbhaFMmQEhc.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st73157",
-        "type": "show",
-        "title": "Návštěva z budoucnosti",
-        "year": 2017,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st78036",
-        "type": "show",
-        "title": "Creeped Out",
-        "year": 2017,
-        "score": 66,
-        "poster": "https://image.tmdb.org/t/p/w342/5TFYkGC8eSUlIz2TMqL4IKPUbBK.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt285860",
-        "type": "movie",
-        "title": "Výchovný poradce",
-        "year": 2014,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/l7PoOfS2jlqssM0XLBnxGhmLWNa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1894794": {
     "name": "Sharon Hesky",
     "img": null,
@@ -564308,6 +564244,92 @@
         "year": 2014,
         "score": 62,
         "poster": "https://image.tmdb.org/t/p/w342/uUpBD2EHyDpCLPATj8LFghiDCTy.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2156011": {
+    "name": "Nicolas Grimes",
+    "img": "/PmNf8Dx695QzaUHMFieQzeB3DT.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st83631",
+        "type": "show",
+        "title": "Co děláme v temnotách",
+        "year": 2019,
+        "score": 85,
+        "poster": "https://image.tmdb.org/t/p/w342/mOa7gvagTWBfknXzLIaCFTtowDV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st81559",
+        "type": "show",
+        "title": "V Wars",
+        "year": 2019,
+        "score": 60,
+        "poster": "https://image.tmdb.org/t/p/w342/njOxOfBp0d7DgdrMnOH1VugC9yZ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st75450",
+        "type": "show",
+        "title": "Titans",
+        "year": 2018,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/8e6QiSexmYKaiHGPvbhaFMmQEhc.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st73157",
+        "type": "show",
+        "title": "Návštěva z budoucnosti",
+        "year": 2017,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/49mOgAEa4eKpPsoBH8UvvXwEMDT.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st78036",
+        "type": "show",
+        "title": "Creeped Out",
+        "year": 2017,
+        "score": 66,
+        "poster": "https://image.tmdb.org/t/p/w342/5TFYkGC8eSUlIz2TMqL4IKPUbBK.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt285860",
+        "type": "movie",
+        "title": "Výchovný poradce",
+        "year": 2014,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/l7PoOfS2jlqssM0XLBnxGhmLWNa.jpg",
         "roles": [
           "actor"
         ]

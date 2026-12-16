@@ -352161,6 +352161,59 @@
       }
     ]
   },
+  "p2798462": {
+    "name": "Iman Vellani",
+    "img": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
+    "birthday": "2002-08-12",
+    "deathday": null,
+    "age": 24,
+    "works": [
+      {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st138505",
+        "type": "show",
+        "title": "Marvel Zombie",
+        "year": 2025,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt609681",
+        "type": "movie",
+        "title": "Marvels",
+        "year": 2023,
+        "score": 54,
+        "poster": "https://image.tmdb.org/t/p/w342/79b7XshL9sgNPw37pzymEvbUouM.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st92782",
+        "type": "show",
+        "title": "Ms. Marvel",
+        "year": 2022,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/3HWWh92kZbD7odwJX7nKmXNZsYo.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p2775164": {
     "name": "Román Zaragoza",
     "img": "/uWkOkSLqj2POMqkeLk5E5UJzebv.jpg",
@@ -352197,26 +352250,6 @@
         "year": 2011,
         "score": 61,
         "poster": "https://image.tmdb.org/t/p/w342/73LDHDdvpKNc8RXNPciTWFTEDIV.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3363092": {
-    "name": "Kwesi Skinner",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]
@@ -449396,48 +449429,6 @@
       }
     ]
   },
-  "p2798462": {
-    "name": "Iman Vellani",
-    "img": "/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg",
-    "birthday": "2002-08-12",
-    "deathday": null,
-    "age": 24,
-    "works": [
-      {
-        "id": "st138505",
-        "type": "show",
-        "title": "Marvel Zombie",
-        "year": 2025,
-        "score": 70,
-        "poster": "https://image.tmdb.org/t/p/w342/mwKj9ERGFXsWot0nXgQ5yMQf9I7.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt609681",
-        "type": "movie",
-        "title": "Marvels",
-        "year": 2023,
-        "score": 54,
-        "poster": "https://image.tmdb.org/t/p/w342/79b7XshL9sgNPw37pzymEvbUouM.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st92782",
-        "type": "show",
-        "title": "Ms. Marvel",
-        "year": 2022,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/3HWWh92kZbD7odwJX7nKmXNZsYo.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3970061": {
     "name": "Dani Pinter",
     "img": null,
@@ -469618,6 +469609,26 @@
         "year": 1982,
         "score": null,
         "poster": "",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3363092": {
+    "name": "Kwesi Skinner",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]

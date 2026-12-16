@@ -427836,37 +427836,6 @@
       }
     ]
   },
-  "p4075434": {
-    "name": "Caitlin McNerney",
-    "img": "/ofMVe70fTNfEHfx99ZwX2y4WoDs.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st108978",
-        "type": "show",
-        "title": "Jack Reacher",
-        "year": 2022,
-        "score": 80,
-        "poster": "https://image.tmdb.org/t/p/w342/uO1topZXzSiKoKfslwV51wSoju4.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p3368805": {
     "name": "Sven-Erik Jacobsson",
     "img": null,
@@ -538496,6 +538465,37 @@
         "year": 2025,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/exmzlC9szpz0tGitM02hXwlKKf8.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4075434": {
+    "name": "Caitlin McNerney",
+    "img": "/ofMVe70fTNfEHfx99ZwX2y4WoDs.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st108978",
+        "type": "show",
+        "title": "Jack Reacher",
+        "year": 2022,
+        "score": 80,
+        "poster": "https://image.tmdb.org/t/p/w342/uO1topZXzSiKoKfslwV51wSoju4.jpg",
         "roles": [
           "actor"
         ]

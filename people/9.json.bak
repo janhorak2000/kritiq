@@ -10082,6 +10082,17 @@
     "age": 45,
     "works": [
       {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1284186",
         "type": "movie",
         "title": "Sacrifice",
@@ -216196,6 +216207,17 @@
     "deathday": null,
     "age": 29,
     "works": [
+      {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1266127",
         "type": "movie",
@@ -504895,26 +504917,6 @@
       }
     ]
   },
-  "p6598227": {
-    "name": "Jadyn Rylee Giles",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p139088": {
     "name": "Carl Billquist",
     "img": "/v6IPM42oFBKwp4QTU5ajlV6r0LA.jpg",
@@ -632421,6 +632423,26 @@
       }
     ]
   },
+  "p6598227": {
+    "name": "Jadyn Rylee Giles",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p6364851": {
     "name": "Paul Shields",
     "img": null,
@@ -636090,6 +636112,37 @@
         "year": 2026,
         "score": 55,
         "poster": "https://image.tmdb.org/t/p/w342/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4070075": {
+    "name": "Ida Brooke",
+    "img": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1170608",
+        "type": "movie",
+        "title": "Duna: Část třetí",
+        "year": 2026,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/6O3gRxiEVdBTLX2a24Vnk8Obld9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st125988",
+        "type": "show",
+        "title": "Silo",
+        "year": 2023,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
         "roles": [
           "actor"
         ]
@@ -828666,26 +828719,6 @@
       }
     ]
   },
-  "p4070075": {
-    "name": "Ida Brooke",
-    "img": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st125988",
-        "type": "show",
-        "title": "Silo",
-        "year": 2023,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/gMYZZvnkVNTqSVnVCphWbPXwWwb.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p5171098": {
     "name": "Ricky Shah",
     "img": null,
@@ -840858,6 +840891,26 @@
         "year": 2026,
         "score": null,
         "poster": "https://media.rawg.io/media/resize/640/-/screenshots/d9b/d9b0ef34a249647310c5bc7577ce68e3.jpg",
+        "roles": [
+          "developer"
+        ]
+      }
+    ]
+  },
+  "nRoad to Vostok": {
+    "name": "Road to Vostok",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "gr983708",
+        "type": "game",
+        "title": "Road to Vostok",
+        "year": 2026,
+        "score": null,
+        "poster": "https://media.rawg.io/media/resize/640/-/screenshots/d30/d30430ab12fba82e317451714ff6f27e.jpg",
         "roles": [
           "developer"
         ]

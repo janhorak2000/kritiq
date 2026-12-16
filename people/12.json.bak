@@ -772,6 +772,17 @@
     "age": 69,
     "works": [
       {
+        "id": "mt1170608",
+        "type": "movie",
+        "title": "Duna: Část třetí",
+        "year": 2026,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/6O3gRxiEVdBTLX2a24Vnk8Obld9.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
         "id": "mt487802",
         "type": "movie",
         "title": "The Last Photograph",
@@ -292711,6 +292722,17 @@
         ]
       },
       {
+        "id": "mt1170608",
+        "type": "movie",
+        "title": "Duna: Část třetí",
+        "year": 2026,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/6O3gRxiEVdBTLX2a24Vnk8Obld9.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt693134",
         "type": "movie",
         "title": "Duna: Část druhá",
@@ -408830,26 +408852,6 @@
       }
     ]
   },
-  "p6597889": {
-    "name": "Avery Mendillo",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1792170",
-        "type": "movie",
-        "title": "Model Citizen",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p93138": {
     "name": "Mats Bergman",
     "img": "/tOKkKjGNJpvMtQ6XNoKASREMNDa.jpg",
@@ -505633,6 +505635,26 @@
         "year": 2025,
         "score": 63,
         "poster": "https://image.tmdb.org/t/p/w342/c6cjIj1DvJEaCUmCVEnP91dVP2R.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6597889": {
+    "name": "Avery Mendillo",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
         "roles": [
           "actor"
         ]
