@@ -416412,6 +416412,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
         "id": "mt872906",
         "type": "movie",
         "title": "Jawan",
@@ -592046,6 +592057,66 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2194587": {
+    "name": "Sofia Assirelli",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "writer"
+        ]
+      }
+    ]
+  },
+  "p6697404": {
+    "name": "Filippo Aureli",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3187656": {
+    "name": "Vadivel Murugan",
+    "img": "/h7Il1Vj3xZkBnfALq7hqM7cR0Jk.jpg",
+    "birthday": "1983-07-05",
+    "deathday": null,
+    "age": 43,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
         "roles": [
           "actor"
         ]

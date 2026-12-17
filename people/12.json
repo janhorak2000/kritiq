@@ -366994,6 +366994,17 @@
     "age": 66,
     "works": [
       {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt847726",
         "type": "movie",
         "title": "12th Man",
@@ -510712,6 +510723,46 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3590962": {
+    "name": "Rithvik",
+    "img": "/9j9GPeTCDcqBW5TMDoQwz30usT7.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2250678": {
+    "name": "Noble K. James",
+    "img": "/2q69OOHeK8NQ9lZsN9ZETw1qce3.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
         "roles": [
           "actor"
         ]

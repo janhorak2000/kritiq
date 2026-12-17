@@ -442682,6 +442682,17 @@
     "age": 48,
     "works": [
       {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt872906",
         "type": "movie",
         "title": "Jawan",
@@ -479786,6 +479797,17 @@
     "deathday": null,
     "age": 50,
     "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt656113",
         "type": "movie",
@@ -706882,6 +706904,17 @@
         "roles": [
           "actor"
         ]
+      },
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
       }
     ]
   },
@@ -707653,6 +707686,128 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4523459": {
+    "name": "Antonio Perna",
+    "img": "/lo8LTCFfV670nxkER4aSasezPzD.jpg",
+    "birthday": "1984-05-31",
+    "deathday": null,
+    "age": 42,
+    "works": [
+      {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st248416",
+        "type": "show",
+        "title": "Překroucený příběh Amandy Knox",
+        "year": 2025,
+        "score": 67,
+        "poster": "https://image.tmdb.org/t/p/w342/1VRjAHcD5AxbBZvJMdHJQA8OCJM.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st247662",
+        "type": "show",
+        "title": "Hotel Costiera",
+        "year": 2025,
+        "score": 65,
+        "poster": "https://image.tmdb.org/t/p/w342/biWik6unl9bLfpJVCNvjso2GhAE.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1495137": {
+    "name": "Ermanno Curti",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2298643": {
+    "name": "Hakkim Shajahan",
+    "img": "/reEowrr3Gw4vKFfVUOhIT4EM4Es.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3199752": {
+    "name": "Saravana Vel",
+    "img": "/cC4vssFZTESrimv5eQ4WgJ7lUCL.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5769506": {
+    "name": "Chaithra Praveen",
+    "img": "/10iTMX9udJOsRkvk4RVgEZOC5BK.jpg",
+    "birthday": "1997-02-18",
+    "deathday": null,
+    "age": 29,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
         "roles": [
           "actor"
         ]
@@ -896703,37 +896858,6 @@
         "year": 2025,
         "score": 67,
         "poster": "https://image.tmdb.org/t/p/w342/1VRjAHcD5AxbBZvJMdHJQA8OCJM.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4523459": {
-    "name": "Antonio Perna",
-    "img": "/lo8LTCFfV670nxkER4aSasezPzD.jpg",
-    "birthday": "1984-05-31",
-    "deathday": null,
-    "age": 42,
-    "works": [
-      {
-        "id": "st248416",
-        "type": "show",
-        "title": "Překroucený příběh Amandy Knox",
-        "year": 2025,
-        "score": 67,
-        "poster": "https://image.tmdb.org/t/p/w342/1VRjAHcD5AxbBZvJMdHJQA8OCJM.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st247662",
-        "type": "show",
-        "title": "Hotel Costiera",
-        "year": 2025,
-        "score": 65,
-        "poster": "https://image.tmdb.org/t/p/w342/biWik6unl9bLfpJVCNvjso2GhAE.jpg",
         "roles": [
           "actor"
         ]

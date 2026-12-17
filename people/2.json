@@ -99888,6 +99888,17 @@
     "age": 61,
     "works": [
       {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt873126",
         "type": "movie",
         "title": "Moje jméno je Vendetta",
@@ -187674,6 +187685,17 @@
     "deathday": null,
     "age": 76,
     "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt135718",
         "type": "movie",
@@ -676739,6 +676761,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt872906",
         "type": "movie",
         "title": "Jawan",
@@ -708803,6 +708836,47 @@
         "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
         "roles": [
           "actor"
+        ]
+      }
+    ]
+  },
+  "p1208748": {
+    "name": "Jacopo Bonvicini",
+    "img": "/4nFe8dB4APn2iRtw6e1j8lPCshJ.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1620662",
+        "type": "movie",
+        "title": "Tým snů",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+        "roles": [
+          "director"
+        ]
+      }
+    ]
+  },
+  "p1378577": {
+    "name": "Nelson Dilipkumar",
+    "img": "/n0T7BQnWXPr4yhezpVzoqklxwTe.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "director",
+          "writer"
         ]
       }
     ]
