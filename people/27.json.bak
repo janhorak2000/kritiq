@@ -261239,6 +261239,17 @@
     "age": 41,
     "works": [
       {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "st213635",
         "type": "show",
         "title": "Policie v khaki: Případ Bihár",
@@ -433039,6 +433050,46 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3269294": {
+    "name": "Bjorn Surrao",
+    "img": "/6hduPM0sHGKMhgBgqGg0bPPC1Fr.jpg",
+    "birthday": "1992-04-14",
+    "deathday": null,
+    "age": 34,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1899068": {
+    "name": "Gurbani Judge",
+    "img": "/vV8ohzVAaTCWG4rbYiIk2veBGSr.jpg",
+    "birthday": "1987-11-29",
+    "deathday": null,
+    "age": 39,
+    "works": [
+      {
+        "id": "mt1234139",
+        "type": "movie",
+        "title": "ஜெயிலர் 2",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
         "roles": [
           "actor"
         ]
