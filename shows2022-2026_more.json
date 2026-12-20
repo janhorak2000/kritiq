@@ -573864,5 +573864,344 @@
       }
     ],
     "reviews": []
+  },
+  {
+    "title": "Frisco King",
+    "country": "USA",
+    "tmdb_id": 296244,
+    "imdb_id": "tt37196475",
+    "year": 2026,
+    "date": "2026-12-18",
+    "score": null,
+    "genre": "Krimi",
+    "runtime_min": null,
+    "runtime_max": null,
+    "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 930009,
+      "name": "Christina Alexandra Voros",
+      "image": "https://image.tmdb.org/t/p/w300/9HIKusstJZZaT70y702KRcLCSsW.jpg"
+    },
+    "composer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "writer": {
+      "id": 1215399,
+      "name": "Taylor Sheridan",
+      "image": "https://image.tmdb.org/t/p/w300/enrOQII7bCIf7U0WbdxiuXGfzrs.jpg"
+    },
+    "actors": [
+      {
+        "id": 2231,
+        "name": "Samuel L. Jackson",
+        "birthday": "1948-12-21",
+        "deathday": null,
+        "age": 77,
+        "image": "https://image.tmdb.org/t/p/w300/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+      },
+      {
+        "id": 2659895,
+        "name": "Asa Germann",
+        "birthday": "1997-12-27",
+        "deathday": null,
+        "age": 28,
+        "image": "https://image.tmdb.org/t/p/w300/beruMi4gO1yHDgBGMqx62bXD3BM.jpg"
+      },
+      {
+        "id": 79498,
+        "name": "Kai Caster",
+        "birthday": "1999-07-13",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
+      },
+      {
+        "id": 3721582,
+        "name": "Savanna Gann",
+        "birthday": "1999-06-24",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
+      },
+      {
+        "id": 3591923,
+        "name": "Lilah Pate",
+        "birthday": "2003-09-29",
+        "deathday": null,
+        "age": 23,
+        "image": "https://image.tmdb.org/t/p/w300/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
+      },
+      {
+        "id": 16483,
+        "name": "Sylvester Stallone",
+        "birthday": "1946-07-06",
+        "deathday": null,
+        "age": 80,
+        "image": "https://image.tmdb.org/t/p/w300/gn3pDWthJqR0VDYGViGD3048og7.jpg"
+      },
+      {
+        "id": 9828,
+        "name": "Garrett Hedlund",
+        "birthday": "1984-09-03",
+        "deathday": null,
+        "age": 42,
+        "image": "https://image.tmdb.org/t/p/w300/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
+      },
+      {
+        "id": 3479133,
+        "name": "Jay Will",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+      },
+      {
+        "id": 37937,
+        "name": "Gregory Alan Williams",
+        "birthday": "1956-06-12",
+        "deathday": null,
+        "age": 70,
+        "image": "https://image.tmdb.org/t/p/w300/3IM9qtI4c4zgraPNtRI3kCPivAo.jpg"
+      },
+      {
+        "id": 92614,
+        "name": "Dawn Olivieri",
+        "birthday": "1981-02-08",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/tet7ZVbzhLWwT44m9j94folyl5N.jpg"
+      },
+      {
+        "id": 1427673,
+        "name": "Isaac Keys",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/6t8QJG7rai1iTyjkxUrzOmsGIGu.jpg"
+      },
+      {
+        "id": 2090763,
+        "name": "Xavier Avila",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/iAHrwMqRmgjtDmCEW2rgrjGI3Ze.jpg"
+      },
+      {
+        "id": 1378648,
+        "name": "Johnny Cannizzaro",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/5erFMGZrvg7EipJWhLDgpo8ktfB.jpg"
+      },
+      {
+        "id": 21298,
+        "name": "Ryan Kennedy",
+        "birthday": "1982-12-06",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/sDQLVhb6tJ6Rf2cqDq9rlqDR1S.jpg"
+      },
+      {
+        "id": 747,
+        "name": "Alex Hyde-White",
+        "birthday": "1959-01-30",
+        "deathday": null,
+        "age": 67,
+        "image": "https://image.tmdb.org/t/p/w300/AjLhPmtUs94sQeHZ7PPnU7yK8o8.jpg"
+      },
+      {
+        "id": 1891547,
+        "name": "Gavin White",
+        "birthday": "2005-01-04",
+        "deathday": null,
+        "age": 21,
+        "image": "https://image.tmdb.org/t/p/w300/yzgM2WWYrR8PaE0QTpsSkYz7xke.jpg"
+      },
+      {
+        "id": 6128040,
+        "name": "Chris Coley",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1534865,
+        "name": "Maribeth Ayers",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 5611252,
+        "name": "Brant Brantley",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/uGiSojHY7inSCK7WrqxQuvb5ib9.jpg"
+      },
+      {
+        "id": 3183042,
+        "name": "Laith Wallschleger",
+        "birthday": "1992-03-15",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/5Fwo0wLkdKVNuH4Go2W3t18hnEw.jpg"
+      },
+      {
+        "id": 1952342,
+        "name": "Matthew Paul Martinez",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/6cS9KZhcS9lkBeYf0v0wpJj0whW.jpg"
+      },
+      {
+        "id": 4664196,
+        "name": "Kevin Cheatham",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4373175,
+        "name": "Austin Valli",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/fFxF2dOWYnJyCQtQ6exSlYM59Oz.jpg"
+      },
+      {
+        "id": 4407846,
+        "name": "Jalon Clark",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2407844,
+        "name": "Jacob Daniels",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/xTlY9MGsrLS8dr4vtER5oWrhy9N.jpg"
+      },
+      {
+        "id": 6751300,
+        "name": "Ifesimi Yessuff",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2399828,
+        "name": "Kimani Bradley",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2909428,
+        "name": "Marquel Skinner",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/7xTWNUbH4BKaSHWZlpTsyIgjmcU.jpg"
+      },
+      {
+        "id": 6706992,
+        "name": "Jake Elliot Slaughter",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3354658,
+        "name": "Cameron Cobb",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3382638,
+        "name": "Cosette Abinante",
+        "birthday": "2013-01-21",
+        "deathday": null,
+        "age": 13,
+        "image": ""
+      },
+      {
+        "id": 6141426,
+        "name": "Isabella Ecklund",
+        "birthday": "2015-10-24",
+        "deathday": null,
+        "age": 11,
+        "image": "https://image.tmdb.org/t/p/w300/1LxYbzuplaWwPCXl0lON2QHJi8W.jpg"
+      },
+      {
+        "id": 6751303,
+        "name": "Joie Rettig",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2906988,
+        "name": "Tim Rogan",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/3EY4K1MpU8wtBSGgCEfKkiWDrk.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Příběhy českých alb",
+    "country": "Česko",
+    "tmdb_id": 346264,
+    "imdb_id": null,
+    "year": 2026,
+    "date": "2026-10-30",
+    "score": null,
+    "genre": "Dokumentární",
+    "runtime_min": null,
+    "runtime_max": null,
+    "poster": "",
+    "gallery": [],
+    "summary": "Osmidílný dokumentární cyklus, v němž průvodce Milan Cais nahlíží do zákulisí vzniku osmi kultovních českých hudebních alb populární hudby od 90. let do současnosti, která nejen ovlivnila tuzemskou hudební scénu, ale formovala i celé generace fanoušků a muzikantů. Propojení osobních příběhů interpretů a peripetií vzniku konkrétního alba, unikátních dobových archivních materiálů a zároveň představení klíčového hudebního studia, v němž byla nahrávka realizována. První díl se bude věnovat Vladimíru Mišíkovi a jeho albu \"Jednou tě potkám\" (2019), druhý Lence Dusilové a albu \"Baromantika\" (2011), třetí Prago Union a albu \"HDP\" (2005), čtvrtý Ewě Farné a albu \"Umami\" (2021) a pátý kapele Priessnitz a albu \"Hexe\" (1994). Šestý díl představí album \"Why Be In When You Could Be Out\" (2000) kapely Monkey Business, sedmý \"Made In Valmez\" (1991) Mňágy & Žďorp a osmý album \"Corrida\" (2006) kapely Kabát.",
+    "director": {
+      "id": 2078340,
+      "name": "Šimon Šafránek",
+      "image": ""
+    },
+    "composer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "writer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "actors": [],
+    "reviews": []
   }
 ]
