@@ -24915,6 +24915,37 @@
       }
     ]
   },
+  "p4082307": {
+    "name": "Stevie Dore",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1022256",
+        "type": "movie",
+        "title": "Selena Gomez: My Mind & Me",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt455656",
+        "type": "movie",
+        "title": "#realityhigh",
+        "year": 2017,
+        "score": 51,
+        "poster": "https://image.tmdb.org/t/p/w342/6WOWnBdR3I9gNhxbfStuUgpIv4O.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p175630": {
     "name": "Charlie Talbert",
     "img": "/4OHHVt0BtpfSYcOTbQTejplFEtD.jpg",
@@ -31159,23 +31190,23 @@
         ]
       },
       {
-        "id": "mt837335",
-        "type": "movie",
-        "title": "Chiméra",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "mt925263",
         "type": "movie",
         "title": "Il sol dell'avvenire",
         "year": 2023,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/p8SymFMIRs2DQbpqLCeqNGdUupG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt837335",
+        "type": "movie",
+        "title": "Chiméra",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
         "roles": [
           "actor"
         ]
@@ -74991,6 +75022,17 @@
     "age": null,
     "works": [
       {
+        "id": "mt1625106",
+        "type": "movie",
+        "title": "Permafrost",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+        "roles": [
+          "director"
+        ]
+      },
+      {
         "id": "mt1161048",
         "type": "movie",
         "title": "Seminář",
@@ -100478,6 +100520,90 @@
       }
     ]
   },
+  "p216979": {
+    "name": "Stephen Phillips",
+    "img": "/cHHJDSm18g18s5t44nKBmq6FQtF.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1151031",
+        "type": "movie",
+        "title": "Vrať mi ji",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/2nTo7jACbt5OG8zeSyS9c2zC8xQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st206903",
+        "type": "show",
+        "title": "Záchranná mise v thajské jeskyni",
+        "year": 2022,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/vKzgazvDuQgN9N7l13G1LoOUvFC.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt301730",
+        "type": "movie",
+        "title": "Turkey Shoot",
+        "year": 2014,
+        "score": 37,
+        "poster": "https://image.tmdb.org/t/p/w342/8f3twszUfCtInJo0VB1Bz3ptx0e.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt73454",
+        "type": "movie",
+        "title": "X",
+        "year": 2011,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/nvU6uTwSpMpitM6mnuYXb1LgxxX.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p112666": {
+    "name": "Nathan O'Keefe",
+    "img": "/3itlxZbzgO8lgow1DD2VAcysV9v.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1151031",
+        "type": "movie",
+        "title": "Vrať mi ji",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/2nTo7jACbt5OG8zeSyS9c2zC8xQ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt34595",
+        "type": "movie",
+        "title": "Alexandra's Project",
+        "year": 2003,
+        "score": 65,
+        "poster": "https://image.tmdb.org/t/p/w342/sao0EIQ94kcSjMABVvAZJDmaAIU.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1947483": {
     "name": "Lawrence Gilligan",
     "img": "/vmX0HEgCYKV0JmK8YfzEEcFiIe4.jpg",
@@ -111440,70 +111566,6 @@
         "poster": "https://image.tmdb.org/t/p/w342/n6PQQ1ROsuZtyytQBZ1anGRfJIa.jpg",
         "roles": [
           "director"
-        ]
-      }
-    ]
-  },
-  "p1828760": {
-    "name": "Jeremy Zuckerman",
-    "img": "/rvOUD2lsJiq8bq2JJlyjEFlhaQE.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt980431",
-        "type": "movie",
-        "title": "Legenda o Aangovi: Poslední vládce větru",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "mt670426",
-        "type": "movie",
-        "title": "Lucky",
-        "year": 2020,
-        "score": 49,
-        "poster": "https://image.tmdb.org/t/p/w342/4cOWAuejsbqbzQ1AVb46mtglHOR.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "st62823",
-        "type": "show",
-        "title": "Scream",
-        "year": 2015,
-        "score": 70,
-        "poster": "https://image.tmdb.org/t/p/w342/cb2WD75HjajBmFtPzfU5ukGqfeo.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "st33880",
-        "type": "show",
-        "title": "Legenda Korry",
-        "year": 2012,
-        "score": 83,
-        "poster": "https://image.tmdb.org/t/p/w342/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "st246",
-        "type": "show",
-        "title": "Avatar: Legenda o Aangovi",
-        "year": 2005,
-        "score": 90,
-        "poster": "https://image.tmdb.org/t/p/w342/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
-        "roles": [
-          "composer"
         ]
       }
     ]
@@ -185945,37 +186007,6 @@
       }
     ]
   },
-  "p4082307": {
-    "name": "Stevie Dore",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1022256",
-        "type": "movie",
-        "title": "Selena Gomez: My Mind & Me",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt455656",
-        "type": "movie",
-        "title": "#realityhigh",
-        "year": 2017,
-        "score": 51,
-        "poster": "https://image.tmdb.org/t/p/w342/6WOWnBdR3I9gNhxbfStuUgpIv4O.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1303070": {
     "name": "Pooneh Hajimohammadi",
     "img": "/hTl6O7tY731bHN2gj4160iqBdRr.jpg",
@@ -211889,6 +211920,70 @@
         "poster": "https://image.tmdb.org/t/p/w342/3eg0kGC2Xh0vhydJHO37Sp4cmMt.jpg",
         "roles": [
           "actor"
+        ]
+      }
+    ]
+  },
+  "p1828760": {
+    "name": "Jeremy Zuckerman",
+    "img": "/rvOUD2lsJiq8bq2JJlyjEFlhaQE.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt980431",
+        "type": "movie",
+        "title": "Legenda o Aangovi: Poslední vládce větru",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "mt670426",
+        "type": "movie",
+        "title": "Lucky",
+        "year": 2020,
+        "score": 49,
+        "poster": "https://image.tmdb.org/t/p/w342/4cOWAuejsbqbzQ1AVb46mtglHOR.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "st62823",
+        "type": "show",
+        "title": "Scream",
+        "year": 2015,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/cb2WD75HjajBmFtPzfU5ukGqfeo.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "st33880",
+        "type": "show",
+        "title": "Legenda Korry",
+        "year": 2012,
+        "score": 83,
+        "poster": "https://image.tmdb.org/t/p/w342/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "st246",
+        "type": "show",
+        "title": "Avatar: Legenda o Aangovi",
+        "year": 2005,
+        "score": 90,
+        "poster": "https://image.tmdb.org/t/p/w342/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+        "roles": [
+          "composer"
         ]
       }
     ]
@@ -256823,90 +256918,6 @@
         "year": 2025,
         "score": 72,
         "poster": "https://image.tmdb.org/t/p/w342/zESeKKQWXfAgZMUhnZ9AvU1nYtw.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p216979": {
-    "name": "Stephen Phillips",
-    "img": "/cHHJDSm18g18s5t44nKBmq6FQtF.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1151031",
-        "type": "movie",
-        "title": "Vrať mi ji",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/2nTo7jACbt5OG8zeSyS9c2zC8xQ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st206903",
-        "type": "show",
-        "title": "Záchranná mise v thajské jeskyni",
-        "year": 2022,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/vKzgazvDuQgN9N7l13G1LoOUvFC.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt301730",
-        "type": "movie",
-        "title": "Turkey Shoot",
-        "year": 2014,
-        "score": 37,
-        "poster": "https://image.tmdb.org/t/p/w342/8f3twszUfCtInJo0VB1Bz3ptx0e.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt73454",
-        "type": "movie",
-        "title": "X",
-        "year": 2011,
-        "score": 55,
-        "poster": "https://image.tmdb.org/t/p/w342/nvU6uTwSpMpitM6mnuYXb1LgxxX.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p112666": {
-    "name": "Nathan O'Keefe",
-    "img": "/3itlxZbzgO8lgow1DD2VAcysV9v.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1151031",
-        "type": "movie",
-        "title": "Vrať mi ji",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/2nTo7jACbt5OG8zeSyS9c2zC8xQ.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt34595",
-        "type": "movie",
-        "title": "Alexandra's Project",
-        "year": 2003,
-        "score": 65,
-        "poster": "https://image.tmdb.org/t/p/w342/sao0EIQ94kcSjMABVvAZJDmaAIU.jpg",
         "roles": [
           "actor"
         ]
