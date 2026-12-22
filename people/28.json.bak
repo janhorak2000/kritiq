@@ -19083,46 +19083,6 @@
       }
     ]
   },
-  "p4803223": {
-    "name": "Franklin Delano Floyd",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt988046",
-        "type": "movie",
-        "title": "Ta dívka z fotky",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5983160": {
-    "name": "Sandra Willet",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt988046",
-        "type": "movie",
-        "title": "Ta dívka z fotky",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p5225370": {
     "name": "Gagik Ginosyan",
     "img": null,
@@ -20123,6 +20083,46 @@
         "year": 2022,
         "score": 73,
         "poster": "https://image.tmdb.org/t/p/w342/njOC1bUGuu61hy2SLULuXd7IjJM.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3514166": {
+    "name": "Forouzan Jamshidnejad",
+    "img": "/7Ckmfcqtb6Pso2gT2a4K8onc9FQ.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1688001": {
+    "name": "Farhad Faghih Habibi",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
         "roles": [
           "actor"
         ]
@@ -55108,23 +55108,23 @@
         ]
       },
       {
-        "id": "mt798362",
-        "type": "movie",
-        "title": "Dcera divočiny",
-        "year": 2023,
-        "score": 59,
-        "poster": "https://image.tmdb.org/t/p/w342/fh5I3dtFNNUzKqIrMxIVdlHaOEr.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
         "id": "mt976581",
         "type": "movie",
         "title": "Femme",
         "year": 2023,
         "score": 73,
         "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+        "roles": [
+          "composer"
+        ]
+      },
+      {
+        "id": "mt798362",
+        "type": "movie",
+        "title": "Dcera divočiny",
+        "year": 2023,
+        "score": 59,
+        "poster": "https://image.tmdb.org/t/p/w342/fh5I3dtFNNUzKqIrMxIVdlHaOEr.jpg",
         "roles": [
           "composer"
         ]
@@ -68725,23 +68725,23 @@
         ]
       },
       {
-        "id": "mt1241436",
-        "type": "movie",
-        "title": "Válka",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "mt1199869",
         "type": "movie",
         "title": "Eye for an Eye",
         "year": 2025,
         "score": 47,
         "poster": "https://image.tmdb.org/t/p/w342/lpepbfVziHJLhVoxTEKs8ok00iu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1241436",
+        "type": "movie",
+        "title": "Válka",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
         "roles": [
           "actor"
         ]
@@ -78267,122 +78267,149 @@
       }
     ]
   },
-  "p4547451": {
-    "name": "Antje Falk",
-    "img": null,
-    "birthday": null,
+  "p2910222": {
+    "name": "Luis Torrecilla",
+    "img": "/gwsPZLWd3XQJQwJ3sN3tAN2YYKA.jpg",
+    "birthday": "1980-11-08",
     "deathday": null,
-    "age": null,
+    "age": 45,
     "works": [
       {
-        "id": "mt467244",
+        "id": "mt976734",
         "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547473": {
-    "name": "Patryk Mika",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547484": {
-    "name": "Oscar Lebeck",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547495": {
-    "name": "Mariola Karczewska",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1942233": {
-    "name": "SungWon Cho",
-    "img": "/jh5Au9smnPwfLoPNrcJ2VsJnbhU.jpg",
-    "birthday": "1990-12-09",
-    "deathday": null,
-    "age": 35,
-    "works": [
-      {
-        "id": "mt803796",
-        "type": "movie",
-        "title": "K-pop: Lovkyně démonů",
-        "year": 2025,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+        "title": "Canary Black",
+        "year": 2024,
+        "score": 54,
+        "poster": "https://image.tmdb.org/t/p/w342/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "mt1016084",
+        "id": "mt976581",
         "type": "movie",
-        "title": "Fenomén BlackBerry",
+        "title": "Femme",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "st94810",
+        "id": "st93740",
         "type": "show",
-        "title": "Čas na dobrodružství: Daleké kraje",
-        "year": 2020,
-        "score": 86,
-        "poster": "https://image.tmdb.org/t/p/w342/jB2aWqbRWsA1bwIXTAupsOReOIM.jpg",
+        "title": "Nadace",
+        "year": 2021,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/7jawhzXYlk9Eem94p08rA0jq4m5.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1313022": {
+    "name": "Oles Sanin",
+    "img": "/8VTfpgue5oKPXeSMaYEXQvtCskT.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt815029",
+        "type": "movie",
+        "title": "Dovbuš",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
+        "roles": [
+          "director",
+          "writer"
+        ]
+      },
+      {
+        "id": "mt293122",
+        "type": "movie",
+        "title": "Povodyr",
+        "year": 2014,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/AgD21g85q0Yx66YGyKVoLsPzGIV.jpg",
+        "roles": [
+          "director"
+        ]
+      }
+    ]
+  },
+  "p58593": {
+    "name": "Ko Shibasaki",
+    "img": "/eEBNceN1MsDFibWVV3VIcEHygUW.jpg",
+    "birthday": "1981-08-05",
+    "deathday": null,
+    "age": 45,
+    "works": [
+      {
+        "id": "mt508883",
+        "type": "movie",
+        "title": "Chlapec a volavka",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/4QmyPCQa5uSYjRsxPJvu4XA1ZWJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt64686",
+        "type": "movie",
+        "title": "47 róninů",
+        "year": 2013,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/8a5afY1Z2fO19tqmI7B5NsqzNMJ.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt9694",
+        "type": "movie",
+        "title": "Zmeškaný hovor",
+        "year": 2003,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/yqjzyu3RZ9yIUpIPd2djSCsh2ay.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt37959",
+        "type": "movie",
+        "title": "Go!",
+        "year": 2001,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/1b4JNGUsy0WAuHAVK2VPNCcvPGS.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt3176",
+        "type": "movie",
+        "title": "Battle Royale",
+        "year": 2000,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/7UeK0QKD9QrjBPzA4Nz6FQhsgZb.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt45438",
+        "type": "movie",
+        "title": "Zabijáci z Tokia",
+        "year": 2000,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/68qChq7E6qGV6eLlUnhlhGHDk7E.jpg",
         "roles": [
           "actor"
         ]
@@ -127234,48 +127261,6 @@
       }
     ]
   },
-  "p2910222": {
-    "name": "Luis Torrecilla",
-    "img": "/gwsPZLWd3XQJQwJ3sN3tAN2YYKA.jpg",
-    "birthday": "1980-11-08",
-    "deathday": null,
-    "age": 45,
-    "works": [
-      {
-        "id": "mt976734",
-        "type": "movie",
-        "title": "Canary Black",
-        "year": 2024,
-        "score": 54,
-        "poster": "https://image.tmdb.org/t/p/w342/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt976581",
-        "type": "movie",
-        "title": "Femme",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st93740",
-        "type": "show",
-        "title": "Nadace",
-        "year": 2021,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/7jawhzXYlk9Eem94p08rA0jq4m5.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p2878586": {
     "name": "Yoo Yeon",
     "img": "/sCfAcXsYlSmXsONGAfa0m33HmXg.jpg",
@@ -138439,46 +138424,6 @@
         "year": 2024,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/naiLifWW8AEEuO0Ej0JQ94oenG9.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5304273": {
-    "name": "Amira Dutton",
-    "img": "/e3wDSILPO7zmrbzKcILUJGXdGtv.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1241436",
-        "type": "movie",
-        "title": "Válka",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5367094": {
-    "name": "Marton Virag",
-    "img": null,
-    "birthday": "1994-11-29",
-    "deathday": null,
-    "age": 31,
-    "works": [
-      {
-        "id": "mt1241436",
-        "type": "movie",
-        "title": "Válka",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
         "roles": [
           "actor"
         ]
@@ -153715,205 +153660,55 @@
       }
     ]
   },
-  "p3363092": {
-    "name": "Kwesi Skinner",
+  "p1554131": {
+    "name": "Roger Goula",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt1792170",
+        "id": "mt1503762",
         "type": "movie",
-        "title": "Model Citizen",
+        "title": "Rozum a cit",
         "year": 2026,
         "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/tFZYaRLR1QwliMA3uoQ7qkyNjNI.jpg",
         "roles": [
-          "actor"
+          "composer"
         ]
-      }
-    ]
-  },
-  "p2775164": {
-    "name": "Román Zaragoza",
-    "img": "/uWkOkSLqj2POMqkeLk5E5UJzebv.jpg",
-    "birthday": "1996-05-08",
-    "deathday": null,
-    "age": 30,
-    "works": [
+      },
       {
-        "id": "mt980431",
+        "id": "mt535265",
         "type": "movie",
-        "title": "Legenda o Aangovi: Poslední vládce větru",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+        "title": "Anonymní zabijáci",
+        "year": 2019,
+        "score": 40,
+        "poster": "https://image.tmdb.org/t/p/w342/wpFabJf2J82j4qJyYIMFexmJ8BT.jpg",
         "roles": [
-          "actor"
+          "composer"
         ]
       },
       {
-        "id": "st126027",
-        "type": "show",
-        "title": "Ghosts",
-        "year": 2021,
-        "score": 79,
-        "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st35279",
-        "type": "show",
-        "title": "Austin a Ally",
-        "year": 2011,
-        "score": 61,
-        "poster": "https://image.tmdb.org/t/p/w342/73LDHDdvpKNc8RXNPciTWFTEDIV.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p220914": {
-    "name": "Peta Sergeant",
-    "img": "/owkSN29t7P6hpazZKsUMt7FybrP.jpg",
-    "birthday": "1980-01-01",
-    "deathday": null,
-    "age": 46,
-    "works": [
-      {
-        "id": "mt980431",
+        "id": "mt341077",
         "type": "movie",
-        "title": "Legenda o Aangovi: Poslední vládce větru",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1377237",
-        "type": "movie",
-        "title": "Runner",
-        "year": 2026,
-        "score": 84,
-        "poster": "https://image.tmdb.org/t/p/w342/yBKMAIj7clP42UkFejhGDBBoTpb.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt634244",
-        "type": "movie",
-        "title": "Heavenquest: A Pilgrim's Progress",
-        "year": 2020,
-        "score": 35,
-        "poster": "https://image.tmdb.org/t/p/w342/cLDPLia17AwMqSaRHccyAlInkch.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st71694",
-        "type": "show",
-        "title": "Sněží!",
-        "year": 2017,
-        "score": 85,
-        "poster": "https://image.tmdb.org/t/p/w342/jUG7MYagUpOGczKBm2fQ8R4lrKY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st62688",
-        "type": "show",
-        "title": "Supergirl",
+        "title": "Tiger House",
         "year": 2015,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/90mSQajf4STPROA6H7Hh8OvyWdK.jpg",
+        "score": 52,
+        "poster": "https://image.tmdb.org/t/p/w342/heqehuEfbg2283Z9hFmsVuv3UE3.jpg",
         "roles": [
-          "actor"
+          "composer"
         ]
       },
       {
-        "id": "mt199578",
+        "id": "mt343724",
         "type": "movie",
-        "title": "Patrick",
-        "year": 2013,
-        "score": 49,
-        "poster": "https://image.tmdb.org/t/p/w342/7qBKs8ziqHEYydJJnRyTo6IGpFC.jpg",
+        "title": "Brand New-U",
+        "year": 2015,
+        "score": 38,
+        "poster": "https://image.tmdb.org/t/p/w342/fQANKfPEUTvm2SdPZKDHRhO0N2g.jpg",
         "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st57754",
-        "type": "show",
-        "title": "Once Upon a Time in Wonderland",
-        "year": 2013,
-        "score": 69,
-        "poster": "https://image.tmdb.org/t/p/w342/p0Tq3A9CzvzjGWR3L7xBuqIAoJT.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st46896",
-        "type": "show",
-        "title": "Původní",
-        "year": 2013,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/hMwymADXbru6jdxYNIoN1pp7FQ7.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt10679",
-        "type": "movie",
-        "title": "Iron Sky",
-        "year": 2012,
-        "score": 59,
-        "poster": "https://image.tmdb.org/t/p/w342/hVDJM29BSbET4FzI24xLuWSmDUR.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt138496",
-        "type": "movie",
-        "title": "Crawlspace",
-        "year": 2012,
-        "score": 48,
-        "poster": "https://image.tmdb.org/t/p/w342/bO7buGzOASNZIhM994zChemLzml.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt26264",
-        "type": "movie",
-        "title": "Král džungle 2",
-        "year": 2003,
-        "score": 34,
-        "poster": "https://image.tmdb.org/t/p/w342/hMJbCWC9EpkVNKM3KaIOElCQIrT.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st2925",
-        "type": "show",
-        "title": "Pán šelem",
-        "year": 1999,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/kp0BYJwFfPlkSejAoIGc2GR77bD.jpg",
-        "roles": [
-          "actor"
+          "composer"
         ]
       }
     ]
@@ -290200,59 +289995,6 @@
       }
     ]
   },
-  "p1554131": {
-    "name": "Roger Goula",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1503762",
-        "type": "movie",
-        "title": "Rozum a cit",
-        "year": 2026,
-        "score": 77,
-        "poster": "https://image.tmdb.org/t/p/w342/tFZYaRLR1QwliMA3uoQ7qkyNjNI.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "mt535265",
-        "type": "movie",
-        "title": "Anonymní zabijáci",
-        "year": 2019,
-        "score": 40,
-        "poster": "https://image.tmdb.org/t/p/w342/wpFabJf2J82j4qJyYIMFexmJ8BT.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "mt341077",
-        "type": "movie",
-        "title": "Tiger House",
-        "year": 2015,
-        "score": 52,
-        "poster": "https://image.tmdb.org/t/p/w342/heqehuEfbg2283Z9hFmsVuv3UE3.jpg",
-        "roles": [
-          "composer"
-        ]
-      },
-      {
-        "id": "mt343724",
-        "type": "movie",
-        "title": "Brand New-U",
-        "year": 2015,
-        "score": 38,
-        "poster": "https://image.tmdb.org/t/p/w342/fQANKfPEUTvm2SdPZKDHRhO0N2g.jpg",
-        "roles": [
-          "composer"
-        ]
-      }
-    ]
-  },
   "p1509438": {
     "name": "Laura James",
     "img": "/nzRkVqfIbLhAn9NQvqmrSTfg6Kw.jpg",
@@ -302789,6 +302531,147 @@
         "year": 2020,
         "score": 38,
         "poster": "https://image.tmdb.org/t/p/w342/mkG0xsFoony3JhCPmP7V4JkN9hB.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p220914": {
+    "name": "Peta Sergeant",
+    "img": "/owkSN29t7P6hpazZKsUMt7FybrP.jpg",
+    "birthday": "1980-01-01",
+    "deathday": null,
+    "age": 46,
+    "works": [
+      {
+        "id": "mt1377237",
+        "type": "movie",
+        "title": "Runner",
+        "year": 2026,
+        "score": 84,
+        "poster": "https://image.tmdb.org/t/p/w342/yBKMAIj7clP42UkFejhGDBBoTpb.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt980431",
+        "type": "movie",
+        "title": "Legenda o Aangovi: Poslední vládce větru",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt634244",
+        "type": "movie",
+        "title": "Heavenquest: A Pilgrim's Progress",
+        "year": 2020,
+        "score": 35,
+        "poster": "https://image.tmdb.org/t/p/w342/cLDPLia17AwMqSaRHccyAlInkch.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st71694",
+        "type": "show",
+        "title": "Sněží!",
+        "year": 2017,
+        "score": 85,
+        "poster": "https://image.tmdb.org/t/p/w342/jUG7MYagUpOGczKBm2fQ8R4lrKY.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st62688",
+        "type": "show",
+        "title": "Supergirl",
+        "year": 2015,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/90mSQajf4STPROA6H7Hh8OvyWdK.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt199578",
+        "type": "movie",
+        "title": "Patrick",
+        "year": 2013,
+        "score": 49,
+        "poster": "https://image.tmdb.org/t/p/w342/7qBKs8ziqHEYydJJnRyTo6IGpFC.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st57754",
+        "type": "show",
+        "title": "Once Upon a Time in Wonderland",
+        "year": 2013,
+        "score": 69,
+        "poster": "https://image.tmdb.org/t/p/w342/p0Tq3A9CzvzjGWR3L7xBuqIAoJT.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st46896",
+        "type": "show",
+        "title": "Původní",
+        "year": 2013,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/hMwymADXbru6jdxYNIoN1pp7FQ7.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt10679",
+        "type": "movie",
+        "title": "Iron Sky",
+        "year": 2012,
+        "score": 59,
+        "poster": "https://image.tmdb.org/t/p/w342/hVDJM29BSbET4FzI24xLuWSmDUR.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt138496",
+        "type": "movie",
+        "title": "Crawlspace",
+        "year": 2012,
+        "score": 48,
+        "poster": "https://image.tmdb.org/t/p/w342/bO7buGzOASNZIhM994zChemLzml.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt26264",
+        "type": "movie",
+        "title": "Král džungle 2",
+        "year": 2003,
+        "score": 34,
+        "poster": "https://image.tmdb.org/t/p/w342/hMJbCWC9EpkVNKM3KaIOElCQIrT.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st2925",
+        "type": "show",
+        "title": "Pán šelem",
+        "year": 1999,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/kp0BYJwFfPlkSejAoIGc2GR77bD.jpg",
         "roles": [
           "actor"
         ]
@@ -367932,40 +367815,40 @@
       }
     ]
   },
-  "p3514166": {
-    "name": "Forouzan Jamshidnejad",
-    "img": "/7Ckmfcqtb6Pso2gT2a4K8onc9FQ.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt889699",
-        "type": "movie",
-        "title": "Svatý pavouk",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1688001": {
-    "name": "Farhad Faghih Habibi",
+  "p4803223": {
+    "name": "Franklin Delano Floyd",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt889699",
+        "id": "mt988046",
         "type": "movie",
-        "title": "Svatý pavouk",
+        "title": "Ta dívka z fotky",
         "year": 2022,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5983160": {
+    "name": "Sandra Willet",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt988046",
+        "type": "movie",
+        "title": "Ta dívka z fotky",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
         "roles": [
           "actor"
         ]
@@ -368712,107 +368595,122 @@
       }
     ]
   },
-  "p1313022": {
-    "name": "Oles Sanin",
-    "img": "/8VTfpgue5oKPXeSMaYEXQvtCskT.jpg",
+  "p4547451": {
+    "name": "Antje Falk",
+    "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt815029",
+        "id": "mt467244",
         "type": "movie",
-        "title": "Dovbuš",
+        "title": "Zóna zájmu",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
-          "director",
-          "writer"
-        ]
-      },
-      {
-        "id": "mt293122",
-        "type": "movie",
-        "title": "Povodyr",
-        "year": 2014,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/AgD21g85q0Yx66YGyKVoLsPzGIV.jpg",
-        "roles": [
-          "director"
+          "actor"
         ]
       }
     ]
   },
-  "p58593": {
-    "name": "Ko Shibasaki",
-    "img": "/eEBNceN1MsDFibWVV3VIcEHygUW.jpg",
-    "birthday": "1981-08-05",
+  "p4547473": {
+    "name": "Patryk Mika",
+    "img": null,
+    "birthday": null,
     "deathday": null,
-    "age": 45,
+    "age": null,
     "works": [
       {
-        "id": "mt508883",
+        "id": "mt467244",
         "type": "movie",
-        "title": "Chlapec a volavka",
+        "title": "Zóna zájmu",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/4QmyPCQa5uSYjRsxPJvu4XA1ZWJ.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
           "actor"
         ]
-      },
+      }
+    ]
+  },
+  "p4547484": {
+    "name": "Oscar Lebeck",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
       {
-        "id": "mt64686",
+        "id": "mt467244",
         "type": "movie",
-        "title": "47 róninů",
-        "year": 2013,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/8a5afY1Z2fO19tqmI7B5NsqzNMJ.jpg",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
           "actor"
         ]
-      },
+      }
+    ]
+  },
+  "p4547495": {
+    "name": "Mariola Karczewska",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
       {
-        "id": "mt9694",
+        "id": "mt467244",
         "type": "movie",
-        "title": "Zmeškaný hovor",
-        "year": 2003,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/yqjzyu3RZ9yIUpIPd2djSCsh2ay.jpg",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
           "actor"
         ]
-      },
+      }
+    ]
+  },
+  "p1942233": {
+    "name": "SungWon Cho",
+    "img": "/jh5Au9smnPwfLoPNrcJ2VsJnbhU.jpg",
+    "birthday": "1990-12-09",
+    "deathday": null,
+    "age": 35,
+    "works": [
       {
-        "id": "mt37959",
+        "id": "mt803796",
         "type": "movie",
-        "title": "Go!",
-        "year": 2001,
+        "title": "K-pop: Lovkyně démonů",
+        "year": 2025,
         "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/1b4JNGUsy0WAuHAVK2VPNCcvPGS.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "mt3176",
+        "id": "mt1016084",
         "type": "movie",
-        "title": "Battle Royale",
-        "year": 2000,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/7UeK0QKD9QrjBPzA4Nz6FQhsgZb.jpg",
+        "title": "Fenomén BlackBerry",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "mt45438",
-        "type": "movie",
-        "title": "Zabijáci z Tokia",
-        "year": 2000,
-        "score": null,
-        "poster": "https://image.tmdb.org/t/p/w342/68qChq7E6qGV6eLlUnhlhGHDk7E.jpg",
+        "id": "st94810",
+        "type": "show",
+        "title": "Čas na dobrodružství: Daleké kraje",
+        "year": 2020,
+        "score": 86,
+        "poster": "https://image.tmdb.org/t/p/w342/jB2aWqbRWsA1bwIXTAupsOReOIM.jpg",
         "roles": [
           "actor"
         ]
@@ -370262,6 +370160,46 @@
       }
     ]
   },
+  "p5304273": {
+    "name": "Amira Dutton",
+    "img": "/e3wDSILPO7zmrbzKcILUJGXdGtv.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1241436",
+        "type": "movie",
+        "title": "Válka",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5367094": {
+    "name": "Marton Virag",
+    "img": null,
+    "birthday": "1994-11-29",
+    "deathday": null,
+    "age": 31,
+    "works": [
+      {
+        "id": "mt1241436",
+        "type": "movie",
+        "title": "Válka",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/e05JiKcnlMLtgZpEO3OX7W6TSsF.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p1504466": {
     "name": "Howard Bilerman",
     "img": "/pOy0fCkMpaT9sDxhWKXZu6We95b.jpg",
@@ -371080,6 +371018,68 @@
         "year": 2026,
         "score": 78,
         "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3363092": {
+    "name": "Kwesi Skinner",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1792170",
+        "type": "movie",
+        "title": "Model Citizen",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2775164": {
+    "name": "Román Zaragoza",
+    "img": "/uWkOkSLqj2POMqkeLk5E5UJzebv.jpg",
+    "birthday": "1996-05-08",
+    "deathday": null,
+    "age": 30,
+    "works": [
+      {
+        "id": "mt980431",
+        "type": "movie",
+        "title": "Legenda o Aangovi: Poslední vládce větru",
+        "year": 2026,
+        "score": 77,
+        "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st126027",
+        "type": "show",
+        "title": "Ghosts",
+        "year": 2021,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st35279",
+        "type": "show",
+        "title": "Austin a Ally",
+        "year": 2011,
+        "score": 61,
+        "poster": "https://image.tmdb.org/t/p/w342/73LDHDdvpKNc8RXNPciTWFTEDIV.jpg",
         "roles": [
           "actor"
         ]
