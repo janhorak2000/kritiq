@@ -1,689 +1,5 @@
 [
   {
-    "title": "Návrat do vesmíru",
-    "tmdb_id": 950445,
-    "imdb_id": "tt18555320",
-    "year": 2022,
-    "date": "2022-04-07",
-    "score": 73,
-    "box": null,
-    "box_currency": null,
-    "country": "USA",
-    "genre": "Dokumentární",
-    "runtime": 128,
-    "poster": "https://image.tmdb.org/t/p/w342/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/iCyvdh5LSjLBp9shd1dFmLLMqhs.jpg"
-    ],
-    "summary": "Elon Musk a inženýři ze SpaceX mají za úkol dostat astronauty NASA zpátky na Mezinárodní vesmírnou stanici. Revoluce v cestování do vesmíru je tady!",
-    "director": {
-      "id": 1027910,
-      "name": "Elizabeth Chai Vasarhelyi",
-      "image": "https://image.tmdb.org/t/p/w300/hljaKxLMqS9JGYFuEIee0xi4fQg.jpg"
-    },
-    "composer": {
-      "id": 5553,
-      "name": "Harry Gregson-Williams",
-      "image": "https://image.tmdb.org/t/p/w300/xLuIAM22zCffnzPyKOSRQQYh03C.jpg"
-    },
-    "writer": {
-      "id": null,
-      "name": "",
-      "image": ""
-    },
-    "actors": [
-      {
-        "id": 57563,
-        "name": "Elon Musk",
-        "birthday": "1971-06-28",
-        "deathday": null,
-        "age": 55,
-        "image": "https://image.tmdb.org/t/p/w300/zQvLu4TvO5HcTezojFjv3esXFwE.jpg"
-      },
-      {
-        "id": 2656454,
-        "name": "Douglas Hurley",
-        "birthday": "1966-10-21",
-        "deathday": null,
-        "age": 59,
-        "image": "https://image.tmdb.org/t/p/w300/h2bUlTfk9bG8oxEI6DekoruyLmH.jpg"
-      },
-      {
-        "id": 2656453,
-        "name": "Robert Behnken",
-        "birthday": "1970-07-28",
-        "deathday": null,
-        "age": 56,
-        "image": "https://image.tmdb.org/t/p/w300/xVdDaykwOG9HicdZUEWuDep3Z1l.jpg"
-      },
-      {
-        "id": 2656455,
-        "name": "James Bridenstine",
-        "birthday": "1975-06-15",
-        "deathday": null,
-        "age": 51,
-        "image": "https://image.tmdb.org/t/p/w300/j8RXemRxz0L09HyAwcmbjvwYLqN.jpg"
-      },
-      {
-        "id": 3546204,
-        "name": "Tim Dodd",
-        "birthday": "1985-02-27",
-        "deathday": null,
-        "age": 41,
-        "image": "https://image.tmdb.org/t/p/w300/qdljUAcuJ0sPlEtqWpaUV04Oi2z.jpg"
-      },
-      {
-        "id": 3546216,
-        "name": "Hans-Jörg Koenigsmann",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/qVc1BfhndjYieFhFMOjAAcor5Zk.jpg"
-      },
-      {
-        "id": 2656456,
-        "name": "Gwynne Shotwell",
-        "birthday": "1963-11-23",
-        "deathday": null,
-        "age": 62,
-        "image": "https://image.tmdb.org/t/p/w300/fIg17J7vHpS9Rjlxfs64ki1mwn2.jpg"
-      },
-      {
-        "id": 3546239,
-        "name": "Lars Blackmore",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546278,
-        "name": "Megan McArthur",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546306,
-        "name": "Kiko Dontchev",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546308,
-        "name": "Lori Garver",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546309,
-        "name": "Karen Nyberg",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546317,
-        "name": "Balachandar Ramamurthy",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3546320,
-        "name": "Anna Menon",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 1230063,
-        "name": "Kay Bailey Hutchison",
-        "birthday": "1943-07-22",
-        "deathday": null,
-        "age": 83,
-        "image": "https://image.tmdb.org/t/p/w300/sgseXZ5VUHLZzTplFwkhaWHabUj.jpg"
-      },
-      {
-        "id": 4246688,
-        "name": "Richard Shelby",
-        "birthday": "1934-05-06",
-        "deathday": null,
-        "age": 92,
-        "image": "https://image.tmdb.org/t/p/w300/A1A5kkpwjcwW4ehrU8JV67EwjQJ.jpg"
-      }
-    ],
-    "reviews": []
-  },
-  {
-    "title": "Selena Gomez: My Mind & Me",
-    "tmdb_id": 1022256,
-    "imdb_id": "tt21819250",
-    "year": 2022,
-    "date": "2022-11-04",
-    "score": 73,
-    "box": null,
-    "box_currency": null,
-    "country": "USA",
-    "genre": "Dokumentární",
-    "runtime": 95,
-    "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/u3MWQCdHyCK7IADtat4sVmBXd9U.jpg"
-    ],
-    "summary": "Po letech života v záři reflektorů dosáhla Selena Gomez nepředstavitelné slávy. Ale právě když měla na dosah další životní vrchol, stáhl ji do temnoty nečekaný zvrat. Tento jedinečně nefiltrovaný a intimní dokument zachycuje její šestiletou cestu k novému světlu.",
-    "director": {
-      "id": 50949,
-      "name": "Alek Keshishian",
-      "image": "https://image.tmdb.org/t/p/w300/Gv5G8XiCL8BhSzq3PA9p7ek5cQ.jpg"
-    },
-    "composer": {
-      "id": null,
-      "name": "",
-      "image": ""
-    },
-    "writer": {
-      "id": 50949,
-      "name": "Alek Keshishian",
-      "image": "https://image.tmdb.org/t/p/w300/Gv5G8XiCL8BhSzq3PA9p7ek5cQ.jpg"
-    },
-    "actors": [
-      {
-        "id": 77948,
-        "name": "Selena Gomez",
-        "birthday": "1992-07-22",
-        "deathday": null,
-        "age": 34,
-        "image": "https://image.tmdb.org/t/p/w300/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
-      },
-      {
-        "id": 2748908,
-        "name": "Raquelle Stevens",
-        "birthday": "1992-03-21",
-        "deathday": null,
-        "age": 34,
-        "image": "https://image.tmdb.org/t/p/w300/khe8Ag6GRAMaEqdNT614IOl301d.jpg"
-      },
-      {
-        "id": 3768916,
-        "name": "Ashley Cook",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 557778,
-        "name": "Liana Blackburn",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 1290596,
-        "name": "Brent L. Boxberger",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5251601,
-        "name": "Devyck Bull",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5871130,
-        "name": "Mia Campagna",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5871132,
-        "name": "Rodney Chonia",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4763178,
-        "name": "Samantha Coatsworth",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5871134,
-        "name": "Toshi Davidson",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5871135,
-        "name": "Priscilla Deleon",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4082307,
-        "name": "Stevie Dore",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      }
-    ],
-    "reviews": []
-  },
-  {
-    "title": "Svatý pavouk",
-    "tmdb_id": 889699,
-    "imdb_id": "tt18550140",
-    "year": 2022,
-    "date": "2022-07-13",
-    "score": 73,
-    "box": 1,
-    "box_currency": "USD",
-    "country": "Dánsko",
-    "genre": "Thriller",
-    "runtime": 118,
-    "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/fx6c2UuNnXPwuRvu4tGaJJJITT6.jpg"
-    ],
-    "summary": "V noci řádí v Mašhadu sériový vrah, který láká oběti do své sítě. Zabíjí ženy, prostitutky. Zatímco policie zločiny ignoruje, Rahim, novinářka z Teheránu, bloudí temnými čtvrtěmi svatého města a hledá pravdu. Svatý pavouk je natočen podle skutečné události, přičemž název filmu odkazuje na přezdívku sériového vraha. V roce 2001 Saeed Hanaei zabil ve městě Mašhad šestnáct prostitutek, protože je považoval za „nečisté“. Jeho soudní proces vyvolal v Íránu velký rozruch, a to nejen kvůli hrůznosti toho, co se stalo, ale také proto, že některá média a konzervativní skupiny z něj udělaly hrdinu.",
-    "director": {
-      "id": 1574550,
-      "name": "Ali Abbasi",
-      "image": "https://image.tmdb.org/t/p/w300/1mwdpvwjAG1NkvUwpdBMEMJnjK2.jpg"
-    },
-    "composer": {
-      "id": 2117433,
-      "name": "Martin Dirkov",
-      "image": ""
-    },
-    "writer": {
-      "id": 3548391,
-      "name": "Afshin Kamran Bahrami",
-      "image": "https://image.tmdb.org/t/p/w300/rvdWfX1y95Ex0DMSNCU2vMWfpti.jpg"
-    },
-    "actors": [
-      {
-        "id": 1236122,
-        "name": "Zar Amir Ebrahimi",
-        "birthday": "1981-07-09",
-        "deathday": null,
-        "age": 45,
-        "image": "https://image.tmdb.org/t/p/w300/dtrpzRUt1ZW8aFKBswArMYXaeZo.jpg"
-      },
-      {
-        "id": 3494273,
-        "name": "Mehdi Bajestani",
-        "birthday": "1975-01-12",
-        "deathday": null,
-        "age": 51,
-        "image": "https://image.tmdb.org/t/p/w300/dBlbVAFERrGkQWc7WdkiNtSRL9u.jpg"
-      },
-      {
-        "id": 2295116,
-        "name": "Arash Ashtiani",
-        "birthday": "1983-01-01",
-        "deathday": null,
-        "age": 43,
-        "image": ""
-      },
-      {
-        "id": 3514166,
-        "name": "Forouzan Jamshidnejad",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/7Ckmfcqtb6Pso2gT2a4K8onc9FQ.jpg"
-      },
-      {
-        "id": 3514167,
-        "name": "Sina Parvaneh",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/wGDwPyzJ5cxsMRMubwp5aHdN9IM.jpg"
-      },
-      {
-        "id": 2722139,
-        "name": "Nima Akbarpour",
-        "birthday": "1974-09-21",
-        "deathday": null,
-        "age": 51,
-        "image": "https://image.tmdb.org/t/p/w300/x0CTMuC0iFNVAz3rZVZkNpDDrnG.jpg"
-      },
-      {
-        "id": 1200347,
-        "name": "Sara Fazilat",
-        "birthday": "1987-02-23",
-        "deathday": null,
-        "age": 39,
-        "image": "https://image.tmdb.org/t/p/w300/zCqiLQTdgmSze2TvLLHwPEfBbmS.jpg"
-      },
-      {
-        "id": 3174084,
-        "name": "Alice Rahimi",
-        "birthday": "1996-01-01",
-        "deathday": null,
-        "age": 30,
-        "image": "https://image.tmdb.org/t/p/w300/2VhfUeaCdQYo46mMThSuc7cHtP2.jpg"
-      },
-      {
-        "id": 3514169,
-        "name": "Ali Nazarian",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3296617,
-        "name": "Sima Seyed",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3514171,
-        "name": "Firouz Ageli",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 1688001,
-        "name": "Farhad Faghih Habibi",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3543407,
-        "name": "Mesbah Taleb",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 2050903,
-        "name": "Ariane Naziri",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/jFct4q79Rg242btvof0042aUcDN.jpg"
-      },
-      {
-        "id": 3553678,
-        "name": "Majd Eid",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/pDRhVzW0PLYTYpdH2kYmsH8Ygyi.jpg"
-      },
-      {
-        "id": 3846645,
-        "name": "Sohaib Qishta",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3846648,
-        "name": "Maryam Taleb",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3846649,
-        "name": "Salma Alabed",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047470,
-        "name": "Diana Al Hussen",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047472,
-        "name": "Soraya Helly",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047473,
-        "name": "Hazem Elian",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047477,
-        "name": "Marie Jo Khojandi",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 2514272,
-        "name": "Haidar Qaraeen",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3164087,
-        "name": "Jawdat Saleh",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047482,
-        "name": "Jeries Al Nahas",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 1554722,
-        "name": "Laze Manaskov",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/kUOAp1zSaTq08VUWU53HkfaGr3y.jpg"
-      },
-      {
-        "id": 5047483,
-        "name": "Serwan Kareem",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047485,
-        "name": "Mohammad Khasawneh",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047486,
-        "name": "Hussam Al Mohisen",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047487,
-        "name": "Foad Hameed",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047488,
-        "name": "Dilarom Khushvakhtovna",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047489,
-        "name": "Omar Alashoush",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 1652293,
-        "name": "Hadmidreza Djavdan",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/jS6cPImD7MEFONCuoavcB9GUHET.jpg"
-      },
-      {
-        "id": 5047490,
-        "name": "Anwar Kethia",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047491,
-        "name": "Vali Jokar",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047492,
-        "name": "Zaha'a Nessan",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047494,
-        "name": "Amir Habeeb",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047496,
-        "name": "Mohammad Aljbore",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047497,
-        "name": "Lyandro Gethya 'Lulu'",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047498,
-        "name": "Mohammad Rateb",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047502,
-        "name": "Ahmad Rehyaneh",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047504,
-        "name": "Rokhshana Breshna Bahar",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047506,
-        "name": "Baboka Zaki",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 5047509,
-        "name": "Wael Baghdadi",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      }
-    ],
-    "reviews": []
-  },
-  {
     "title": "Cha Cha Real Smooth",
     "tmdb_id": 814340,
     "imdb_id": "tt14376344",
@@ -2579,6 +1895,1202 @@
         "deathday": null,
         "age": null,
         "image": "https://image.tmdb.org/t/p/w300/bUPhhsz9p45nwdU8KeB652Epo9e.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Životní trefa",
+    "tmdb_id": 705861,
+    "imdb_id": "tt8009428",
+    "year": 2022,
+    "date": "2022-06-03",
+    "score": 73,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Drama",
+    "runtime": 117,
+    "poster": "https://image.tmdb.org/t/p/w342/m60IEDnuxa2WEj192r8ir1kDlhf.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/hGr0FrLI74vqpBWTBOPloDBwOAK.jpg"
+    ],
+    "summary": "Basketbalový skaut, kterému se smůla lepí na paty, objeví hráče s jedinečným talentem a taky komplikovanou minulostí. Nemá sice souhlas klubu, ale rozhodne se svoji hvězdu dostat do Států na vlastní pěst. A všemu navzdory oba nakonec dostanou poslední šanci ukázat, že koše pro ně nevisí příliš vysoko ani v NBA.",
+    "director": {
+      "id": 550121,
+      "name": "Jeremiah Zagar",
+      "image": "https://image.tmdb.org/t/p/w300/hWdATel5XUF2bUTMQRSroQHKQCT.jpg"
+    },
+    "composer": {
+      "id": 583871,
+      "name": "Dan Deacon",
+      "image": "https://image.tmdb.org/t/p/w300/yONiUqo763K3wRtmqHZkeckEuFA.jpg"
+    },
+    "writer": {
+      "id": 224385,
+      "name": "Will Fetters",
+      "image": "https://image.tmdb.org/t/p/w300/ooM2uqKVtE2olUjT6MfaZLEgeQs.jpg"
+    },
+    "actors": [
+      {
+        "id": 19292,
+        "name": "Adam Sandler",
+        "birthday": "1966-09-09",
+        "deathday": null,
+        "age": 60,
+        "image": "https://image.tmdb.org/t/p/w300/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      {
+        "id": 15758,
+        "name": "Queen Latifah",
+        "birthday": "1970-03-18",
+        "deathday": null,
+        "age": 56,
+        "image": "https://image.tmdb.org/t/p/w300/zKJ0fZ7ne57fTWWd3WP1OVvoLS6.jpg"
+      },
+      {
+        "id": 2822959,
+        "name": "Juancho Hernangómez",
+        "birthday": "1995-09-28",
+        "deathday": null,
+        "age": 30,
+        "image": "https://image.tmdb.org/t/p/w300/oPWDzNjRCLLMMjzWyhG87MdZ4Vt.jpg"
+      },
+      {
+        "id": 11107,
+        "name": "Ben Foster",
+        "birthday": "1980-10-29",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/p5FlM9OOStD9I0Nm3GGlhaiAC5r.jpg"
+      },
+      {
+        "id": 267116,
+        "name": "Kenny Smith",
+        "birthday": "1965-03-08",
+        "deathday": null,
+        "age": 61,
+        "image": "https://image.tmdb.org/t/p/w300/9E1ZPGtOEAcZ8Gs1b6Sa2PXdMCH.jpg"
+      },
+      {
+        "id": 3570669,
+        "name": "Anthony Edwards",
+        "birthday": "2001-08-05",
+        "deathday": null,
+        "age": 25,
+        "image": "https://image.tmdb.org/t/p/w300/zE4nKNR0EDe1EqXBWvRkFgNDDul.jpg"
+      },
+      {
+        "id": 3087,
+        "name": "Robert Duvall",
+        "birthday": "1931-01-05",
+        "deathday": "2026-02-15",
+        "age": 95,
+        "image": "https://image.tmdb.org/t/p/w300/3tcKxC5Sc3DJ6XPDKKC2EAomEWn.jpg"
+      },
+      {
+        "id": 2543692,
+        "name": "Jordan Hull",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/2GINvBMVYK0jgjHRwuIjY4Ej8u0.jpg"
+      },
+      {
+        "id": 46856,
+        "name": "María Botto",
+        "birthday": "1974-02-10",
+        "deathday": null,
+        "age": 52,
+        "image": "https://image.tmdb.org/t/p/w300/loXdfUOLAg9Ey6Ppt8pmJ36t5Gf.jpg"
+      },
+      {
+        "id": 2822960,
+        "name": "Ainhoa Pillet",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 557579,
+        "name": "Raúl Castillo",
+        "birthday": "1977-08-30",
+        "deathday": null,
+        "age": 49,
+        "image": "https://image.tmdb.org/t/p/w300/wyxl5HtyjeJRXkE89LtsItQhPHN.jpg"
+      },
+      {
+        "id": 1759221,
+        "name": "Heidi Gardner",
+        "birthday": "1983-07-27",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/pivHaSYFqB9ghAelkI3UuZKLQwD.jpg"
+      },
+      {
+        "id": 87079,
+        "name": "Jaleel White",
+        "birthday": "1976-11-27",
+        "deathday": null,
+        "age": 49,
+        "image": "https://image.tmdb.org/t/p/w300/txSsldskYkO4PbxKML8NvUq2sCk.jpg"
+      },
+      {
+        "id": 3602262,
+        "name": "Elvin Rodriguez",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3602264,
+        "name": "Moritz Wagner",
+        "birthday": "1997-04-26",
+        "deathday": null,
+        "age": 29,
+        "image": "https://image.tmdb.org/t/p/w300/r58MgN4ul2JPLJptc6RXARVYZBB.jpg"
+      },
+      {
+        "id": 2057864,
+        "name": "Boban Marjanović",
+        "birthday": "1988-08-15",
+        "deathday": null,
+        "age": 38,
+        "image": "https://image.tmdb.org/t/p/w300/1VSX0Fvq2hwpONVMA5kNolRpBLD.jpg"
+      },
+      {
+        "id": 3602273,
+        "name": "Michael Foster",
+        "birthday": "2003-01-16",
+        "deathday": null,
+        "age": 23,
+        "image": ""
+      },
+      {
+        "id": 196537,
+        "name": "Julius Erving",
+        "birthday": "1950-02-22",
+        "deathday": null,
+        "age": 76,
+        "image": "https://image.tmdb.org/t/p/w300/tvBg6Zu1Lgs6QQMaq7Y0XWVyFjz.jpg"
+      },
+      {
+        "id": 3214890,
+        "name": "Matisse Thybulle",
+        "birthday": "1997-03-04",
+        "deathday": null,
+        "age": 29,
+        "image": "https://image.tmdb.org/t/p/w300/qgOeIq64maKlGty9ofZK648kauF.jpg"
+      },
+      {
+        "id": 3214887,
+        "name": "Tobias Harris",
+        "birthday": "1992-07-15",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/xS9kjcTYGcNeawk4zDybSYkGTVd.jpg"
+      },
+      {
+        "id": 2421669,
+        "name": "Kyle Lowry",
+        "birthday": "1986-03-25",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/eLPclfs4LPYbiKfPvgui4CtL0h1.jpg"
+      },
+      {
+        "id": 3214889,
+        "name": "Tyrese Maxey",
+        "birthday": "2000-11-04",
+        "deathday": null,
+        "age": 25,
+        "image": "https://image.tmdb.org/t/p/w300/vKDcjRbW8NN120UMfz6UWzvvPyn.jpg"
+      },
+      {
+        "id": 3214888,
+        "name": "Seth Curry",
+        "birthday": "1990-08-23",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/iDhy7apK8kLSG79PQXzRFSBPN6v.jpg"
+      },
+      {
+        "id": 1177650,
+        "name": "Glenn 'Doc' Rivers",
+        "birthday": "1961-10-13",
+        "deathday": null,
+        "age": 64,
+        "image": "https://image.tmdb.org/t/p/w300/nd1ka9yZWfHD5mlrfB521x7pWaX.jpg"
+      },
+      {
+        "id": 214835,
+        "name": "Dirk Nowitzki",
+        "birthday": "1978-06-19",
+        "deathday": null,
+        "age": 48,
+        "image": "https://image.tmdb.org/t/p/w300/pII0DThKmzFmeE7tnr9gScL860p.jpg"
+      },
+      {
+        "id": 3580898,
+        "name": "Brad Stevens",
+        "birthday": "1976-10-22",
+        "deathday": null,
+        "age": 49,
+        "image": ""
+      },
+      {
+        "id": 3626103,
+        "name": "Jay Wright",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/x18AfDQLimG1fi1hEJFIjCBPa5I.jpg"
+      },
+      {
+        "id": 3580897,
+        "name": "Jordan Clarkson",
+        "birthday": "1992-06-07",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/mPAenRPoQpWhsleLnZtW9XtdOTA.jpg"
+      },
+      {
+        "id": 2601831,
+        "name": "Trae Young",
+        "birthday": "1998-09-19",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/e2Oy5r7xBM7isPC5tzIbwSoNs5d.jpg"
+      },
+      {
+        "id": 2076519,
+        "name": "Aaron Gordon",
+        "birthday": "1995-09-16",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/9YNG1TEnhkHPz47EaIypEjB2q5A.jpg"
+      },
+      {
+        "id": 1221738,
+        "name": "Mark Jackson",
+        "birthday": "1965-04-01",
+        "deathday": null,
+        "age": 61,
+        "image": ""
+      },
+      {
+        "id": 74883,
+        "name": "Allen Iverson",
+        "birthday": "1975-06-07",
+        "deathday": null,
+        "age": 51,
+        "image": "https://image.tmdb.org/t/p/w300/quuNSvrx5cddrqBvick4ly7JDYJ.jpg"
+      },
+      {
+        "id": 2949823,
+        "name": "Luka Dončić",
+        "birthday": "1999-02-28",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/oPqQNRBpQTfRJZOtemrQIjlsqTe.jpg"
+      },
+      {
+        "id": 3626106,
+        "name": "Tim Young",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 59785,
+        "name": "Fat Joe",
+        "birthday": "1970-08-19",
+        "deathday": null,
+        "age": 56,
+        "image": "https://image.tmdb.org/t/p/w300/g4Z1K3bywKBDFGcNT4C5OapbEQj.jpg"
+      },
+      {
+        "id": 3626111,
+        "name": "Mike James",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626112,
+        "name": "Leandro Barbosa",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/qgVQmAHFt4TSiqRSjbjUUFhtvj.jpg"
+      },
+      {
+        "id": 1931488,
+        "name": "James Goldstein",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626118,
+        "name": "Aaron Owens",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626119,
+        "name": "Lonnie Harrell",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626120,
+        "name": "Larry Williams",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3435649,
+        "name": "Waliyy Dixon",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 238678,
+        "name": "Grayson Boucher",
+        "birthday": "1984-06-10",
+        "deathday": null,
+        "age": 42,
+        "image": "https://image.tmdb.org/t/p/w300/pM6qw7EDEOY4SbzkoF6zweAj0BB.jpg"
+      },
+      {
+        "id": 3626122,
+        "name": "Ty Tanner",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626123,
+        "name": "Chris Matthews",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 31515,
+        "name": "Mark Cuban",
+        "birthday": "1958-07-31",
+        "deathday": null,
+        "age": 68,
+        "image": "https://image.tmdb.org/t/p/w300/iK8LVp8R9Pf2MnYWBP6c0HKPf2D.jpg"
+      },
+      {
+        "id": 1215013,
+        "name": "Emeka Okafor",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626124,
+        "name": "Bill Duffy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2588120,
+        "name": "Jeff Schwartz",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1224980,
+        "name": "Pat Croce",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/kRUyrWms3HtNMpsVad92gWR84lQ.jpg"
+      },
+      {
+        "id": 3626127,
+        "name": "Maurice Cheeks",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626128,
+        "name": "Kristine Leahy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1358966,
+        "name": "Aaron McKie",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626129,
+        "name": "Howard Wood",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3160320,
+        "name": "Fran Fraschilla",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/dGvtv4amzi1A5RKDgabL7QYSvMl.jpg"
+      },
+      {
+        "id": 3580893,
+        "name": "Khris Middleton",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626130,
+        "name": "Greg St. Jean",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3626131,
+        "name": "Lonnie Cooper",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 166029,
+        "name": "Dan Patrick",
+        "birthday": "1956-05-15",
+        "deathday": null,
+        "age": 70,
+        "image": "https://image.tmdb.org/t/p/w300/A4G9dtCuma1yR9QAkhqSyGZsDvr.jpg"
+      },
+      {
+        "id": 92940,
+        "name": "Beanie Sigel",
+        "birthday": "1974-03-06",
+        "deathday": null,
+        "age": 52,
+        "image": "https://image.tmdb.org/t/p/w300/mFdh9H9hQoRPD1vi4ZjkX49GzpG.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Obi-Wan Kenobi: Jediův návrat",
+    "tmdb_id": 1015606,
+    "imdb_id": "tt21860836",
+    "year": 2022,
+    "date": "2022-09-07",
+    "score": 73,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Dokumentární",
+    "runtime": 60,
+    "poster": "https://image.tmdb.org/t/p/w342/wwdjWwyPqMKqJIaDkxiDso4OixA.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/c8jqJ502BzvkCXy2enrao1PuQEE.jpg"
+    ],
+    "summary": "Tento speciál zkoumá návrat Obi-Wana Kenobiho a Anakina Skywalkera na obrazovky, jakož i Ewana McGregora a Haydena Christensena do jejich klasických rolí. Režisérka Deborah Chow vede herce a štáb při tvorbě nových hrdinů a padouchů, kteří ožívají jako nové ztělesnění oblíbených postav Hvězdných válek, jakož i epický příběh, který dramaticky propojuje ságu filmů.",
+    "director": {
+      "id": 928915,
+      "name": "David Gelb",
+      "image": "https://image.tmdb.org/t/p/w300/dHsVDBUQJPtUcsolCc1fD5zqoAJ.jpg"
+    },
+    "composer": {
+      "id": 1803762,
+      "name": "Michael Dean Parsons",
+      "image": ""
+    },
+    "writer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "actors": [
+      {
+        "id": 3061,
+        "name": "Ewan McGregor",
+        "birthday": "1971-03-31",
+        "deathday": null,
+        "age": 55,
+        "image": "https://image.tmdb.org/t/p/w300/aEmyadfRXTmmR7UW7OXsm5a6smS.jpg"
+      },
+      {
+        "id": 17244,
+        "name": "Hayden Christensen",
+        "birthday": "1981-04-19",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/RuwAecNK9VDeTrfw6LUE4q4rIt.jpg"
+      },
+      {
+        "id": 928830,
+        "name": "Deborah Chow",
+        "birthday": "1971-01-01",
+        "deathday": null,
+        "age": 55,
+        "image": "https://image.tmdb.org/t/p/w300/7XiXU4d7JqPGbhiGCvaRQclISRT.jpg"
+      },
+      {
+        "id": 2042908,
+        "name": "Moses Ingram",
+        "birthday": "1994-02-06",
+        "deathday": null,
+        "age": 32,
+        "image": "https://image.tmdb.org/t/p/w300/u7I5f4Bgz7CI8G7fUOJDbFtd0qf.jpg"
+      },
+      {
+        "id": 1813472,
+        "name": "Vivien Lyra Blair",
+        "birthday": "2012-06-04",
+        "deathday": null,
+        "age": 14,
+        "image": "https://image.tmdb.org/t/p/w300/cTIzmWhrxDXsdaQpjSnSQQV8x8A.jpg"
+      },
+      {
+        "id": 74569,
+        "name": "Joby Harold",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/kgcPJwDF5xZTfJ1CzU9eYy0LlIv.jpg"
+      },
+      {
+        "id": 36669,
+        "name": "Rupert Friend",
+        "birthday": "1981-10-09",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/aMOUdXtTlqtscPumbuvfcH1JB42.jpg"
+      },
+      {
+        "id": 33192,
+        "name": "Joel Edgerton",
+        "birthday": "1974-06-23",
+        "deathday": null,
+        "age": 52,
+        "image": "https://image.tmdb.org/t/p/w300/r2TTDZ8cG5wrZqx7Drz1M95S9z3.jpg"
+      },
+      {
+        "id": 131634,
+        "name": "Bonnie Piesse",
+        "birthday": "1983-08-10",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/cF0HuGFh9Sk0ik1bAoaiVEedkou.jpg"
+      },
+      {
+        "id": 5367,
+        "name": "Zach Braff",
+        "birthday": "1975-04-06",
+        "deathday": null,
+        "age": 51,
+        "image": "https://image.tmdb.org/t/p/w300/koIHwqE6hWIXuOIDHNADwSuGq6N.jpg"
+      },
+      {
+        "id": 466505,
+        "name": "Kumail Nanjiani",
+        "birthday": "1978-05-02",
+        "deathday": null,
+        "age": 48,
+        "image": "https://image.tmdb.org/t/p/w300/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg"
+      },
+      {
+        "id": 30430,
+        "name": "Indira Varma",
+        "birthday": "1973-09-27",
+        "deathday": null,
+        "age": 52,
+        "image": "https://image.tmdb.org/t/p/w300/yaFCI907dcK2XkzO0HQgtK25kp2.jpg"
+      },
+      {
+        "id": 1371398,
+        "name": "O'Shea Jackson Jr.",
+        "birthday": "1991-02-24",
+        "deathday": null,
+        "age": 35,
+        "image": "https://image.tmdb.org/t/p/w300/kXJ02sXvnExbGNJ11piC6d6WMOc.jpg"
+      },
+      {
+        "id": 27762,
+        "name": "Ian McDiarmid",
+        "birthday": "1944-08-11",
+        "deathday": null,
+        "age": 82,
+        "image": "https://image.tmdb.org/t/p/w300/9OSZMsnwNtM8JrHrEdgQEwyTaPj.jpg"
+      },
+      {
+        "id": 3896,
+        "name": "Liam Neeson",
+        "birthday": "1952-06-07",
+        "deathday": null,
+        "age": 74,
+        "image": "https://image.tmdb.org/t/p/w300/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg"
+      },
+      {
+        "id": 55081,
+        "name": "Jonathan Eusebio",
+        "birthday": "1973-09-15",
+        "deathday": null,
+        "age": 53,
+        "image": "https://image.tmdb.org/t/p/w300/9PLs7wy3rLSCY1QNqfkzV4LTZho.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Když promluvila",
+    "tmdb_id": 837881,
+    "imdb_id": "tt11198810",
+    "year": 2022,
+    "date": "2022-11-17",
+    "score": 73,
+    "box": 14,
+    "box_currency": "USD",
+    "country": "USA",
+    "genre": "Drama",
+    "runtime": 129,
+    "poster": "https://image.tmdb.org/t/p/w342/njOC1bUGuu61hy2SLULuXd7IjJM.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/5tb7RjF0OAAaiGDUXsuedvhoGqV.jpg"
+    ],
+    "summary": "Dne 5. října 2017 vyšel v deníku New York Times článek, který otřásl Hollywoodem v základech. Text odhalil jednoho z nejvýznamnějších filmových producentů Harveyho Weinsteina jako sexuálního predátora. Producent desítky let zneužíval své mocenské postavení, když kariéru u filmu „prodával“ za poskytování sexuálních služeb. Léta mu to procházelo, své oběti buď umlčoval penězi, nebo profesně likvidoval. Nenašel se nikdo, kdo by byl ochoten jít s ním do otevřeného střetu. Do nerovného souboje se pustily až dvě novinářky listu New York Times, Jodi Kantor a Megan Twohey, které věděly, že alfou a omegou jejich reportáže bude najít ženu, která by se nebála promluvit.",
+    "director": {
+      "id": 22686,
+      "name": "Maria Schrader",
+      "image": "https://image.tmdb.org/t/p/w300/sZuIcKq5D75GNKlYecK08O3X0hG.jpg"
+    },
+    "composer": {
+      "id": 1533516,
+      "name": "Nicholas Britell",
+      "image": "https://image.tmdb.org/t/p/w300/AruRbW6IEk09KCFokffFecZIzZU.jpg"
+    },
+    "writer": {
+      "id": 515221,
+      "name": "Rebecca Lenkiewicz",
+      "image": "https://image.tmdb.org/t/p/w300/G8R8oMtv0ecJkHTS5ywz4ywwFL.jpg"
+    },
+    "actors": [
+      {
+        "id": 36662,
+        "name": "Carey Mulligan",
+        "birthday": "1985-05-28",
+        "deathday": null,
+        "age": 41,
+        "image": "https://image.tmdb.org/t/p/w300/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+      },
+      {
+        "id": 35028,
+        "name": "Zoe Kazan",
+        "birthday": "1983-09-09",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/rCJxFVtkyNUVTVCWYd6chx2Q19g.jpg"
+      },
+      {
+        "id": 1276,
+        "name": "Patricia Clarkson",
+        "birthday": "1959-12-29",
+        "deathday": null,
+        "age": 66,
+        "image": "https://image.tmdb.org/t/p/w300/rHHM9G83fpBAcFathbSyV4Tot5j.jpg"
+      },
+      {
+        "id": 6861,
+        "name": "Andre Braugher",
+        "birthday": "1962-07-01",
+        "deathday": "2023-12-11",
+        "age": 61,
+        "image": "https://image.tmdb.org/t/p/w300/zdemT9c1U4Muxf7hi0iFq2zHNLd.jpg"
+      },
+      {
+        "id": 1969732,
+        "name": "Lola Petticrew",
+        "birthday": "1995-12-26",
+        "deathday": null,
+        "age": 30,
+        "image": "https://image.tmdb.org/t/p/w300/wc7o4vu3amWNiXkR88JxniYroAI.jpg"
+      },
+      {
+        "id": 3086341,
+        "name": "Katherine Laheen",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/nz1XVSwMtFVgFwKxP2LAczfrA2M.jpg"
+      },
+      {
+        "id": 2739543,
+        "name": "Emma Clare O'Connor",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/pHEVBVrfRLYLNgWdGnUApxAYSPE.jpg"
+      },
+      {
+        "id": 207442,
+        "name": "Tom Pelphrey",
+        "birthday": "1982-07-28",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/eRmK7HvM5FK1Czx9oQspRERbf0o.jpg"
+      },
+      {
+        "id": 2337520,
+        "name": "Dalya Knapp",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/lRxkJeR4s21nNZT0XZFsmtIzUii.jpg"
+      },
+      {
+        "id": 3827575,
+        "name": "Emery Ellis Harper",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1255902,
+        "name": "Adam Shapiro",
+        "birthday": "1981-05-28",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/AcUpgagCJaCzBTaiN2WQbh9hNYq.jpg"
+      },
+      {
+        "id": 1756597,
+        "name": "James Austin Johnson",
+        "birthday": "1989-07-19",
+        "deathday": null,
+        "age": 37,
+        "image": "https://image.tmdb.org/t/p/w300/g9y0aABiKtB1FOIKmklDlgRpDof.jpg"
+      },
+      {
+        "id": 104496,
+        "name": "Katie Nisa",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/pI26GE2BnOt0SmhfaB3zxZBS3gY.jpg"
+      },
+      {
+        "id": 52021,
+        "name": "Frank Wood",
+        "birthday": "1960-05-06",
+        "deathday": null,
+        "age": 66,
+        "image": "https://image.tmdb.org/t/p/w300/er5hLYMwjAYb3saRQcNZED4rtgx.jpg"
+      },
+      {
+        "id": 1842813,
+        "name": "Sarah Ann Masse",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3827582,
+        "name": "Mike Spara",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 14314,
+        "name": "Traci Wolfe",
+        "birthday": "1960-12-27",
+        "deathday": null,
+        "age": 65,
+        "image": "https://image.tmdb.org/t/p/w300/lvPqdsmm3nYO9xjdH1e9kAMrsdo.jpg"
+      },
+      {
+        "id": 3503961,
+        "name": "Sujata Eyrick",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1100548,
+        "name": "Shirley Rumierk",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/blMEkyKSgoHJSGFVxPi5MJefTBF.jpg"
+      },
+      {
+        "id": 73937,
+        "name": "Judith Godrèche",
+        "birthday": "1972-03-23",
+        "deathday": null,
+        "age": 54,
+        "image": "https://image.tmdb.org/t/p/w300/wtoYVeYdi0Uv00eFbtEvUZCdEge.jpg"
+      },
+      {
+        "id": 2823692,
+        "name": "Dipa Anitia",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/qIovd7mn8NK2hWkFQtB9LWIVzfl.jpg"
+      },
+      {
+        "id": 3580747,
+        "name": "Tessa Lee",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1848813,
+        "name": "Keilly McQuail",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/yzUNOVRzY3nMO19HaU3GqGwzigk.jpg"
+      },
+      {
+        "id": 15852,
+        "name": "Ashley Judd",
+        "birthday": "1968-04-19",
+        "deathday": null,
+        "age": 58,
+        "image": "https://image.tmdb.org/t/p/w300/5771ZxVIs5rQbI1SV8TOlAFcF15.jpg"
+      },
+      {
+        "id": 171955,
+        "name": "Zabryna Guevara",
+        "birthday": "1972-01-12",
+        "deathday": null,
+        "age": 54,
+        "image": "https://image.tmdb.org/t/p/w300/7NlCmTZoauvyqjNdzTZv2auwOXg.jpg"
+      },
+      {
+        "id": 25661,
+        "name": "Harvey Friedman",
+        "birthday": "1959-01-01",
+        "deathday": null,
+        "age": 67,
+        "image": "https://image.tmdb.org/t/p/w300/qjzyf2ZOVgfJJVlKtHyAxVJsRwt.jpg"
+      },
+      {
+        "id": 1348213,
+        "name": "Anastasia Barzee",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/l2lXb9RnEcRMd4xyyr53WT45v2b.jpg"
+      },
+      {
+        "id": 164542,
+        "name": "Roxanna Hope Radja",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/yIAQZgm4MeHd4CfYYpLIYdg6Y4o.jpg"
+      },
+      {
+        "id": 2724909,
+        "name": "John Mazurek",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/69NV1qV8t4k8gh8CbRPYz81LTiE.jpg"
+      },
+      {
+        "id": 1362743,
+        "name": "Hilary Greer",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/qX5WaJZxeLA7nx7uzpBIpoXolUk.jpg"
+      },
+      {
+        "id": 2949562,
+        "name": "Makia Martin",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/iXvhb8OOuho5dnmSnCbMxizagBJ.jpg"
+      },
+      {
+        "id": 1841514,
+        "name": "Leah Kreitz",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/iUMfzMt9FWUrfbZnzVWdicVjRQ5.jpg"
+      },
+      {
+        "id": 1658534,
+        "name": "Nicole Betancourt",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 54124,
+        "name": "Marceline Hugot",
+        "birthday": "1960-02-10",
+        "deathday": null,
+        "age": 66,
+        "image": "https://image.tmdb.org/t/p/w300/sgMqp6wANDPpnpu11VALilQUOlP.jpg"
+      },
+      {
+        "id": 4811495,
+        "name": "Ruby Thomas",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1742861,
+        "name": "Alex Hurt",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/wrHAvjgw73dERsK8gPOxfo9jLrV.jpg"
+      },
+      {
+        "id": 3307037,
+        "name": "Richard Busser",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 177114,
+        "name": "Katherine Kendall",
+        "birthday": "1969-08-12",
+        "deathday": null,
+        "age": 57,
+        "image": "https://image.tmdb.org/t/p/w300/kbySBoXcZMr3b07Wj6WNsrCgzAB.jpg"
+      },
+      {
+        "id": 1990684,
+        "name": "Edward Astor Chin",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/kIrs5JZm6g0YUtBzODq8u6Zuffl.jpg"
+      },
+      {
+        "id": 49971,
+        "name": "Jennifer Ehle",
+        "birthday": "1969-12-29",
+        "deathday": null,
+        "age": 56,
+        "image": "https://image.tmdb.org/t/p/w300/kMddVKineLFpxsUoGrb3E6edkOv.jpg"
+      },
+      {
+        "id": 168848,
+        "name": "Kathleen Mary Carthy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/1ULyOv2kK0lXxHqpsMv9NDmovdB.jpg"
+      },
+      {
+        "id": 2389660,
+        "name": "Maren Heary",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/41Gq9P81NrD4JSdfePeya2j2MK3.jpg"
+      },
+      {
+        "id": 1511922,
+        "name": "Elle Graham",
+        "birthday": "2009-05-25",
+        "deathday": null,
+        "age": 17,
+        "image": "https://image.tmdb.org/t/p/w300/1BuvN0qBpRoBaKYh5wzFVXc3c6I.jpg"
+      },
+      {
+        "id": 3503959,
+        "name": "Wesley Holloway",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg"
+      },
+      {
+        "id": 2906294,
+        "name": "Justine Colan",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/ia9UKRDMqOuwkNWD5DjufvqvlMJ.jpg"
+      },
+      {
+        "id": 2206,
+        "name": "Samantha Morton",
+        "birthday": "1977-05-13",
+        "deathday": null,
+        "age": 49,
+        "image": "https://image.tmdb.org/t/p/w300/hyxtpw9axreB8CcS30eRmvzdLAY.jpg"
+      },
+      {
+        "id": 1415918,
+        "name": "Molly Windsor",
+        "birthday": "1997-06-19",
+        "deathday": null,
+        "age": 29,
+        "image": "https://image.tmdb.org/t/p/w300/qZgRiayNqoAVC4f0g548BCf0Tov.jpg"
+      },
+      {
+        "id": 2432481,
+        "name": "Ashley Chiu",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2592839,
+        "name": "Safia Oakley-Green",
+        "birthday": "2001-06-01",
+        "deathday": null,
+        "age": 25,
+        "image": "https://image.tmdb.org/t/p/w300/k4JrjdSIfwWF1Qd5KHChDfnXpF2.jpg"
+      },
+      {
+        "id": 2653791,
+        "name": "Catherine LeFrere",
+        "birthday": "1986-03-02",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/1rSPf7YZmX9dGERYuDABoMZKlG7.jpg"
+      },
+      {
+        "id": 1343477,
+        "name": "Anita Sabherwal",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/qoqjnbPx8jPKqMfvKSBk74iqRtJ.jpg"
+      },
+      {
+        "id": 2198839,
+        "name": "Makayla Patton",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 54246,
+        "name": "Peter Friedman",
+        "birthday": "1949-04-24",
+        "deathday": null,
+        "age": 77,
+        "image": "https://image.tmdb.org/t/p/w300/3pyU0yQsRIqSZw1fYapFRXJ3EHp.jpg"
+      },
+      {
+        "id": 7471,
+        "name": "Zach Grenier",
+        "birthday": "1954-02-12",
+        "deathday": null,
+        "age": 72,
+        "image": "https://image.tmdb.org/t/p/w300/fSyQKZO39sUsqY283GXiScOg3Hi.jpg"
+      },
+      {
+        "id": 2113544,
+        "name": "Angela Yeoh",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/XGUkZkY01JfpHL5wmwDlgiQ6uk.jpg"
+      },
+      {
+        "id": 1087135,
+        "name": "Celia Au",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/n3QZuMvAdkhXMRKPZ74fp7UO1GP.jpg"
+      },
+      {
+        "id": 2133250,
+        "name": "Tina WongLu",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/pWBuxRm78eszqdLkEa7sJ2qi6tb.jpg"
+      },
+      {
+        "id": 3827604,
+        "name": "Lauren O'Connor",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 104196,
+        "name": "Sean Cullen",
+        "birthday": "1960-05-09",
+        "deathday": null,
+        "age": 66,
+        "image": "https://image.tmdb.org/t/p/w300/nsEjNZisXs9rT5dCMpNDkQ69n2m.jpg"
+      },
+      {
+        "id": 17179,
+        "name": "Gregg Edelman",
+        "birthday": "1958-09-12",
+        "deathday": null,
+        "age": 68,
+        "image": "https://image.tmdb.org/t/p/w300/jvdye1mZkBb5x4xjjtmtuLRmXzy.jpg"
       }
     ],
     "reviews": []
@@ -206014,26 +206526,26 @@
     "reviews": []
   },
   {
-    "title": "Dovbuš",
-    "tmdb_id": 815029,
-    "imdb_id": "tt21833376",
+    "title": "Chiméra",
+    "tmdb_id": 837335,
+    "imdb_id": "tt14561712",
     "year": 2023,
-    "date": "2023-08-24",
+    "date": "2023-10-12",
     "score": 73,
-    "box": null,
-    "box_currency": null,
-    "country": "UA",
-    "genre": "Historický",
-    "runtime": 120,
-    "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
+    "box": 5,
+    "box_currency": "USD",
+    "country": "Itálie",
+    "genre": "Drama",
+    "runtime": 131,
+    "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
     "gallery": [
-      "https://image.tmdb.org/t/p/w500/AqLFZK2nykm6oURXFRHjOaAssqn.jpg"
+      "https://image.tmdb.org/t/p/w500/ovtTn2GkzOYsMvAVWl6Bt0jN4Ye.jpg"
     ],
-    "summary": "Dobrodružný akční historický velkofilm Dovbuš nás převede na počátek 18. století do temných časů karpatských zemí. K vykonávání vůle a rozkazů panovníka slouží zvláštní vojenský oddíl tzv. opričnici. V centru snímku stojí opričnik Oleksa Dovbuš, který se odvážným bojem za svobodu svého národa stává lidovým hrdinou. Čím více jeho legenda sílí, tím větším je postrachem bohatých. Hrdina však odolává jak pokusům o dopadení, tak o zabití. Mocipáni tedy vymyslí nový plán, ve kterém využijí Dovbušovy slabiny. Tou je jeho dávná láska...",
+    "summary": "80. léta minulého století. Rozcuchaný, neoholený, v umouněném bílém saku, neustále s cigaretou – takový je Angličan Arthur, vracející se do přímořské vísky kdesi v Toskánsku. Živobytí? Lovec pokladů – s bizarními kumpány vykrádající etruské hrobky. Za nedbalým zevnějškem se ale skrývá i vnitřní zmatek, zaviněný neodbytnými vzpomínkami na ztracenou lásku Beniaminu.",
     "director": {
-      "id": 1313022,
-      "name": "Oles Sanin",
-      "image": "https://image.tmdb.org/t/p/w300/8VTfpgue5oKPXeSMaYEXQvtCskT.jpg"
+      "id": 931211,
+      "name": "Alice Rohrwacher",
+      "image": "https://image.tmdb.org/t/p/w300/8xDpjRUr6hlS7aGh8W0DkNbfby7.jpg"
     },
     "composer": {
       "id": null,
@@ -206041,770 +206553,986 @@
       "image": ""
     },
     "writer": {
-      "id": 1313022,
-      "name": "Oles Sanin",
-      "image": "https://image.tmdb.org/t/p/w300/8VTfpgue5oKPXeSMaYEXQvtCskT.jpg"
+      "id": 931211,
+      "name": "Alice Rohrwacher",
+      "image": "https://image.tmdb.org/t/p/w300/8xDpjRUr6hlS7aGh8W0DkNbfby7.jpg"
     },
     "actors": [
       {
-        "id": 1122958,
-        "name": "Serhiy Strelnykov",
-        "birthday": "1979-11-13",
-        "deathday": null,
-        "age": 46,
-        "image": "https://image.tmdb.org/t/p/w300/hKKzNE6P1FEL4DUXmCpQaPTYfX3.jpg"
-      },
-      {
-        "id": 1752018,
-        "name": "Darya Plakhtiy",
-        "birthday": "1992-11-07",
-        "deathday": null,
-        "age": 33,
-        "image": "https://image.tmdb.org/t/p/w300/1KNZYzz2eScbtkO8BLuQG4uqw5g.jpg"
-      },
-      {
-        "id": 3043538,
-        "name": "Rostyslav Derzhypilskyi",
-        "birthday": "1975-10-07",
-        "deathday": null,
-        "age": 50,
-        "image": "https://image.tmdb.org/t/p/w300/n6SI0SXd9aUup1iiEi9akm8doAP.jpg"
-      },
-      {
-        "id": 3056099,
-        "name": "Oleksii Hnatkovskyi",
-        "birthday": "1985-11-09",
-        "deathday": null,
-        "age": 40,
-        "image": "https://image.tmdb.org/t/p/w300/pfRLNo9VJWjZ0YLMb2O3kp9V22C.jpg"
-      },
-      {
-        "id": 1886663,
-        "name": "Oleh Shulha",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/inCAXCrKoEBJgl1sNgXtxg1fMo2.jpg"
-      },
-      {
-        "id": 2401781,
-        "name": "Dmytro Vivchariuk",
-        "birthday": "1989-09-28",
+        "id": 1206334,
+        "name": "Josh O'Connor",
+        "birthday": "1990-05-20",
         "deathday": null,
         "age": 36,
-        "image": "https://image.tmdb.org/t/p/w300/rrPP7S0LkZfu4VvtROJwum7VgfG.jpg"
+        "image": "https://image.tmdb.org/t/p/w300/pVv0zCvpNyuWoJcABq8RrM90FsK.jpg"
       },
       {
-        "id": 3060219,
-        "name": "Petro Zhyrun",
-        "birthday": null,
+        "id": 2128873,
+        "name": "Carol Duarte",
+        "birthday": "1991-07-10",
         "deathday": null,
-        "age": null,
-        "image": ""
+        "age": 35,
+        "image": "https://image.tmdb.org/t/p/w300/eDkJXH8mBCH45VPWbI3LKluc2vd.jpg"
       },
       {
-        "id": 3060220,
-        "name": "Ivan Zhyrun",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 2342168,
-        "name": "Roman Yasinovskiy",
-        "birthday": "1982-08-01",
-        "deathday": null,
-        "age": 44,
-        "image": "https://image.tmdb.org/t/p/w300/oNGKZ1TJypBbXQjUmSC7ycOU4PF.jpg"
-      },
-      {
-        "id": 37982,
-        "name": "Agata Buzek",
-        "birthday": "1976-09-20",
-        "deathday": null,
-        "age": 49,
-        "image": "https://image.tmdb.org/t/p/w300/5hDbyoCdPKyA2fmw17wYfjWxR2y.jpg"
-      },
-      {
-        "id": 1482162,
-        "name": "Mateusz Kościukiewicz",
-        "birthday": "1986-05-01",
-        "deathday": null,
-        "age": 40,
-        "image": "https://image.tmdb.org/t/p/w300/yrlP8XhIUxvrvTAViAZukpycvxX.jpg"
-      },
-      {
-        "id": 3038667,
-        "name": "Yakiv Tkachenko",
-        "birthday": "1979-02-02",
-        "deathday": "2024-12-10",
-        "age": 45,
-        "image": "https://image.tmdb.org/t/p/w300/vPPqvNfxYMfMDcQuZKQAp4fcYzU.jpg"
-      }
-    ],
-    "reviews": []
-  },
-  {
-    "title": "Chlapec a volavka",
-    "tmdb_id": 508883,
-    "imdb_id": "tt6587046",
-    "year": 2023,
-    "date": "2023-07-14",
-    "score": 73,
-    "box": 294,
-    "box_currency": "USD",
-    "country": "Japonsko",
-    "genre": "Animovaný",
-    "runtime": 124,
-    "poster": "https://image.tmdb.org/t/p/w342/4QmyPCQa5uSYjRsxPJvu4XA1ZWJ.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/75nSb1fbWooipwcSU5bUttiOriI.jpg"
-    ],
-    "summary": "Dospívající chlapec Mahito se s tatínkem přestěhuje na venkovské sídlo daleko od hektického Tokia. V novém domově se seznámí se svéráznou mluvící volavkou, která ho láká k prozkoumání záhadné opuštěné věže. V ní Mahito objeví magický svět, jemuž vládne tajemný stařec. Na cestě za poznáním se potká se statečnou dívkou Himi, armádou papoušků i roztomilými stvořeními Warawara.",
-    "director": {
-      "id": 608,
-      "name": "Hayao Miyazaki",
-      "image": "https://image.tmdb.org/t/p/w300/ouhjt9KugzhWtdEyBPipihB3ic8.jpg"
-    },
-    "composer": {
-      "id": 636,
-      "name": "Joe Hisaishi",
-      "image": "https://image.tmdb.org/t/p/w300/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg"
-    },
-    "writer": {
-      "id": 608,
-      "name": "Hayao Miyazaki",
-      "image": "https://image.tmdb.org/t/p/w300/ouhjt9KugzhWtdEyBPipihB3ic8.jpg"
-    },
-    "actors": [
-      {
-        "id": 2234011,
-        "name": "Soma Santoki",
-        "birthday": "2005-06-06",
-        "deathday": null,
-        "age": 21,
-        "image": "https://image.tmdb.org/t/p/w300/g4I9g3IRcbxqTqDuOtgG9QicvfB.jpg"
-      },
-      {
-        "id": 585211,
-        "name": "Masaki Suda",
-        "birthday": "1993-02-21",
-        "deathday": null,
-        "age": 33,
-        "image": "https://image.tmdb.org/t/p/w300/g7gXu0bE9jZ5LHjSqn1zHdNtiA1.jpg"
-      },
-      {
-        "id": 58593,
-        "name": "Ko Shibasaki",
-        "birthday": "1981-08-05",
-        "deathday": null,
-        "age": 45,
-        "image": "https://image.tmdb.org/t/p/w300/eEBNceN1MsDFibWVV3VIcEHygUW.jpg"
-      },
-      {
-        "id": 2705230,
-        "name": "Aimyon",
-        "birthday": "1995-03-06",
-        "deathday": null,
-        "age": 31,
-        "image": "https://image.tmdb.org/t/p/w300/4pFkEwuyqADASOX205qZhLl4hfF.jpg"
-      },
-      {
-        "id": 72764,
-        "name": "Yoshino Kimura",
-        "birthday": "1976-04-10",
-        "deathday": null,
-        "age": 50,
-        "image": "https://image.tmdb.org/t/p/w300/fI0ALURUC3CO96fEb33f4iijlF.jpg"
-      },
-      {
-        "id": 12670,
-        "name": "Takuya Kimura",
-        "birthday": "1972-11-13",
-        "deathday": null,
-        "age": 53,
-        "image": "https://image.tmdb.org/t/p/w300/sswCg8kvFsgSaVJwcIKKe4K7jOe.jpg"
-      },
-      {
-        "id": 548758,
-        "name": "Keiko Takeshita",
-        "birthday": "1953-09-15",
-        "deathday": null,
-        "age": 73,
-        "image": "https://image.tmdb.org/t/p/w300/jmXWhUM4IhvyMrRkzYnDQamkqjG.jpg"
-      },
-      {
-        "id": 119244,
-        "name": "Jun Fubuki",
-        "birthday": "1952-05-12",
-        "deathday": null,
-        "age": 74,
-        "image": "https://image.tmdb.org/t/p/w300/uHF9NdKrG1bN7GwZB7PI21Rkdv8.jpg"
-      },
-      {
-        "id": 930413,
-        "name": "Sawako Agawa",
-        "birthday": "1953-11-01",
-        "deathday": null,
-        "age": 72,
-        "image": "https://image.tmdb.org/t/p/w300/erf8kZxEitlpiOOcyFWqBNjbOjX.jpg"
-      },
-      {
-        "id": 1815948,
-        "name": "Karen Takizawa",
-        "birthday": "1992-05-13",
-        "deathday": null,
-        "age": 34,
-        "image": "https://image.tmdb.org/t/p/w300/rd5VCODW2qNJpLc4YNkpJF3089S.jpg"
-      },
-      {
-        "id": 545825,
-        "name": "Shinobu Otake",
-        "birthday": "1957-07-17",
-        "deathday": null,
-        "age": 69,
-        "image": "https://image.tmdb.org/t/p/w300/az5hCPy37MFM9EH2f3gn1cTBhA6.jpg"
-      },
-      {
-        "id": 2541,
-        "name": "Jun Kunimura",
-        "birthday": "1955-11-16",
-        "deathday": null,
-        "age": 70,
-        "image": "https://image.tmdb.org/t/p/w300/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-      },
-      {
-        "id": 20332,
-        "name": "Kaoru Kobayashi",
-        "birthday": "1951-09-04",
-        "deathday": null,
-        "age": 75,
-        "image": "https://image.tmdb.org/t/p/w300/zpnQ8L6SpyT8pI5vgbpKqXyMYoj.jpg"
-      },
-      {
-        "id": 72453,
-        "name": "Shōhei Hino",
-        "birthday": "1949-05-30",
-        "deathday": "2024-11-14",
-        "age": 75,
-        "image": "https://image.tmdb.org/t/p/w300/n9q1VZd7AoUFeCaRKMpycDP0SCM.jpg"
-      }
-    ],
-    "reviews": []
-  },
-  {
-    "title": "Zóna zájmu",
-    "tmdb_id": 467244,
-    "imdb_id": "tt7160372",
-    "year": 2023,
-    "date": "2023-12-15",
-    "score": 73,
-    "box": 53,
-    "box_currency": "USD",
-    "country": "USA",
-    "genre": "Drama",
-    "runtime": 105,
-    "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg"
-    ],
-    "summary": "Rudolf, Hedwiga a jejich děti žijí ve velkém domě s krásnou, udržovanou zahradou. Každý den slaví společnou večeří, vzpomínají na milovanou Itálii, užívají si víkendové výlety k vodě a procházky s přáteli. Zpoza zdí jejich domova se však ozývají znepokojivé zvuky a občas něčí zoufalý křik. Rudolf Höss je totiž velitel koncentračního tábora v Osvětimi.",
-    "director": {
-      "id": 66728,
-      "name": "Jonathan Glazer",
-      "image": "https://image.tmdb.org/t/p/w300/lGaM7P0vjhhWs5EmIecsN6PYfxG.jpg"
-    },
-    "composer": {
-      "id": 1341726,
-      "name": "Mica Levi",
-      "image": "https://image.tmdb.org/t/p/w300/efQCxwoGL4SsAtX1ePDDv1EbBg8.jpg"
-    },
-    "writer": {
-      "id": 66728,
-      "name": "Jonathan Glazer",
-      "image": "https://image.tmdb.org/t/p/w300/lGaM7P0vjhhWs5EmIecsN6PYfxG.jpg"
-    },
-    "actors": [
-      {
-        "id": 71374,
-        "name": "Christian Friedel",
-        "birthday": "1979-03-09",
+        "id": 128748,
+        "name": "Alba Rohrwacher",
+        "birthday": "1979-02-27",
         "deathday": null,
         "age": 47,
-        "image": "https://image.tmdb.org/t/p/w300/e991OjrO8tjAxoPzhg5vjNDHaou.jpg"
+        "image": "https://image.tmdb.org/t/p/w300/swffcvnDnj5966fdLSnXOMY186.jpg"
       },
       {
-        "id": 7152,
-        "name": "Sandra Hüller",
-        "birthday": "1978-04-30",
+        "id": 6588,
+        "name": "Isabella Rossellini",
+        "birthday": "1952-06-18",
         "deathday": null,
-        "age": 48,
-        "image": "https://image.tmdb.org/t/p/w300/t7wGqC2dRwTEnt9Fk5pxQ0uXTqs.jpg"
+        "age": 74,
+        "image": "https://image.tmdb.org/t/p/w300/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg"
       },
       {
-        "id": 4072267,
-        "name": "Johann Karthaus",
-        "birthday": null,
+        "id": 1341582,
+        "name": "Vincenzo Nemolato",
+        "birthday": "1989-01-01",
         "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/6cPLuDzd0S6cFJZMg28DYiIWNuq.jpg"
+        "age": 37,
+        "image": "https://image.tmdb.org/t/p/w300/wTFAFh5UKCPse91IX3QrMcwSRjx.jpg"
       },
       {
-        "id": 4452138,
-        "name": "Luis Noah Witte",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/tlDRCi6I4MGAB09UQH9AC9FD1Cn.jpg"
-      },
-      {
-        "id": 4072269,
-        "name": "Nele Ahrensmeier",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/8THcOlwcMUCIWiaWiwufKgjU5fD.jpg"
-      },
-      {
-        "id": 4072268,
-        "name": "Lilli Falk",
-        "birthday": "2009-02-14",
-        "deathday": null,
-        "age": 17,
-        "image": "https://image.tmdb.org/t/p/w300/rdvtuPzvSkfYu3R14keUNS3rg1w.jpg"
-      },
-      {
-        "id": 4452146,
-        "name": "Anastazja Drobniak",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4452147,
-        "name": "Cecylia Pekala",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4452144,
-        "name": "Kalman Wilson",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4072265,
-        "name": "Medusa Knopf",
-        "birthday": "1976-02-19",
-        "deathday": null,
-        "age": 50,
-        "image": "https://image.tmdb.org/t/p/w300/aCXM1DWwxcB18sN75vI8vyI38h2.jpg"
-      },
-      {
-        "id": 1546090,
-        "name": "Maximilian Beck",
-        "birthday": "1995-11-26",
+        "id": 1451519,
+        "name": "Lou Roy-Lecollinet",
+        "birthday": "1996-08-01",
         "deathday": null,
         "age": 30,
-        "image": "https://image.tmdb.org/t/p/w300/7L6neL3YsSLDxOe4xTAO7K4SFKg.jpg"
+        "image": "https://image.tmdb.org/t/p/w300/8ATTKbxquBwk15iWPlAToN1WYx4.jpg"
       },
       {
-        "id": 2154749,
-        "name": "Andrey Isaev",
+        "id": 4072273,
+        "name": "Giuliano Mantovani",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547446,
-        "name": "Julia Babiarz",
+        "id": 4072271,
+        "name": "Gian Piero Capretto",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 1824177,
-        "name": "Stephanie Petrowitz",
-        "birthday": "1975-01-01",
-        "deathday": null,
-        "age": 51,
-        "image": "https://image.tmdb.org/t/p/w300/wE5Z9tqOIThxU4U1spGIr5uETzo.jpg"
-      },
-      {
-        "id": 4452145,
-        "name": "Martyna Poznanski",
+        "id": 4072274,
+        "name": "Melchiorre Pala",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4452137,
-        "name": "Zuzanna Kobiela",
+        "id": 1880576,
+        "name": "Ramona Fiorini",
+        "birthday": "1985-01-19",
+        "deathday": null,
+        "age": 41,
+        "image": "https://image.tmdb.org/t/p/w300/jMneKkqao51iKbnRpXOm6g09wjS.jpg"
+      },
+      {
+        "id": 4072272,
+        "name": "Luca Gargiullo",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 49409,
-        "name": "Benjamin Utzerath",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 51862,
-        "name": "Thomas Neumann",
-        "birthday": "1946-02-09",
-        "deathday": null,
-        "age": 80,
-        "image": "https://image.tmdb.org/t/p/w300/wT7a2CFej8pUHSAvuCta0BcAQzM.jpg"
-      },
-      {
-        "id": 146066,
-        "name": "Klaudiusz Kaufmann",
-        "birthday": "1978-04-08",
-        "deathday": null,
-        "age": 48,
-        "image": "https://image.tmdb.org/t/p/w300/ktXK81KfJqQl00FGwwthnmwnD9c.jpg"
-      },
-      {
-        "id": 4547448,
-        "name": "Justyna Szklarska",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 4547449,
-        "name": "Kacper Piwko",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 569358,
-        "name": "Marie Rosa Tietjen",
-        "birthday": "1986-01-01",
-        "deathday": null,
-        "age": 40,
-        "image": "https://image.tmdb.org/t/p/w300/m4F5wla6srP6iTfENVxMlpQF1jd.jpg"
-      },
-      {
-        "id": 4547451,
-        "name": "Antje Falk",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": ""
-      },
-      {
-        "id": 3089255,
-        "name": "Jakub Sierenberg",
-        "birthday": "1998-12-16",
+        "id": 239920,
+        "name": "Yile Yara Vianello",
+        "birthday": "1999-02-02",
         "deathday": null,
         "age": 27,
-        "image": "https://image.tmdb.org/t/p/w300/7CnaIw3Nd524h8VpN0qjD9vhnDQ.jpg"
+        "image": "https://image.tmdb.org/t/p/w300/oqmoWSIlF2eikiGv42rmqEVNi6a.jpg"
       },
       {
-        "id": 4345155,
-        "name": "Joerg Sierenberg",
+        "id": 2185956,
+        "name": "Barbara Chiesa",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/6MmCaik4MzPNHf10HyOAUOUQcej.jpg"
+      },
+      {
+        "id": 1925159,
+        "name": "Elisabetta Perotto",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547456,
-        "name": "Joerg Giessler",
+        "id": 2652385,
+        "name": "Chiara Pazzaglia",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547463,
-        "name": "Heiko Lange",
+        "id": 4306338,
+        "name": "Francesca Carrain",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/jXIGXubO1AiAbTboYyOiOT34N9i.jpg"
+      },
+      {
+        "id": 3103929,
+        "name": "Luciano Vergaro",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/ykzkucW2OBK5pTnJ3aK0gIx0Fii.jpg"
+      },
+      {
+        "id": 1524909,
+        "name": "Carlo Tarmati",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4386585,
-        "name": "Marek Łukasik",
+        "id": 4653113,
+        "name": "Valentino Santagati",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547465,
-        "name": "Bernhard Schirmer",
+        "id": 2161399,
+        "name": "Piero Crucitti",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4386457,
-        "name": "Julia Polaczek",
+        "id": 1045414,
+        "name": "Milutin Dapčević",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/ftgM7JfQ5Rd5ox0jE1d6RRZPW3J.jpg"
+      },
+      {
+        "id": 2046229,
+        "name": "Luke Chikovani",
+        "birthday": "1994-04-12",
+        "deathday": null,
+        "age": 32,
+        "image": "https://image.tmdb.org/t/p/w300/9i3Ixe0tXIw5GhxPGaXwI2WMbYk.jpg"
+      },
+      {
+        "id": 4653114,
+        "name": "Julia Vella",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 1149215,
-        "name": "Shenja Lacher",
-        "birthday": "1978-03-20",
+        "id": 1524907,
+        "name": "Agnese Graziani",
+        "birthday": null,
         "deathday": null,
-        "age": 48,
-        "image": "https://image.tmdb.org/t/p/w300/pRqSJwKG5qyJchnqEFvMnWLyqfe.jpg"
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/dhHTy7jIUfPXpMzm6WnIVtt1nmA.jpg"
       },
       {
-        "id": 7153,
-        "name": "Imogen Kogge",
-        "birthday": "1957-02-08",
+        "id": 129106,
+        "name": "Alessandro Genovesi",
+        "birthday": "1973-01-10",
         "deathday": null,
-        "age": 69,
-        "image": "https://image.tmdb.org/t/p/w300/nmgmu5YIl4tActaPjvcjiceEUX9.jpg"
+        "age": 53,
+        "image": "https://image.tmdb.org/t/p/w300/agk2QJ41GBBr7MPif03yGIc9x7L.jpg"
       },
       {
-        "id": 4547470,
-        "name": "Wiktoria Wisniewska",
+        "id": 4653115,
+        "name": "Cristiano Piazzati",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547471,
-        "name": "Paulina Burzyk",
+        "id": 3399635,
+        "name": "Sofia Stangherlin",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4328882,
-        "name": "Anna Marciniszyn",
+        "id": 4653117,
+        "name": "Marianna Pantani",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547472,
-        "name": "Agnieszka Wierny",
+        "id": 1524906,
+        "name": "Maria Alexandra Lungu",
+        "birthday": "2000-01-01",
+        "deathday": null,
+        "age": 26,
+        "image": "https://image.tmdb.org/t/p/w300/vOW6jKgCguW1oz9HUJlPGOyMt6v.jpg"
+      },
+      {
+        "id": 4653120,
+        "name": "Paolo Bizzarri",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547473,
-        "name": "Patryk Mika",
+        "id": 4653121,
+        "name": "Claudio Fabbri",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547474,
-        "name": "Tomasz Piwko",
+        "id": 4653122,
+        "name": "Monaldo Gazzella",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547475,
-        "name": "Carsten Koch",
+        "id": 4653124,
+        "name": "Sofija Zobina",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/wTgPq30y4Zm25nExxeuR3QHpQNo.jpg"
+      },
+      {
+        "id": 3399638,
+        "name": "Silvia Lucarini",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547477,
-        "name": "Heinz Nielow",
+        "id": 4653125,
+        "name": "Pancrazio Capretto",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 2458721,
-        "name": "Christine Schröder",
+        "id": 3170289,
+        "name": "Elisabetta Anella",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547479,
-        "name": "Marnius Fislage",
+        "id": 2161402,
+        "name": "Maddalena Baiocco",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 1856,
-        "name": "Ralph Herforth",
-        "birthday": "1960-01-15",
-        "deathday": null,
-        "age": 66,
-        "image": "https://image.tmdb.org/t/p/w300/pA6wnar5b3jaFz7PHOs2As9z05z.jpg"
-      },
-      {
-        "id": 1738714,
-        "name": "Daniel Holzberg",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/fv8ArJTyCSBP68ey6ykSfZJjfFY.jpg"
-      },
-      {
-        "id": 586676,
-        "name": "Rainer Haustein",
-        "birthday": "1966-01-01",
-        "deathday": null,
-        "age": 60,
-        "image": "https://image.tmdb.org/t/p/w300/pBHHROIiUjPjCn30JL6ADyxKDkz.jpg"
-      },
-      {
-        "id": 4547481,
-        "name": "Daniel Hoffman",
+        "id": 4653127,
+        "name": "Leila Nuniz",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 2488795,
-        "name": "Wolfgang Lampl",
+        "id": 2161403,
+        "name": "Giulia Caccavello",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547484,
-        "name": "Oscar Lebeck",
+        "id": 4653128,
+        "name": "Franco Barzi",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547485,
-        "name": "Christian Willy",
+        "id": 4653129,
+        "name": "Fabrizio Pierini",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 1910617,
-        "name": "Freya Kreutzkam",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/25zViBwxcPRD0Oenki1T5KMIrKC.jpg"
-      },
-      {
-        "id": 2940208,
-        "name": "Leo Meier",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/bVktQOjmWnWt3CuqwNCLsa5sFPX.jpg"
-      },
-      {
-        "id": 4547492,
-        "name": "Barbara Koszałka",
+        "id": 4653130,
+        "name": "Andrea Pettirossi",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547493,
-        "name": "Izabela Bara",
+        "id": 4653131,
+        "name": "Maria Pia Clementi",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547494,
-        "name": "Anna Kuwik",
+        "id": 4653132,
+        "name": "Anna DeLuca",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547495,
-        "name": "Mariola Karczewska",
+        "id": 1906186,
+        "name": "Adriano Tardiolo",
+        "birthday": "1998-01-01",
+        "deathday": null,
+        "age": 28,
+        "image": "https://image.tmdb.org/t/p/w300/dBZlZ3QDPaNmhhjhO5gwHmet2KE.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "To jsem já, Margaret!",
+    "tmdb_id": 555285,
+    "imdb_id": "tt9185206",
+    "year": 2023,
+    "date": "2023-03-29",
+    "score": 73,
+    "box": 22,
+    "box_currency": "USD",
+    "country": "USA",
+    "genre": "Komedie",
+    "runtime": 106,
+    "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/qNmLEOGZy37vKAPqcTuZ47uCOS9.jpg"
+    ],
+    "summary": "Když se její rodina stěhuje z města na předměstí, jedenáctiletá Margaret (Abby Ryder Fortson) se potýká s novými přáteli, pocity a počátkem dospívání.",
+    "director": {
+      "id": 983909,
+      "name": "Kelly Fremon Craig",
+      "image": "https://image.tmdb.org/t/p/w300/wGOlsiIMd1NC0idrACFweIyLua.jpg"
+    },
+    "composer": {
+      "id": 947,
+      "name": "Hans Zimmer",
+      "image": "https://image.tmdb.org/t/p/w300/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+    },
+    "writer": {
+      "id": 983909,
+      "name": "Kelly Fremon Craig",
+      "image": "https://image.tmdb.org/t/p/w300/wGOlsiIMd1NC0idrACFweIyLua.jpg"
+    },
+    "actors": [
+      {
+        "id": 1360010,
+        "name": "Abby Ryder Fortson",
+        "birthday": "2008-03-14",
+        "deathday": null,
+        "age": 18,
+        "image": "https://image.tmdb.org/t/p/w300/mNRZFVtAvj5P3HxM2PFM1YqXMAw.jpg"
+      },
+      {
+        "id": 53714,
+        "name": "Rachel McAdams",
+        "birthday": "1978-11-17",
+        "deathday": null,
+        "age": 47,
+        "image": "https://image.tmdb.org/t/p/w300/2DPh6KoNg0p57vvGc6N468zr3ct.jpg"
+      },
+      {
+        "id": 8534,
+        "name": "Kathy Bates",
+        "birthday": "1948-06-28",
+        "deathday": null,
+        "age": 78,
+        "image": "https://image.tmdb.org/t/p/w300/qZRTzTjV4OC1Ii9a0n8QBS9zMOd.jpg"
+      },
+      {
+        "id": 1511922,
+        "name": "Elle Graham",
+        "birthday": "2009-05-25",
+        "deathday": null,
+        "age": 17,
+        "image": "https://image.tmdb.org/t/p/w300/1BuvN0qBpRoBaKYh5wzFVXc3c6I.jpg"
+      },
+      {
+        "id": 227564,
+        "name": "Benny Safdie",
+        "birthday": "1986-02-24",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/u10A5DpUYRB1zMF7YoGYcyvhois.jpg"
+      },
+      {
+        "id": 4019844,
+        "name": "Amari Alexis Price",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/90Z2RTF1et2OdaDptIeYlxyGMFc.jpg"
+      },
+      {
+        "id": 4019845,
+        "name": "Katherine Mallen Kupferer",
+        "birthday": "2007-11-23",
+        "deathday": null,
+        "age": 18,
+        "image": "https://image.tmdb.org/t/p/w300/7K9yXtbStDmHCNaox20arYS74R.jpg"
+      },
+      {
+        "id": 3656214,
+        "name": "Kate MacCluggage",
+        "birthday": "1982-12-29",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/uADc5OReoieBFy0YuGJ8hhRNTNI.jpg"
+      },
+      {
+        "id": 1512134,
+        "name": "Aidan Wojtak-Hissong",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/iAf7SNYAikqwl9VDtuFrEWkEycv.jpg"
+      },
+      {
+        "id": 4019847,
+        "name": "Landon S. Baxter",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/tBzzelqhB0uPKUxUXsAFeFM8bV5.jpg"
+      },
+      {
+        "id": 1255907,
+        "name": "Echo Kellum",
+        "birthday": "1982-08-29",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/dI8sugd93NwhdlRWWL7HidG49xO.jpg"
+      },
+      {
+        "id": 1218005,
+        "name": "Mia Dillon",
+        "birthday": "1955-07-09",
+        "deathday": null,
+        "age": 71,
+        "image": "https://image.tmdb.org/t/p/w300/xtRF1lmE52zeBU6adUoSqRC3zsB.jpg"
+      },
+      {
+        "id": 3909,
+        "name": "Gary Houston",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/1je2kKuTFWourCvPGpst84Tn3d1.jpg"
+      },
+      {
+        "id": 4019848,
+        "name": "Mackenzie Joy Potter",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547496,
-        "name": "Halina Drzymota",
+        "id": 4019849,
+        "name": "Olivia Williams",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547497,
-        "name": "Dominika Matonóg",
+        "id": 4019850,
+        "name": "Mike Platarote Jr.",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/rts9Vg5c3IIJ9c0KeLEkCfMTluG.jpg"
+      },
+      {
+        "id": 4019851,
+        "name": "Simms May",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/jfOkBcfi07i4xl9ayjwcOZgerhe.jpg"
+      },
+      {
+        "id": 4019852,
+        "name": "Zack Brooks",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/kIINsKZcfGpAZ1YdXWen2Nk1Aje.jpg"
+      },
+      {
+        "id": 2677281,
+        "name": "JeCobi Swain",
+        "birthday": "2009-06-08",
+        "deathday": null,
+        "age": 17,
+        "image": "https://image.tmdb.org/t/p/w300/crmKbGFNirnIOMZhMyFMsgwelZ3.jpg"
+      },
+      {
+        "id": 41019,
+        "name": "Wilbur Fitzgerald",
+        "birthday": "1948-09-15",
+        "deathday": null,
+        "age": 78,
+        "image": "https://image.tmdb.org/t/p/w300/2s0MtvrLkzb4zGQyLeJLmUWoEWU.jpg"
+      },
+      {
+        "id": 1468904,
+        "name": "Ethan McDowell",
+        "birthday": "1979-12-12",
+        "deathday": null,
+        "age": 46,
+        "image": "https://image.tmdb.org/t/p/w300/oSl1Ek1T8Xr8PJIryDf2YGDcvFD.jpg"
+      },
+      {
+        "id": 1848630,
+        "name": "Sloane Warren",
+        "birthday": "1975-06-07",
+        "deathday": null,
+        "age": 51,
+        "image": "https://image.tmdb.org/t/p/w300/7p3GkOQ0HdoqhIMQmlj7FzugISz.jpg"
+      },
+      {
+        "id": 2076448,
+        "name": "Isol Young",
+        "birthday": "2007-04-24",
+        "deathday": null,
+        "age": 19,
+        "image": "https://image.tmdb.org/t/p/w300/yBNEgYX94TzOJJX7IOOGbOjjaJP.jpg"
+      },
+      {
+        "id": 2683390,
+        "name": "Eden Lee",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/47Op3hles7HxfRwyoorDUh0qj0k.jpg"
+      },
+      {
+        "id": 2770381,
+        "name": "Naida Nelson",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/eN8q2cBBweA1NZ9e6Dcg9pMvC4i.jpg"
+      },
+      {
+        "id": 3707484,
+        "name": "Tahirah Harrison",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547498,
-        "name": "Ewelina Kaczor",
+        "id": 4019857,
+        "name": "Zach Humphrey",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/o1DClByjZdS3T6VmtRuxUohMEyM.jpg"
+      },
+      {
+        "id": 3596218,
+        "name": "Karen Aruj",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547499,
-        "name": "Małgorzata Żurek",
+        "id": 1170416,
+        "name": "Judy Blume",
+        "birthday": "1938-02-12",
+        "deathday": null,
+        "age": 88,
+        "image": "https://image.tmdb.org/t/p/w300/IfncQ93lOOnY73UNxWAzmWxxwN.jpg"
+      },
+      {
+        "id": 4019858,
+        "name": "George Cooper",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
       },
       {
-        "id": 4547500,
-        "name": "Barbara Jakubowska",
+        "id": 4019859,
+        "name": "Joan Jackson",
         "birthday": null,
         "deathday": null,
         "age": null,
         "image": ""
+      },
+      {
+        "id": 4019860,
+        "name": "Stephen Jackson",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1650188,
+        "name": "Robert Haulbrook",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2060934,
+        "name": "Johnny Land",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/4fcEVu9muZIygv1QErdUzJ5ZgjX.jpg"
+      },
+      {
+        "id": 4019863,
+        "name": "Jennifer Errington",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2103482,
+        "name": "Evan Bergman",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/nI54Lzmvcr9qX914z9tSGqVfl1n.jpg"
+      },
+      {
+        "id": 4019864,
+        "name": "Michael Wolk",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1948321,
+        "name": "Karen Macarah",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4019865,
+        "name": "Ariel DiDonato",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3743835,
+        "name": "Claude Deuce",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1771585,
+        "name": "Keya Hamilton",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/yieJiETXnFBsv6OKe8WQOcYvR4J.jpg"
+      },
+      {
+        "id": 4019868,
+        "name": "Tanya J. McClellan",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4019869,
+        "name": "Dennis Delamar",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4019870,
+        "name": "Samantha LeBrocq",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4019872,
+        "name": "Wally White",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1205390,
+        "name": "Holli Saperstein",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/uHLDBnbOebLP4cyuAbXR7gD01tV.jpg"
+      },
+      {
+        "id": 4019873,
+        "name": "Deborah Helms",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2755267,
+        "name": "Cooper Herrett",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2872720,
+        "name": "Gezell Fleming",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/lKjlYDdyVl7KltIT31zXqwkPuBj.jpg"
+      },
+      {
+        "id": 2033010,
+        "name": "Jim France",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/4ouJIrB8ZOuSIgX6h78UQFFJ2Uw.jpg"
+      },
+      {
+        "id": 3511288,
+        "name": "Rakeem Massingill",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 5225908,
+        "name": "Mary Clare Mitchell",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Femme",
+    "tmdb_id": 976581,
+    "imdb_id": "tt20114686",
+    "year": 2023,
+    "date": "2023-12-01",
+    "score": 73,
+    "box": null,
+    "box_currency": null,
+    "country": "Velká Británie",
+    "genre": "Drama",
+    "runtime": 99,
+    "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/zd9ErIEeBQSoxPfznnZYe7vUrSb.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 2818891,
+      "name": "Sam H. Freeman",
+      "image": "https://image.tmdb.org/t/p/w300/s5OVEDGVA6Wkg8nO8hX5sfLYNEB.jpg"
+    },
+    "composer": {
+      "id": 2548058,
+      "name": "Adam Janota Bzowski",
+      "image": ""
+    },
+    "writer": {
+      "id": 3004520,
+      "name": "Ng Choon Ping",
+      "image": "https://image.tmdb.org/t/p/w300/zt46hdkmI3xqy2eDK9UK1AZfap5.jpg"
+    },
+    "actors": [
+      {
+        "id": 221980,
+        "name": "Nathan Stewart-Jarrett",
+        "birthday": "1985-12-04",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/xWd7wOIgJlxAKoIo5sgrZh6G2jl.jpg"
+      },
+      {
+        "id": 146750,
+        "name": "George MacKay",
+        "birthday": "1992-03-13",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/wnDAg1CyCbBCklQAZ9I1dj5X6QY.jpg"
+      },
+      {
+        "id": 1819918,
+        "name": "John McCrea",
+        "birthday": "1992-10-10",
+        "deathday": null,
+        "age": 33,
+        "image": "https://image.tmdb.org/t/p/w300/xdyQaZq7CXMYk56dtArCrysQMuL.jpg"
+      },
+      {
+        "id": 1278555,
+        "name": "Antonia Clarke",
+        "birthday": "1995-05-24",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/yxJw7V4uz8pPgblbFOUfweWPBfh.jpg"
+      },
+      {
+        "id": 1935849,
+        "name": "Moe Bar-El",
+        "birthday": "1992-05-18",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/3P24nebiTXbfy9WCfc4p4VRtpu0.jpg"
+      },
+      {
+        "id": 2320930,
+        "name": "Nima Taleghani",
+        "birthday": "1992-10-24",
+        "deathday": null,
+        "age": 33,
+        "image": "https://image.tmdb.org/t/p/w300/sFFRkpFPgzMUhSlUdLXwHgmbUu9.jpg"
+      },
+      {
+        "id": 3122050,
+        "name": "John Leader",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/861Sr9u3AhZX0UIeOj3UnTm3gcF.jpg"
+      },
+      {
+        "id": 1624770,
+        "name": "Aaron Heffernan",
+        "birthday": "1990-02-23",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/KkE3C4DQM9GTRZoJT7VQPHlwi7.jpg"
+      },
+      {
+        "id": 2244410,
+        "name": "Peter McPherson",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/cLSyQhdp8P07xvoAx0Y7K1qDOWc.jpg"
+      },
+      {
+        "id": 1972796,
+        "name": "Asha Reid",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/dHrsJ1ezt4XQolV1oza5MQkeTUT.jpg"
+      },
+      {
+        "id": 4484663,
+        "name": "Paris Tenana",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/cvEIHvtVnnEDlrJfCqYGY3wrBaB.jpg"
+      },
+      {
+        "id": 2219081,
+        "name": "Ryan Walker-Edwards",
+        "birthday": "1994-12-01",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/1e6f2EoZJ6NYesmdQ0C5DlbdRAo.jpg"
+      },
+      {
+        "id": 3015388,
+        "name": "Peter Clements",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/5ObdoWXwy3NWoumg0URlfqLGNZj.jpg"
+      },
+      {
+        "id": 1958366,
+        "name": "Jackson Milner",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/gAbOTuLcsZcCoTc1WLibfLIraMc.jpg"
+      },
+      {
+        "id": 2910222,
+        "name": "Luis Torrecilla",
+        "birthday": "1980-11-08",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/gwsPZLWd3XQJQwJ3sN3tAN2YYKA.jpg"
+      },
+      {
+        "id": 1375554,
+        "name": "Charley Palmer Rothwell",
+        "birthday": "1992-02-09",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/vsum3VF3SyL0BxLbR0BGAkiCcyy.jpg"
       }
     ],
     "reviews": []
@@ -590900,202 +591628,6 @@
     "reviews": []
   },
   {
-    "title": "Láska bez cuchání",
-    "tmdb_id": 1355666,
-    "imdb_id": "tt33549683",
-    "year": 2025,
-    "date": "2025-08-28",
-    "score": 71,
-    "box": null,
-    "box_currency": null,
-    "country": "Jižní Korea",
-    "genre": "Romantický",
-    "runtime": 121,
-    "poster": "https://image.tmdb.org/t/p/w342/hOi5K1tx8aAZN239VU1qzvyao87.jpg",
-    "gallery": [
-      "https://image.tmdb.org/t/p/w500/oBcvmHD7lbaX8RZ7NXvO05fIJef.jpg"
-    ],
-    "summary": "Příběh o zamilované kudrnaté holce, která chce získat školního lamače srdcí s pomocí vynalézavého přestupujícího studenta.",
-    "director": {
-      "id": 2648790,
-      "name": "Namkoong Sun",
-      "image": "https://image.tmdb.org/t/p/w300/zbXcfSkN9PptluntecsN74PueqP.jpg"
-    },
-    "composer": {
-      "id": 1299507,
-      "name": "Kim Tae-seong",
-      "image": "https://image.tmdb.org/t/p/w300/xhgqPP53RXquNeqcZA3CcfhZsn9.jpg"
-    },
-    "writer": {
-      "id": 4943027,
-      "name": "Ji Chun-hee",
-      "image": ""
-    },
-    "actors": [
-      {
-        "id": 1576065,
-        "name": "Shin Eun-soo",
-        "birthday": "2002-10-22",
-        "deathday": null,
-        "age": 23,
-        "image": "https://image.tmdb.org/t/p/w300/nZdf2sjN1RL8cr153zgc04SL5Ma.jpg"
-      },
-      {
-        "id": 1333031,
-        "name": "Gong Myoung",
-        "birthday": "1994-05-26",
-        "deathday": null,
-        "age": 32,
-        "image": "https://image.tmdb.org/t/p/w300/4c4eiMCgzw6gr4TDzOiODmmTRmG.jpg"
-      },
-      {
-        "id": 3186373,
-        "name": "Cha Woo-min",
-        "birthday": "2000-10-24",
-        "deathday": null,
-        "age": 25,
-        "image": "https://image.tmdb.org/t/p/w300/z8Lz0Opnl4i7Aj8b7jC4qYP01xJ.jpg"
-      },
-      {
-        "id": 3711571,
-        "name": "Youn Sang-hyun",
-        "birthday": "2002-04-08",
-        "deathday": null,
-        "age": 24,
-        "image": "https://image.tmdb.org/t/p/w300/imIEHfalj7qKKkHHR2ktmOsZtcn.jpg"
-      },
-      {
-        "id": 1875646,
-        "name": "Kang Mi-na",
-        "birthday": "1999-12-04",
-        "deathday": null,
-        "age": 26,
-        "image": "https://image.tmdb.org/t/p/w300/sIGBlUCXt8pBqZhjesm4PKthEIn.jpg"
-      },
-      {
-        "id": 3807617,
-        "name": "Choi Gyu-ri",
-        "birthday": "2000-07-19",
-        "deathday": null,
-        "age": 26,
-        "image": "https://image.tmdb.org/t/p/w300/a8rHzs04QqTBGG0Q2BTnPPULpFc.jpg"
-      },
-      {
-        "id": 3857731,
-        "name": "Lee So-i",
-        "birthday": "2000-10-10",
-        "deathday": null,
-        "age": 25,
-        "image": "https://image.tmdb.org/t/p/w300/aadsURwBI3eA8v33qmsmXCch2zU.jpg"
-      },
-      {
-        "id": 5661150,
-        "name": "Shon Hee-rim",
-        "birthday": "2000-04-04",
-        "deathday": null,
-        "age": 26,
-        "image": "https://image.tmdb.org/t/p/w300/tjVMML8KpQgJHLzwdoChSPndhPH.jpg"
-      },
-      {
-        "id": 1243892,
-        "name": "Ryu Seung-soo",
-        "birthday": "1971-08-12",
-        "deathday": null,
-        "age": 55,
-        "image": "https://image.tmdb.org/t/p/w300/x9XcfwqcXNpk2hIrP6qeR0DDkOs.jpg"
-      },
-      {
-        "id": 231477,
-        "name": "Kim Ji-young",
-        "birthday": "1974-09-07",
-        "deathday": null,
-        "age": 52,
-        "image": "https://image.tmdb.org/t/p/w300/7bEs0Z6klajJZE3PWBAy5gh099D.jpg"
-      },
-      {
-        "id": 1253559,
-        "name": "Hong Eun-hee",
-        "birthday": "1980-02-17",
-        "deathday": null,
-        "age": 46,
-        "image": "https://image.tmdb.org/t/p/w300/r6ZSTldUMUSmkUiaUEysHVpTHAp.jpg"
-      },
-      {
-        "id": 1428091,
-        "name": "Jo Bok-rae",
-        "birthday": "1986-07-18",
-        "deathday": null,
-        "age": 40,
-        "image": "https://image.tmdb.org/t/p/w300/y8JQtClMu7rOp7ZFFWOmcD2TMcJ.jpg"
-      },
-      {
-        "id": 5062533,
-        "name": "Chun Myung-woo",
-        "birthday": null,
-        "deathday": null,
-        "age": null,
-        "image": "https://image.tmdb.org/t/p/w300/8Ogy34ETvxOOpDxceSe242toKIU.jpg"
-      },
-      {
-        "id": 3673215,
-        "name": "Lee Da-eun",
-        "birthday": "2000-02-07",
-        "deathday": null,
-        "age": 26,
-        "image": "https://image.tmdb.org/t/p/w300/ccnG7V1xpwTgzKdT7eD39Vrb0X5.jpg"
-      },
-      {
-        "id": 3575092,
-        "name": "Kim Chan-hyung",
-        "birthday": "1980-03-05",
-        "deathday": null,
-        "age": 46,
-        "image": "https://image.tmdb.org/t/p/w300/xXJAj8KKnQNJ5b8Q6hYdPBvPs7W.jpg"
-      },
-      {
-        "id": 2309895,
-        "name": "Jung Yi-rang",
-        "birthday": "1980-11-05",
-        "deathday": null,
-        "age": 45,
-        "image": "https://image.tmdb.org/t/p/w300/qcyUehbuwigCrp7JE4Agfkt7OK4.jpg"
-      },
-      {
-        "id": 150903,
-        "name": "Gong Yoo",
-        "birthday": "1979-07-10",
-        "deathday": null,
-        "age": 47,
-        "image": "https://image.tmdb.org/t/p/w300/ocGoFb6TrK3uWGXt4WnuibUG1vD.jpg"
-      },
-      {
-        "id": 127720,
-        "name": "Jung Yu-mi",
-        "birthday": "1983-01-18",
-        "deathday": null,
-        "age": 43,
-        "image": "https://image.tmdb.org/t/p/w300/pU8iBcZHhuc4kQe6HHZVcommefG.jpg"
-      },
-      {
-        "id": 571172,
-        "name": "Park Jeong-min",
-        "birthday": "1987-02-25",
-        "deathday": null,
-        "age": 39,
-        "image": "https://image.tmdb.org/t/p/w300/o0IKTRpUgNILXzWtskyMJM1NG4j.jpg"
-      },
-      {
-        "id": 3349028,
-        "name": "Im Woo-il",
-        "birthday": "1981-07-08",
-        "deathday": null,
-        "age": 45,
-        "image": "https://image.tmdb.org/t/p/w300/zBoBsIRfmR4RtTkjjcOCZZXrc6G.jpg"
-      }
-    ],
-    "reviews": []
-  },
-  {
     "title": "Poslední Viking",
     "tmdb_id": 1295400,
     "imdb_id": "tt27817389",
@@ -594251,6 +594783,66 @@
       {
         "id": 5549042,
         "name": "Langston Shelby Moore",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Dokonalá sousedka",
+    "tmdb_id": 1400782,
+    "imdb_id": "tt34962891",
+    "year": 2025,
+    "date": "2025-10-10",
+    "score": 71,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Krimi",
+    "runtime": 97,
+    "poster": "https://image.tmdb.org/t/p/w342/2NE7yN45zo19o4LJr6JFxDWmh2b.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/2a3CC6VpCjqZ23Fe18GstMGg5Pj.jpg"
+    ],
+    "summary": "Záběry policejní kamery odhalují, jak se ze sousedského sporu stal vražedný konflikt. Dokument o strachu, předsudcích a SUB: doktríně Stand your ground.",
+    "director": {
+      "id": 1106893,
+      "name": "Geeta Gandbhir",
+      "image": "https://image.tmdb.org/t/p/w300/Aep5viOLzys01FhPiOesPOiJJMy.jpg"
+    },
+    "composer": {
+      "id": 2412609,
+      "name": "Laura Heinzinger",
+      "image": ""
+    },
+    "writer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "actors": [
+      {
+        "id": 5773350,
+        "name": "Susan Lorincz",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 5773372,
+        "name": "Ajike Owens",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 5798813,
+        "name": "Pamela Dias",
         "birthday": null,
         "deathday": null,
         "age": null,
@@ -741926,6 +742518,363 @@
     "reviews": []
   },
   {
+    "title": "Avengers: Doomsday",
+    "tmdb_id": 1003596,
+    "imdb_id": "tt21357150",
+    "original_language": "en",
+    "year": 2026,
+    "date": "2026-12-15",
+    "score": 78,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Vědeckofantastický",
+    "runtime": 152,
+    "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+    ],
+    "summary": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
+    "director": {
+      "id": 19272,
+      "name": "Joe Russo",
+      "image": "https://image.tmdb.org/t/p/w300/o0OXjFzL10jCy89iAs7UzzSbyoK.jpg"
+    },
+    "composer": {
+      "id": 37,
+      "name": "Alan Silvestri",
+      "image": "https://image.tmdb.org/t/p/w300/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg"
+    },
+    "writer": {
+      "id": 5552,
+      "name": "Stephen McFeely",
+      "image": "https://image.tmdb.org/t/p/w300/i9B6gFzExPsh5IEjD2nn4ym4lx2.jpg"
+    },
+    "actors": [
+      {
+        "id": 3223,
+        "name": "Robert Downey Jr.",
+        "birthday": "1965-04-04",
+        "deathday": null,
+        "age": 61,
+        "image": "https://image.tmdb.org/t/p/w300/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+      },
+      {
+        "id": 16828,
+        "name": "Chris Evans",
+        "birthday": "1981-06-13",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+      },
+      {
+        "id": 74568,
+        "name": "Chris Hemsworth",
+        "birthday": "1983-08-11",
+        "deathday": null,
+        "age": 43,
+        "image": "https://image.tmdb.org/t/p/w300/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+      },
+      {
+        "id": 1253360,
+        "name": "Pedro Pascal",
+        "birthday": "1975-04-02",
+        "deathday": null,
+        "age": 51,
+        "image": "https://image.tmdb.org/t/p/w300/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      },
+      {
+        "id": 22226,
+        "name": "Paul Rudd",
+        "birthday": "1969-04-06",
+        "deathday": null,
+        "age": 57,
+        "image": "https://image.tmdb.org/t/p/w300/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+      },
+      {
+        "id": 53650,
+        "name": "Anthony Mackie",
+        "birthday": "1978-09-23",
+        "deathday": null,
+        "age": 48,
+        "image": "https://image.tmdb.org/t/p/w300/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+      },
+      {
+        "id": 1373737,
+        "name": "Florence Pugh",
+        "birthday": "1996-01-03",
+        "deathday": null,
+        "age": 30,
+        "image": "https://image.tmdb.org/t/p/w300/1Uvfh7xL4U2evkhs0M3C7BbBYFf.jpg"
+      },
+      {
+        "id": 556356,
+        "name": "Vanessa Kirby",
+        "birthday": "1988-04-18",
+        "deathday": null,
+        "age": 38,
+        "image": "https://image.tmdb.org/t/p/w300/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+      },
+      {
+        "id": 21042,
+        "name": "Ebon Moss-Bachrach",
+        "birthday": "1977-03-19",
+        "deathday": null,
+        "age": 49,
+        "image": "https://image.tmdb.org/t/p/w300/xD8GVNayMpiTZxLfahy2DseYcQq.jpg"
+      },
+      {
+        "id": 986808,
+        "name": "Wyatt Russell",
+        "birthday": "1986-07-10",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+      },
+      {
+        "id": 38673,
+        "name": "Channing Tatum",
+        "birthday": "1980-04-26",
+        "deathday": null,
+        "age": 46,
+        "image": "https://image.tmdb.org/t/p/w300/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+      },
+      {
+        "id": 1489211,
+        "name": "Simu Liu",
+        "birthday": "1989-04-19",
+        "deathday": null,
+        "age": 37,
+        "image": "https://image.tmdb.org/t/p/w300/cCx2OghLj9KN73oyRZe92i2p3Ih.jpg"
+      },
+      {
+        "id": 39459,
+        "name": "Hayley Atwell",
+        "birthday": "1982-04-05",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/x57wXHexIjD2ywly9cRA4rov7cu.jpg"
+      },
+      {
+        "id": 91606,
+        "name": "Tom Hiddleston",
+        "birthday": "1981-02-09",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/mclHxMm8aPlCPKptP67257F5GPo.jpg"
+      },
+      {
+        "id": 11006,
+        "name": "James Marsden",
+        "birthday": "1973-09-18",
+        "deathday": null,
+        "age": 53,
+        "image": "https://image.tmdb.org/t/p/w300/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+      },
+      {
+        "id": 1597365,
+        "name": "Joseph Quinn",
+        "birthday": "1994-01-26",
+        "deathday": null,
+        "age": 32,
+        "image": "https://image.tmdb.org/t/p/w300/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+      },
+      {
+        "id": 60898,
+        "name": "Sebastian Stan",
+        "birthday": "1982-08-13",
+        "deathday": null,
+        "age": 44,
+        "image": "https://image.tmdb.org/t/p/w300/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg"
+      },
+      {
+        "id": 35029,
+        "name": "David Harbour",
+        "birthday": "1975-04-10",
+        "deathday": null,
+        "age": 51,
+        "image": "https://image.tmdb.org/t/p/w300/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+      },
+      {
+        "id": 1083010,
+        "name": "Letitia Wright",
+        "birthday": "1993-10-31",
+        "deathday": null,
+        "age": 33,
+        "image": "https://image.tmdb.org/t/p/w300/f7PevpEeBqwzACPhoZ8K3ktrKvE.jpg"
+      },
+      {
+        "id": 1700685,
+        "name": "Lewis Pullman",
+        "birthday": "1993-01-29",
+        "deathday": null,
+        "age": 33,
+        "image": "https://image.tmdb.org/t/p/w300/i2wJQ2eaVuTPaA84jzxNtxs54mO.jpg"
+      },
+      {
+        "id": 7090,
+        "name": "Kelsey Grammer",
+        "birthday": "1955-02-21",
+        "deathday": null,
+        "age": 71,
+        "image": "https://image.tmdb.org/t/p/w300/5zik4VJim6YTSWDjC7tkp13wxUp.jpg"
+      },
+      {
+        "id": 221192,
+        "name": "Kathryn Newton",
+        "birthday": "1997-02-08",
+        "deathday": null,
+        "age": 29,
+        "image": "https://image.tmdb.org/t/p/w300/26OEa0uS8552sVJakaCEHYvqOao.jpg"
+      },
+      {
+        "id": 1773397,
+        "name": "Danny Ramirez",
+        "birthday": "1992-09-17",
+        "deathday": null,
+        "age": 34,
+        "image": "https://image.tmdb.org/t/p/w300/7ZvcfWA5O5ULiupbHZtGGEPwnpI.jpg"
+      },
+      {
+        "id": 1447932,
+        "name": "Winston Duke",
+        "birthday": "1986-11-15",
+        "deathday": null,
+        "age": 40,
+        "image": "https://image.tmdb.org/t/p/w300/MhBiZbryibwuoEtPL9Ns8pYHC1.jpg"
+      },
+      {
+        "id": 10697,
+        "name": "Alan Cumming",
+        "birthday": "1965-01-27",
+        "deathday": null,
+        "age": 61,
+        "image": "https://image.tmdb.org/t/p/w300/axil8ufunARfqyU4ceZNh36fkVQ.jpg"
+      },
+      {
+        "id": 1408809,
+        "name": "Hannah John-Kamen",
+        "birthday": "1989-09-07",
+        "deathday": null,
+        "age": 37,
+        "image": "https://image.tmdb.org/t/p/w300/V8P9EVelewGVXbuyEylqrzF6iG.jpg"
+      },
+      {
+        "id": 11008,
+        "name": "Rebecca Romijn",
+        "birthday": "1972-11-06",
+        "deathday": null,
+        "age": 54,
+        "image": "https://image.tmdb.org/t/p/w300/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg"
+      },
+      {
+        "id": 130640,
+        "name": "Hailee Steinfeld",
+        "birthday": "1996-12-11",
+        "deathday": null,
+        "age": 30,
+        "image": "https://image.tmdb.org/t/p/w300/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+      },
+      {
+        "id": 87265,
+        "name": "Tenoch Huerta Mejía",
+        "birthday": "1981-01-29",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/x0Wy85CZu887ZQMWrjj4vVulczM.jpg"
+      },
+      {
+        "id": 2213811,
+        "name": "Mabel Cadena",
+        "birthday": "1990-09-23",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/z0kAf1LBESLPj4zUaXSngKH7cwg.jpg"
+      },
+      {
+        "id": 992386,
+        "name": "Alex Livinalli",
+        "birthday": "1984-01-31",
+        "deathday": null,
+        "age": 42,
+        "image": "https://image.tmdb.org/t/p/w300/kcPcUfbPMiuNfY3Ox48lXc50NHS.jpg"
+      },
+      {
+        "id": 1327,
+        "name": "Ian McKellen",
+        "birthday": "1939-05-25",
+        "deathday": null,
+        "age": 87,
+        "image": "https://image.tmdb.org/t/p/w300/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+      },
+      {
+        "id": 2387,
+        "name": "Patrick Stewart",
+        "birthday": "1940-07-13",
+        "deathday": "2026-10-28",
+        "age": 86,
+        "image": "https://image.tmdb.org/t/p/w300/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg"
+      },
+      {
+        "id": 3503959,
+        "name": "Wesley Holloway",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg"
+      },
+      {
+        "id": 3613218,
+        "name": "India Rose Hemsworth",
+        "birthday": "2012-05-11",
+        "deathday": null,
+        "age": 14,
+        "image": ""
+      },
+      {
+        "id": 3844059,
+        "name": "Matilda Firth",
+        "birthday": "2014-12-01",
+        "deathday": null,
+        "age": 12,
+        "image": "https://image.tmdb.org/t/p/w300/rabfZpxCzAdP4n2r5QslCmJQAdt.jpg"
+      },
+      {
+        "id": 7152,
+        "name": "Sandra Hüller",
+        "birthday": "1978-04-30",
+        "deathday": null,
+        "age": 48,
+        "image": "https://image.tmdb.org/t/p/w300/t7wGqC2dRwTEnt9Fk5pxQ0uXTqs.jpg"
+      },
+      {
+        "id": 6701785,
+        "name": "Pacino Khan",
+        "birthday": "2020-07-06",
+        "deathday": null,
+        "age": 6,
+        "image": "https://image.tmdb.org/t/p/w300/rdTKrJUCBDqr3sj1FGKxX7vMAF0.jpg"
+      },
+      {
+        "id": 887,
+        "name": "Owen Wilson",
+        "birthday": "1968-11-18",
+        "deathday": null,
+        "age": 58,
+        "image": "https://image.tmdb.org/t/p/w300/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+      },
+      {
+        "id": 2798462,
+        "name": "Iman Vellani",
+        "birthday": "2002-08-12",
+        "deathday": null,
+        "age": 24,
+        "image": "https://image.tmdb.org/t/p/w300/oBpOjLAH8heYNNJZN1Z5jVQhAKC.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
     "title": "Rozum a cit",
     "tmdb_id": 1503762,
     "imdb_id": "tt13609648",
@@ -745293,6 +746242,339 @@
         "birthday": null,
         "deathday": null,
         "age": null,
+        "image": ""
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "Vlkodlak",
+    "tmdb_id": 1421903,
+    "imdb_id": "tt35514120",
+    "original_language": "en",
+    "year": 2026,
+    "date": "2026-12-24",
+    "score": 76,
+    "box": null,
+    "box_currency": null,
+    "country": "Velká Británie",
+    "genre": "Horor",
+    "runtime": 121,
+    "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg"
+    ],
+    "summary": "Děsivý příběh o oddanosti, zatracení a ďáblu, který se skrývá v člověku.",
+    "director": {
+      "id": 138781,
+      "name": "Robert Eggers",
+      "image": "https://image.tmdb.org/t/p/w300/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg"
+    },
+    "composer": {
+      "id": 3062522,
+      "name": "Robin Carolan",
+      "image": ""
+    },
+    "writer": {
+      "id": 138781,
+      "name": "Robert Eggers",
+      "image": "https://image.tmdb.org/t/p/w300/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg"
+    },
+    "actors": [
+      {
+        "id": 27428,
+        "name": "Aaron Taylor-Johnson",
+        "birthday": "1990-06-13",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+      },
+      {
+        "id": 1459885,
+        "name": "Lily-Rose Depp",
+        "birthday": "1999-05-27",
+        "deathday": null,
+        "age": 27,
+        "image": "https://image.tmdb.org/t/p/w300/wPUopx2docyGsLaub7XtFPuwDX6.jpg"
+      },
+      {
+        "id": 5293,
+        "name": "Willem Dafoe",
+        "birthday": "1955-07-22",
+        "deathday": null,
+        "age": 71,
+        "image": "https://image.tmdb.org/t/p/w300/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "id": 1917498,
+        "name": "Vidal Arzoni",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+      },
+      {
+        "id": 4088089,
+        "name": "Bodhi Rae Breathnach",
+        "birthday": "2011-08-16",
+        "deathday": null,
+        "age": 15,
+        "image": "https://image.tmdb.org/t/p/w300/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+      },
+      {
+        "id": 202032,
+        "name": "Ralph Ineson",
+        "birthday": "1969-12-15",
+        "deathday": null,
+        "age": 57,
+        "image": "https://image.tmdb.org/t/p/w300/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+      },
+      {
+        "id": 63362,
+        "name": "Ned Dennehy",
+        "birthday": "1965-12-08",
+        "deathday": null,
+        "age": 61,
+        "image": "https://image.tmdb.org/t/p/w300/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+      },
+      {
+        "id": 2189085,
+        "name": "Jack Morris",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+      },
+      {
+        "id": 1106964,
+        "name": "Jan Bijvoet",
+        "birthday": "1966-12-28",
+        "deathday": null,
+        "age": 59,
+        "image": "https://image.tmdb.org/t/p/w300/vEiLdWybj3tt92KN67JCIvYj6vP.jpg"
+      },
+      {
+        "id": 2309944,
+        "name": "Valeriia Karaman",
+        "birthday": "1994-08-15",
+        "deathday": null,
+        "age": 32,
+        "image": "https://image.tmdb.org/t/p/w300/qPbtMxEbcNOenBOq1kiHSi7oNcZ.jpg"
+      },
+      {
+        "id": 71083,
+        "name": "Kate Dickie",
+        "birthday": "1971-03-23",
+        "deathday": null,
+        "age": 55,
+        "image": "https://image.tmdb.org/t/p/w300/mlFYUmZycpRa7TGgDTfP0xanE1Q.jpg"
+      },
+      {
+        "id": 2719906,
+        "name": "Joss Carter",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/pPzWxdjtt4WrPTR7Vr2g7Hl1Fad.jpg"
+      },
+      {
+        "id": 5963042,
+        "name": "Sarah Salmean",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/fWZYNn2i6J9Bh056gINgPciXW4s.jpg"
+      },
+      {
+        "id": 6366961,
+        "name": "Hannah Harpin",
+        "birthday": "2002-09-17",
+        "deathday": null,
+        "age": 24,
+        "image": "https://image.tmdb.org/t/p/w300/6f1PautQGkqkpPkMurE7T7zE4Sp.jpg"
+      },
+      {
+        "id": 6458085,
+        "name": "Tony McCarthy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/c0dN1HKXcIHHFHNC35MXDuRg4aI.jpg"
+      },
+      {
+        "id": 4577940,
+        "name": "Preslav Shipkaliev",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/95ouW6BHLl4Rpb9yLmNLujnGBia.jpg"
+      },
+      {
+        "id": 6458090,
+        "name": "Phoebe Weston",
+        "birthday": "2009-09-22",
+        "deathday": null,
+        "age": 17,
+        "image": "https://image.tmdb.org/t/p/w300/1eacj9adNffb5Y9Q3FvWfBbSHhI.jpg"
+      },
+      {
+        "id": 5719429,
+        "name": "Marcel Grabowiecki",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/7yvnRmsTih41kwxpl0MaV7UZonT.jpg"
+      },
+      {
+        "id": 5928452,
+        "name": "Ritchi Edwards",
+        "birthday": "1990-09-22",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/gikJtZ5hF8fQyT6JozUuyQPzGmH.jpg"
+      },
+      {
+        "id": 1375518,
+        "name": "John Heartstone",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/5ei7MVhCGWhznauEinrFWMNQZeM.jpg"
+      },
+      {
+        "id": 6458101,
+        "name": "Jenneth Young",
+        "birthday": "2017-12-06",
+        "deathday": null,
+        "age": 9,
+        "image": "https://image.tmdb.org/t/p/w300/7WS3MiCT1YTazARyGrLXQqfTzoz.jpg"
+      },
+      {
+        "id": 6458102,
+        "name": "Nadir Josi",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/j7L8nOP3rcW340LoK9VI2T81vAG.jpg"
+      },
+      {
+        "id": 1140635,
+        "name": "Jon Campling",
+        "birthday": "1966-11-18",
+        "deathday": null,
+        "age": 60,
+        "image": "https://image.tmdb.org/t/p/w300/yeWRsLQ6MRc3hVC5RqOmeqbIl5E.jpg"
+      },
+      {
+        "id": 6458108,
+        "name": "Hector Byker",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6458113,
+        "name": "Maisie Greenwood",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/2CkG0lK1NLVnWtN1WL4UThEiIVP.jpg"
+      },
+      {
+        "id": 6458123,
+        "name": "Archie Carr",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/AnB7aUlTgDZcvt3prIK7FNx9r87.jpg"
+      },
+      {
+        "id": 6458129,
+        "name": "Nicky Paul",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6458132,
+        "name": "Cristina Lopez-Mas",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6514730,
+        "name": "Tommy McGovern",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 2324569,
+        "name": "Emma Corrin",
+        "birthday": "1995-12-13",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/miSbXJBlq6S3dVvOr7OoNL4axW6.jpg"
+      },
+      {
+        "id": 52891,
+        "name": "Tom Burke",
+        "birthday": "1981-06-30",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/4IHlAZ9bJ82VAd6HUOWFgo81SDq.jpg"
+      },
+      {
+        "id": 6270609,
+        "name": "Macsen McKay",
+        "birthday": "1996-04-19",
+        "deathday": null,
+        "age": 30,
+        "image": ""
+      },
+      {
+        "id": 2857657,
+        "name": "Christian Jenner",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/r8JZxSmGiwz44XZRB83F1ZfejxW.jpg"
+      },
+      {
+        "id": 1342804,
+        "name": "Jason Harvey",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6725015,
+        "name": "Sasha Coco Pearl Ghosh",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6749868,
+        "name": "Dylan Lombard",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 4961226,
+        "name": "Mikaela Moody",
+        "birthday": "1990-12-22",
+        "deathday": null,
+        "age": 36,
         "image": ""
       }
     ],
@@ -749352,6 +750634,123 @@
         "deathday": null,
         "age": null,
         "image": "https://image.tmdb.org/t/p/w300/tceyJGjj2jzDFiCHxcyJ7DBEeK8.jpg"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "title": "After the Silence",
+    "tmdb_id": 1393964,
+    "imdb_id": "tt32637236",
+    "original_language": "en",
+    "year": 2026,
+    "date": "2026-12-18",
+    "score": 74,
+    "box": null,
+    "box_currency": null,
+    "country": "USA",
+    "genre": "Mysteriózní",
+    "runtime": 99,
+    "poster": "https://image.tmdb.org/t/p/w342/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 2245101,
+      "name": "Michael Marantz",
+      "image": ""
+    },
+    "composer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "writer": {
+      "id": 2245101,
+      "name": "Michael Marantz",
+      "image": ""
+    },
+    "actors": [
+      {
+        "id": 1663580,
+        "name": "Dónall Ó Héalai",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/mGV8p0QEFHp46J3sVPnDjjKQLHQ.jpg"
+      },
+      {
+        "id": 208678,
+        "name": "Tracy Spiridakos",
+        "birthday": "1988-02-20",
+        "deathday": null,
+        "age": 38,
+        "image": "https://image.tmdb.org/t/p/w300/2OOEob2qdh8Mhvt5vV1RdLyZD4L.jpg"
+      },
+      {
+        "id": 28637,
+        "name": "Andy Richter",
+        "birthday": "1966-10-28",
+        "deathday": null,
+        "age": 60,
+        "image": "https://image.tmdb.org/t/p/w300/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg"
+      },
+      {
+        "id": 7166,
+        "name": "Kevin Pollak",
+        "birthday": "1957-10-30",
+        "deathday": null,
+        "age": 69,
+        "image": "https://image.tmdb.org/t/p/w300/jWhKIVtmc3vIoS2l1VsdNwMAMJB.jpg"
+      },
+      {
+        "id": 966306,
+        "name": "Karren Karagulian",
+        "birthday": "1969-01-01",
+        "deathday": null,
+        "age": 57,
+        "image": "https://image.tmdb.org/t/p/w300/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
+      },
+      {
+        "id": 1133011,
+        "name": "Melia Kreiling",
+        "birthday": "1990-10-06",
+        "deathday": null,
+        "age": 36,
+        "image": "https://image.tmdb.org/t/p/w300/qOU56iXoaIouUX5zBip85tGKcrd.jpg"
+      },
+      {
+        "id": 6437,
+        "name": "Ben Shenkman",
+        "birthday": "1968-09-26",
+        "deathday": null,
+        "age": 58,
+        "image": "https://image.tmdb.org/t/p/w300/AcIhNToOtxVc44GOP8IhcuOPqb3.jpg"
+      },
+      {
+        "id": 2202462,
+        "name": "Micheál Richardson",
+        "birthday": "1995-06-22",
+        "deathday": null,
+        "age": 31,
+        "image": "https://image.tmdb.org/t/p/w300/z9uCzTIAy9pi3r3X2fDGiYuLCXK.jpg"
+      },
+      {
+        "id": 2823828,
+        "name": "Gabriella Piazza",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/2537mu5XWRc5zwnpFNVQ4Nm1UWz.jpg"
+      },
+      {
+        "id": 6753146,
+        "name": "Evan Fernandes",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/nNzWmHRG0XSeVczXhMYq2SlE9IV.jpg"
       }
     ],
     "reviews": []
