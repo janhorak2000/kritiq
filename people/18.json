@@ -35292,6 +35292,17 @@
     "age": 58,
     "works": [
       {
+        "id": "mt1241052",
+        "type": "movie",
+        "title": "Mouse",
+        "year": 2026,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1037035",
         "type": "movie",
         "title": "Janet Planet",
@@ -65605,31 +65616,73 @@
       }
     ]
   },
-  "p2060934": {
-    "name": "Johnny Land",
-    "img": "/4fcEVu9muZIygv1QErdUzJ5ZgjX.jpg",
+  "p586676": {
+    "name": "Rainer Haustein",
+    "img": "/pBHHROIiUjPjCn30JL6ADyxKDkz.jpg",
+    "birthday": "1966-01-01",
+    "deathday": null,
+    "age": 60,
+    "works": [
+      {
+        "id": "mt467244",
+        "type": "movie",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p139812": {
+    "name": "David Christo",
+    "img": "/kuHWqHDiYMDozZ9guP6IcGzmDLV.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt555285",
+        "id": "mt1016084",
         "type": "movie",
-        "title": "To jsem já, Margaret!",
+        "title": "Fenomén BlackBerry",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
         "roles": [
           "actor"
         ]
       },
       {
-        "id": "mt340402",
+        "id": "mt437626",
         "type": "movie",
-        "title": "Téměř dokonalé Vánoce",
-        "year": 2016,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/dC7SRVIbQLk3IAGSQ4KfbOcW7fv.jpg",
+        "title": "Stockholmský syndrom",
+        "year": 2019,
+        "score": 61,
+        "poster": "https://image.tmdb.org/t/p/w342/ko3AS33BLNEBcp1CO4FvdRltTxr.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st69555",
+        "type": "show",
+        "title": "Zpátky do práce",
+        "year": 2017,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/1TJkVKx7IeLadTFxOpUN3QEGI7Z.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt11478",
+        "type": "movie",
+        "title": "Lebky",
+        "year": 2000,
+        "score": 56,
+        "poster": "https://image.tmdb.org/t/p/w342/pYuggibfzm8LWgjnUKMMtii2430.jpg",
         "roles": [
           "actor"
         ]
@@ -214357,59 +214410,6 @@
       }
     ]
   },
-  "p139812": {
-    "name": "David Christo",
-    "img": "/kuHWqHDiYMDozZ9guP6IcGzmDLV.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1016084",
-        "type": "movie",
-        "title": "Fenomén BlackBerry",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt437626",
-        "type": "movie",
-        "title": "Stockholmský syndrom",
-        "year": 2019,
-        "score": 61,
-        "poster": "https://image.tmdb.org/t/p/w342/ko3AS33BLNEBcp1CO4FvdRltTxr.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st69555",
-        "type": "show",
-        "title": "Zpátky do práce",
-        "year": 2017,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/1TJkVKx7IeLadTFxOpUN3QEGI7Z.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt11478",
-        "type": "movie",
-        "title": "Lebky",
-        "year": 2000,
-        "score": 56,
-        "poster": "https://image.tmdb.org/t/p/w342/pYuggibfzm8LWgjnUKMMtii2430.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1918881": {
     "name": "Carrie Beale",
     "img": null,
@@ -267713,20 +267713,31 @@
       }
     ]
   },
-  "p586676": {
-    "name": "Rainer Haustein",
-    "img": "/pBHHROIiUjPjCn30JL6ADyxKDkz.jpg",
-    "birthday": "1966-01-01",
+  "p2060934": {
+    "name": "Johnny Land",
+    "img": "/4fcEVu9muZIygv1QErdUzJ5ZgjX.jpg",
+    "birthday": null,
     "deathday": null,
-    "age": 60,
+    "age": null,
     "works": [
       {
-        "id": "mt467244",
+        "id": "mt555285",
         "type": "movie",
-        "title": "Zóna zájmu",
+        "title": "To jsem já, Margaret!",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt340402",
+        "type": "movie",
+        "title": "Téměř dokonalé Vánoce",
+        "year": 2016,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/dC7SRVIbQLk3IAGSQ4KfbOcW7fv.jpg",
         "roles": [
           "actor"
         ]
@@ -403068,6 +403079,26 @@
         "year": 2026,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6096878": {
+    "name": "Elijah Oshin",
+    "img": "/iSI3YBsRmi6ek36FjB3D8hZzyYu.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st224377",
+        "type": "show",
+        "title": "Harry Potter",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
         "roles": [
           "actor"
         ]
