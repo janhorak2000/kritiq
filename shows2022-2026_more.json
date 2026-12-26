@@ -498394,6 +498394,217 @@
     "reviews": []
   },
   {
+    "title": "Tall Tales & Murder",
+    "country": "Irsko",
+    "tmdb_id": 293116,
+    "imdb_id": "tt37187505",
+    "year": 2026,
+    "date": "2026-09-27",
+    "score": 76,
+    "genre": "Krimi",
+    "runtime_min": 50,
+    "runtime_max": 50,
+    "poster": "https://image.tmdb.org/t/p/w342/1fgKe9YOxRIkAicES7RVAscmgus.jpg",
+    "gallery": [
+      "https://image.tmdb.org/t/p/w500/yOFS1LPU3j1qEy9uGUZy6BiAuMk.jpg"
+    ],
+    "summary": "",
+    "director": {
+      "id": 91493,
+      "name": "Chris Addison",
+      "image": "https://image.tmdb.org/t/p/w300/pDPJrs1VBpqHpBIlMwuMIQ8s5zK.jpg"
+    },
+    "composer": {
+      "id": null,
+      "name": "",
+      "image": ""
+    },
+    "writer": {
+      "id": 1437746,
+      "name": "Stuart Carolan",
+      "image": ""
+    },
+    "actors": [
+      {
+        "id": 3708146,
+        "name": "Ella Lily Hyland",
+        "birthday": "1998-06-03",
+        "deathday": null,
+        "age": 28,
+        "image": "https://image.tmdb.org/t/p/w300/u1F8to9aP5zKMW0LSHeOl7bkaF0.jpg"
+      },
+      {
+        "id": 49735,
+        "name": "Aidan Gillen",
+        "birthday": "1968-04-24",
+        "deathday": null,
+        "age": 58,
+        "image": "https://image.tmdb.org/t/p/w300/fWWRgyJEGjOPcx43CaFiUCWMBLo.jpg"
+      },
+      {
+        "id": 1677578,
+        "name": "Phillipa Dunne",
+        "birthday": "1981-03-01",
+        "deathday": null,
+        "age": 45,
+        "image": "https://image.tmdb.org/t/p/w300/yJ5QaaimIXI4D6gGyHuGbQM8Kll.jpg"
+      },
+      {
+        "id": 211610,
+        "name": "Packy Lee",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/e3E734NTL7OMCkSDTTixLZr8H4E.jpg"
+      },
+      {
+        "id": 5085945,
+        "name": "Casey Walsh",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 42607,
+        "name": "Aisling O'Sullivan",
+        "birthday": "1968-01-01",
+        "deathday": null,
+        "age": 58,
+        "image": "https://image.tmdb.org/t/p/w300/xyBoHKtcU2w70c3MHJRzppl2Y2O.jpg"
+      },
+      {
+        "id": 2300859,
+        "name": "Brian Doherty",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/9i7up1Wa7KkXHne4IARscZhCHH1.jpg"
+      },
+      {
+        "id": 63362,
+        "name": "Ned Dennehy",
+        "birthday": "1965-12-08",
+        "deathday": null,
+        "age": 60,
+        "image": "https://image.tmdb.org/t/p/w300/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+      },
+      {
+        "id": 4918826,
+        "name": "Fionn O'Loingsigh",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/69uxUBg3DcaPWu9S65DjqNAtNTS.jpg"
+      },
+      {
+        "id": 1434163,
+        "name": "Ian O'Reilly",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/x2PX0GEN52uWvADYCQDv7Q2NdkD.jpg"
+      },
+      {
+        "id": 6541109,
+        "name": "James Murphy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6541111,
+        "name": "Barry Murphy",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 1865000,
+        "name": "Anthony Morris",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/gGmX2C6B6L6bsYLKynar4Y3ahEC.jpg"
+      },
+      {
+        "id": 5527285,
+        "name": "Ebby O'Toole-Acheampong",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 6541114,
+        "name": "Ian Fitzgibbon",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 933272,
+        "name": "Olwen Fouéré",
+        "birthday": "1954-03-02",
+        "deathday": null,
+        "age": 72,
+        "image": "https://image.tmdb.org/t/p/w300/jvBLYkqqEdZGGcg4YVUZhBl6or4.jpg"
+      },
+      {
+        "id": 6541115,
+        "name": "John Kavanagh",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 24595,
+        "name": "Vincenzo Nicoli",
+        "birthday": "1958-07-27",
+        "deathday": null,
+        "age": 68,
+        "image": "https://image.tmdb.org/t/p/w300/lg7RfL3IgfHwB27NqK2R0HwpCun.jpg"
+      },
+      {
+        "id": 6541118,
+        "name": "Patrick McCabe",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      },
+      {
+        "id": 3539860,
+        "name": "Emmanuel Okoye",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/cvPJNtowMeYasByTcSGt9ZTBAZz.jpg"
+      },
+      {
+        "id": 1088195,
+        "name": "Gerard Jordan",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": "https://image.tmdb.org/t/p/w300/r94M1g0AuaTaBU3eCXVV1SjcAlm.jpg"
+      },
+      {
+        "id": 6541122,
+        "name": "David Flynn",
+        "birthday": null,
+        "deathday": null,
+        "age": null,
+        "image": ""
+      }
+    ],
+    "reviews": []
+  },
+  {
     "title": "My Royal Nemesis",
     "country": "Jižní Korea",
     "tmdb_id": 303143,

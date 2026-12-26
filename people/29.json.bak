@@ -26002,77 +26002,6 @@
       }
     ]
   },
-  "p1454351": {
-    "name": "Lisa Velten Smith",
-    "img": "/hxwJ2YCGURke4dFJMK4vatWJLsY.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt814340",
-        "type": "movie",
-        "title": "Cha Cha Real Smooth",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/iUvoVhvwTlP8DofoqeIu7QAGLAe.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt635885",
-        "type": "movie",
-        "title": "Feast of the Seven Fishes",
-        "year": 2019,
-        "score": 70,
-        "poster": "https://image.tmdb.org/t/p/w342/fMHw1PC2nHMicGURcb6ORtc7Zqa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5983051": {
-    "name": "Edward Kumiega",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt988046",
-        "type": "movie",
-        "title": "Ta dívka z fotky",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3603784": {
-    "name": "Dana Mackin",
-    "img": "/dHtH856EWWnh3JEMpaFBwbNr841.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt988046",
-        "type": "movie",
-        "title": "Ta dívka z fotky",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1437983": {
     "name": "Nelly Uvarova",
     "img": "/uX0gE9gtwK9TXuBtJL3iDmuC4j.jpg",
@@ -26203,23 +26132,23 @@
     "age": 46,
     "works": [
       {
-        "id": "mt1003596",
-        "type": "movie",
-        "title": "Avengers: Doomsday",
-        "year": 2026,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "mt1299329",
         "type": "movie",
         "title": "Josephine",
         "year": 2026,
         "score": 80,
         "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
         "roles": [
           "actor"
         ]
@@ -27380,6 +27309,183 @@
         "year": 1986,
         "score": 61,
         "poster": "https://image.tmdb.org/t/p/w342/65RDHC5fLwuvQG1LmKRoQugBqLl.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p2656453": {
+    "name": "Robert Behnken",
+    "img": "/xVdDaykwOG9HicdZUEWuDep3Z1l.jpg",
+    "birthday": "1970-07-28",
+    "deathday": null,
+    "age": 56,
+    "works": [
+      {
+        "id": "mt950445",
+        "type": "movie",
+        "title": "Návrat do vesmíru",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3546320": {
+    "name": "Anna Menon",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt950445",
+        "type": "movie",
+        "title": "Návrat do vesmíru",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1236122": {
+    "name": "Zar Amir Ebrahimi",
+    "img": "/dtrpzRUt1ZW8aFKBswArMYXaeZo.jpg",
+    "birthday": "1981-07-09",
+    "deathday": null,
+    "age": 45,
+    "works": [
+      {
+        "id": "mt1096846",
+        "type": "movie",
+        "title": "Reading Lolita in Tehran",
+        "year": 2024,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/69WQXk3Omh0IKles3Pcmlhvo3En.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1084066",
+        "type": "movie",
+        "title": "Tatami",
+        "year": 2024,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/A9SUL6wPDGfjX6cCBal0SmUcT47.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1002645",
+        "type": "movie",
+        "title": "Bílý ráj",
+        "year": 2023,
+        "score": 58,
+        "poster": "https://image.tmdb.org/t/p/w342/g0m8NDhMhNFlAl6YHqNoZORAwKB.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3514167": {
+    "name": "Sina Parvaneh",
+    "img": "/wGDwPyzJ5cxsMRMubwp5aHdN9IM.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1254135",
+        "type": "movie",
+        "title": "13 dní, 13 nocí",
+        "year": 2025,
+        "score": 67,
+        "poster": "https://image.tmdb.org/t/p/w342/5vd6FSPNJSDLCYCdKqnKliMJLns.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1096846",
+        "type": "movie",
+        "title": "Reading Lolita in Tehran",
+        "year": 2024,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/69WQXk3Omh0IKles3Pcmlhvo3En.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1084066",
+        "type": "movie",
+        "title": "Tatami",
+        "year": 2024,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/A9SUL6wPDGfjX6cCBal0SmUcT47.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt882569",
+        "type": "movie",
+        "title": "Guy Ritchie: Pouto",
+        "year": 2023,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p5047490": {
+    "name": "Anwar Kethia",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt889699",
+        "type": "movie",
+        "title": "Svatý pavouk",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
         "roles": [
           "actor"
         ]
@@ -84303,474 +84409,120 @@
       }
     ]
   },
-  "p1206334": {
-    "name": "Josh O'Connor",
-    "img": "/pVv0zCvpNyuWoJcABq8RrM90FsK.jpg",
-    "birthday": "1990-05-20",
-    "deathday": null,
-    "age": 36,
-    "works": [
-      {
-        "id": "mt1275779",
-        "type": "movie",
-        "title": "Den odhalení",
-        "year": 2026,
-        "score": 64,
-        "poster": "https://image.tmdb.org/t/p/w342/wVvRf7Yk1n27o2dsrwswdHWXqzV.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1211442",
-        "type": "movie",
-        "title": "Od základu",
-        "year": 2025,
-        "score": 68,
-        "poster": "https://image.tmdb.org/t/p/w342/r6uextkDs7JRkp0Sl7WhzFs7wvK.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1352624",
-        "type": "movie",
-        "title": "The Mastermind",
-        "year": 2025,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/oPaEQ3m4zHOzIAstgXCZZtzcHTL.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt812583",
-        "type": "movie",
-        "title": "Na nože: Probuzení mrtvého muže",
-        "year": 2025,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/7KSAKx0jsNOuvBwck20y0qSobkc.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt937287",
-        "type": "movie",
-        "title": "Rivalové",
-        "year": 2024,
-        "score": 70,
-        "poster": "https://image.tmdb.org/t/p/w342/eYCP0aWRATa7tXX0HcIvqybbtqO.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt832964",
-        "type": "movie",
-        "title": "Lee: Fotografka v první linii",
-        "year": 2024,
-        "score": 69,
-        "poster": "https://image.tmdb.org/t/p/w342/uvlUUcMpksrbXuBijwxfp3CZQga.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt837335",
-        "type": "movie",
-        "title": "Chiméra",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt718838",
-        "type": "movie",
-        "title": "Matky a jiné lásky",
-        "year": 2021,
-        "score": 61,
-        "poster": "https://image.tmdb.org/t/p/w342/clb2Ibjaful9nbqeGkgeXjZmK3J.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt556678",
-        "type": "movie",
-        "title": "Emma.",
-        "year": 2020,
-        "score": 67,
-        "poster": "https://image.tmdb.org/t/p/w342/cQTfqFBf3DHRsKoaYbZ9UfPlh04.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt537140",
-        "type": "movie",
-        "title": "Propast mezi námi",
-        "year": 2019,
-        "score": 68,
-        "poster": "https://image.tmdb.org/t/p/w342/sheXBJxhOGNCb6zeDxPEIpfjztY.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt513432",
-        "type": "movie",
-        "title": "Only You",
-        "year": 2019,
-        "score": 67,
-        "poster": "https://image.tmdb.org/t/p/w342/fFZUakJrWl5TZmDLKVBtDg9OxmU.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st81224",
-        "type": "show",
-        "title": "Bídníci",
-        "year": 2018,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/vD5gUfFYEuYXwfOVJQjLIQTGs0s.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt428493",
-        "type": "movie",
-        "title": "Na konci světa",
-        "year": 2017,
-        "score": 76,
-        "poster": "https://image.tmdb.org/t/p/w342/hKJz8Moim43P1f1kGrM9Gh0c0rf.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt315664",
-        "type": "movie",
-        "title": "Božská Florence",
-        "year": 2016,
-        "score": 68,
-        "poster": "https://image.tmdb.org/t/p/w342/fc0vSYXLo8sEfDumLcoPwx36ZZs.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st65494",
-        "type": "show",
-        "title": "Koruna",
-        "year": 2016,
-        "score": 86,
-        "poster": "https://image.tmdb.org/t/p/w342/w4KniGpOo9fLBWbGhV8W6wXGXrj.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st66134",
-        "type": "show",
-        "title": "Durrellovi",
-        "year": 2016,
-        "score": 82,
-        "poster": "https://image.tmdb.org/t/p/w342/jyudqbAxERGCicd31G5FeIPCRVO.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt150689",
-        "type": "movie",
-        "title": "Popelka",
-        "year": 2015,
-        "score": 69,
-        "poster": "https://image.tmdb.org/t/p/w342/suuSzRtrgZAVuHAQQkLjR7WLJKC.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt271736",
-        "type": "movie",
-        "title": "The Program: Pád legendy",
-        "year": 2015,
-        "score": 65,
-        "poster": "https://image.tmdb.org/t/p/w342/pOBeyTTrwLSyFG2yuxfcFTU5FZz.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt316885",
-        "type": "movie",
-        "title": "Bridgend",
-        "year": 2015,
-        "score": 54,
-        "poster": "https://image.tmdb.org/t/p/w342/5mYC98zfbhJtC5Mso4rPBqMAQGv.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt270302",
-        "type": "movie",
-        "title": "The Riot Club",
-        "year": 2014,
-        "score": 60,
-        "poster": "https://image.tmdb.org/t/p/w342/3l5L1msfkTw8urXwKVmHQNPM7lC.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt277796",
-        "type": "movie",
-        "title": "Hide and Seek",
-        "year": 2014,
-        "score": 44,
-        "poster": "https://image.tmdb.org/t/p/w342/4MGtTJRYlqqf3oGRnuPPGIBnJa2.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st60574",
-        "type": "show",
-        "title": "Gangy z Birminghamu",
-        "year": 2013,
-        "score": 87,
-        "poster": "https://image.tmdb.org/t/p/w342/q5tUB3LY1FPgH0IDwtmw49bdR3t.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st46930",
-        "type": "show",
-        "title": "Ripper Street",
-        "year": 2012,
-        "score": 81,
-        "poster": "https://image.tmdb.org/t/p/w342/6w8yKYsA7RkuyauW224kBZQebFt.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1512134": {
-    "name": "Aidan Wojtak-Hissong",
-    "img": "/iAf7SNYAikqwl9VDtuFrEWkEycv.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "st286709",
-        "type": "show",
-        "title": "The Westies",
-        "year": 2026,
-        "score": 72,
-        "poster": "https://image.tmdb.org/t/p/w342/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st257534",
-        "type": "show",
-        "title": "Ďábel v přestrojení: John Wayne Gacy",
-        "year": 2025,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/vsXSxLYsAq0VsjWIMRpQGorjLjh.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt555285",
-        "type": "movie",
-        "title": "To jsem já, Margaret!",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st90260",
-        "type": "show",
-        "title": "I Am Not Okay with This",
-        "year": 2020,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/kf3yX0ILNlLJ42X3lX2iYJ3QRp6.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "st65784",
-        "type": "show",
-        "title": "Slasher",
-        "year": 2016,
-        "score": 68,
-        "poster": "https://image.tmdb.org/t/p/w342/A4j6zNyypLbsn0vJfrajlgNazc5.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt290637",
-        "type": "movie",
-        "title": "Brána temnoty",
-        "year": 2015,
-        "score": 52,
-        "poster": "https://image.tmdb.org/t/p/w342/34tgE41Ft3wzpSJnpwJRFdDg7oO.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1218005": {
-    "name": "Mia Dillon",
-    "img": "/xtRF1lmE52zeBU6adUoSqRC3zsB.jpg",
-    "birthday": "1955-07-09",
-    "deathday": null,
-    "age": 71,
-    "works": [
-      {
-        "id": "mt555285",
-        "type": "movie",
-        "title": "To jsem já, Margaret!",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt595671",
-        "type": "movie",
-        "title": "Nikdy výjimečně někdy vždycky",
-        "year": 2020,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/7yiSyQhhjTFphhfCUcn05tCQxyG.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt390777",
-        "type": "movie",
-        "title": "Ordinary World",
-        "year": 2016,
-        "score": 55,
-        "poster": "https://image.tmdb.org/t/p/w342/mEJGrkLvo34nJDLjmLGIqb3SvPb.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt46503",
-        "type": "movie",
-        "title": "V lepší společnosti",
-        "year": 2010,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/3RM8SyB0yHanJbYeHdgi5eLv21C.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt16072",
-        "type": "movie",
-        "title": "Bohové a generálové",
-        "year": 2003,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/cgTb9rFEgAi2hq8B5AUABZHX8I.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt20876",
-        "type": "movie",
-        "title": "A Shock to the System",
-        "year": 1990,
-        "score": 66,
-        "poster": "https://image.tmdb.org/t/p/w342/8V0zLIEuMQicvhoSPAXZTT39GYT.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt10466",
-        "type": "movie",
-        "title": "Dům za všechny peníze",
-        "year": 1986,
-        "score": 64,
-        "poster": "https://image.tmdb.org/t/p/w342/bohhidIi1WWU5NNYF9l5wLQu3Ii.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4019870": {
-    "name": "Samantha LeBrocq",
+  "p4547463": {
+    "name": "Heiko Lange",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt555285",
+        "id": "mt467244",
         "type": "movie",
-        "title": "To jsem já, Margaret!",
+        "title": "Zóna zájmu",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
           "actor"
         ]
       }
     ]
   },
-  "p3122050": {
-    "name": "John Leader",
-    "img": "/861Sr9u3AhZX0UIeOj3UnTm3gcF.jpg",
+  "p4328882": {
+    "name": "Anna Marciniszyn",
+    "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt1386315",
+        "id": "mt467244",
         "type": "movie",
-        "title": "Běžkyně",
-        "year": 2026,
-        "score": 41,
-        "poster": "https://image.tmdb.org/t/p/w342/rlLvKV9puSo0vor2P7XKkkRUVzV.jpg",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
         "roles": [
           "actor"
         ]
-      },
+      }
+    ]
+  },
+  "p4547474": {
+    "name": "Tomasz Piwko",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
       {
-        "id": "mt976581",
+        "id": "mt467244",
         "type": "movie",
-        "title": "Femme",
+        "title": "Zóna zájmu",
         "year": 2023,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4547485": {
+    "name": "Christian Willy",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt467244",
+        "type": "movie",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4547496": {
+    "name": "Halina Drzymota",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt467244",
+        "type": "movie",
+        "title": "Zóna zájmu",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3724586": {
+    "name": "Maher El Hares",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1016084",
+        "type": "movie",
+        "title": "Fenomén BlackBerry",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
         "roles": [
           "actor"
         ]
@@ -91809,23 +91561,23 @@
     "age": 33,
     "works": [
       {
-        "id": "mt1003596",
-        "type": "movie",
-        "title": "Avengers: Doomsday",
-        "year": 2026,
-        "score": 78,
-        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
         "id": "mt1330021",
         "type": "movie",
         "title": "Pozoruhodně bystrá stvoření",
         "year": 2026,
         "score": 76,
         "poster": "https://image.tmdb.org/t/p/w342/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1003596",
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/jHWconIl55x9UD6roq5iai3Nbde.jpg",
         "roles": [
           "actor"
         ]
@@ -96802,6 +96554,17 @@
     "deathday": null,
     "age": 41,
     "works": [
+      {
+        "id": "st337372",
+        "type": "show",
+        "title": "Eşref Tek",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1073337",
         "type": "movie",
@@ -108934,59 +108697,6 @@
         "year": 2013,
         "score": 81,
         "poster": "https://image.tmdb.org/t/p/w342/2YrFeKSc23Glr9g3GSgOclEjizd.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1236122": {
-    "name": "Zar Amir Ebrahimi",
-    "img": "/dtrpzRUt1ZW8aFKBswArMYXaeZo.jpg",
-    "birthday": "1981-07-09",
-    "deathday": null,
-    "age": 45,
-    "works": [
-      {
-        "id": "mt1096846",
-        "type": "movie",
-        "title": "Reading Lolita in Tehran",
-        "year": 2024,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/69WQXk3Omh0IKles3Pcmlhvo3En.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1084066",
-        "type": "movie",
-        "title": "Tatami",
-        "year": 2024,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/A9SUL6wPDGfjX6cCBal0SmUcT47.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1002645",
-        "type": "movie",
-        "title": "Bílý ráj",
-        "year": 2023,
-        "score": 58,
-        "poster": "https://image.tmdb.org/t/p/w342/g0m8NDhMhNFlAl6YHqNoZORAwKB.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt889699",
-        "type": "movie",
-        "title": "Svatý pavouk",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
         "roles": [
           "actor"
         ]
@@ -127998,6 +127708,268 @@
       }
     ]
   },
+  "p1206334": {
+    "name": "Josh O'Connor",
+    "img": "/pVv0zCvpNyuWoJcABq8RrM90FsK.jpg",
+    "birthday": "1990-05-20",
+    "deathday": null,
+    "age": 36,
+    "works": [
+      {
+        "id": "mt1275779",
+        "type": "movie",
+        "title": "Den odhalení",
+        "year": 2026,
+        "score": 64,
+        "poster": "https://image.tmdb.org/t/p/w342/wVvRf7Yk1n27o2dsrwswdHWXqzV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1211442",
+        "type": "movie",
+        "title": "Od základu",
+        "year": 2025,
+        "score": 68,
+        "poster": "https://image.tmdb.org/t/p/w342/r6uextkDs7JRkp0Sl7WhzFs7wvK.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1352624",
+        "type": "movie",
+        "title": "The Mastermind",
+        "year": 2025,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/oPaEQ3m4zHOzIAstgXCZZtzcHTL.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt812583",
+        "type": "movie",
+        "title": "Na nože: Probuzení mrtvého muže",
+        "year": 2025,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/7KSAKx0jsNOuvBwck20y0qSobkc.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt937287",
+        "type": "movie",
+        "title": "Rivalové",
+        "year": 2024,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/eYCP0aWRATa7tXX0HcIvqybbtqO.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt832964",
+        "type": "movie",
+        "title": "Lee: Fotografka v první linii",
+        "year": 2024,
+        "score": 69,
+        "poster": "https://image.tmdb.org/t/p/w342/uvlUUcMpksrbXuBijwxfp3CZQga.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt837335",
+        "type": "movie",
+        "title": "Chiméra",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/Al1yrTMD78aCW9w1DPuRNrxQdxG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt718838",
+        "type": "movie",
+        "title": "Matky a jiné lásky",
+        "year": 2021,
+        "score": 61,
+        "poster": "https://image.tmdb.org/t/p/w342/clb2Ibjaful9nbqeGkgeXjZmK3J.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt556678",
+        "type": "movie",
+        "title": "Emma.",
+        "year": 2020,
+        "score": 67,
+        "poster": "https://image.tmdb.org/t/p/w342/cQTfqFBf3DHRsKoaYbZ9UfPlh04.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt537140",
+        "type": "movie",
+        "title": "Propast mezi námi",
+        "year": 2019,
+        "score": 68,
+        "poster": "https://image.tmdb.org/t/p/w342/sheXBJxhOGNCb6zeDxPEIpfjztY.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt513432",
+        "type": "movie",
+        "title": "Only You",
+        "year": 2019,
+        "score": 67,
+        "poster": "https://image.tmdb.org/t/p/w342/fFZUakJrWl5TZmDLKVBtDg9OxmU.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st81224",
+        "type": "show",
+        "title": "Bídníci",
+        "year": 2018,
+        "score": 78,
+        "poster": "https://image.tmdb.org/t/p/w342/vD5gUfFYEuYXwfOVJQjLIQTGs0s.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt428493",
+        "type": "movie",
+        "title": "Na konci světa",
+        "year": 2017,
+        "score": 76,
+        "poster": "https://image.tmdb.org/t/p/w342/hKJz8Moim43P1f1kGrM9Gh0c0rf.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt315664",
+        "type": "movie",
+        "title": "Božská Florence",
+        "year": 2016,
+        "score": 68,
+        "poster": "https://image.tmdb.org/t/p/w342/fc0vSYXLo8sEfDumLcoPwx36ZZs.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st65494",
+        "type": "show",
+        "title": "Koruna",
+        "year": 2016,
+        "score": 86,
+        "poster": "https://image.tmdb.org/t/p/w342/w4KniGpOo9fLBWbGhV8W6wXGXrj.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st66134",
+        "type": "show",
+        "title": "Durrellovi",
+        "year": 2016,
+        "score": 82,
+        "poster": "https://image.tmdb.org/t/p/w342/jyudqbAxERGCicd31G5FeIPCRVO.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt150689",
+        "type": "movie",
+        "title": "Popelka",
+        "year": 2015,
+        "score": 69,
+        "poster": "https://image.tmdb.org/t/p/w342/suuSzRtrgZAVuHAQQkLjR7WLJKC.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt271736",
+        "type": "movie",
+        "title": "The Program: Pád legendy",
+        "year": 2015,
+        "score": 65,
+        "poster": "https://image.tmdb.org/t/p/w342/pOBeyTTrwLSyFG2yuxfcFTU5FZz.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt316885",
+        "type": "movie",
+        "title": "Bridgend",
+        "year": 2015,
+        "score": 54,
+        "poster": "https://image.tmdb.org/t/p/w342/5mYC98zfbhJtC5Mso4rPBqMAQGv.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt270302",
+        "type": "movie",
+        "title": "The Riot Club",
+        "year": 2014,
+        "score": 60,
+        "poster": "https://image.tmdb.org/t/p/w342/3l5L1msfkTw8urXwKVmHQNPM7lC.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt277796",
+        "type": "movie",
+        "title": "Hide and Seek",
+        "year": 2014,
+        "score": 44,
+        "poster": "https://image.tmdb.org/t/p/w342/4MGtTJRYlqqf3oGRnuPPGIBnJa2.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st60574",
+        "type": "show",
+        "title": "Gangy z Birminghamu",
+        "year": 2013,
+        "score": 87,
+        "poster": "https://image.tmdb.org/t/p/w342/q5tUB3LY1FPgH0IDwtmw49bdR3t.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st46930",
+        "type": "show",
+        "title": "Ripper Street",
+        "year": 2012,
+        "score": 81,
+        "poster": "https://image.tmdb.org/t/p/w342/6w8yKYsA7RkuyauW224kBZQebFt.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p29411": {
     "name": "Ysé Tran",
     "img": "/jMzXJMButxzrtkAaaoJRhvMt9qn.jpg",
@@ -135544,70 +135516,6 @@
       }
     ]
   },
-  "p3514167": {
-    "name": "Sina Parvaneh",
-    "img": "/wGDwPyzJ5cxsMRMubwp5aHdN9IM.jpg",
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1254135",
-        "type": "movie",
-        "title": "13 dní, 13 nocí",
-        "year": 2025,
-        "score": 67,
-        "poster": "https://image.tmdb.org/t/p/w342/5vd6FSPNJSDLCYCdKqnKliMJLns.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1096846",
-        "type": "movie",
-        "title": "Reading Lolita in Tehran",
-        "year": 2024,
-        "score": 62,
-        "poster": "https://image.tmdb.org/t/p/w342/69WQXk3Omh0IKles3Pcmlhvo3En.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt1084066",
-        "type": "movie",
-        "title": "Tatami",
-        "year": 2024,
-        "score": 74,
-        "poster": "https://image.tmdb.org/t/p/w342/A9SUL6wPDGfjX6cCBal0SmUcT47.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt882569",
-        "type": "movie",
-        "title": "Guy Ritchie: Pouto",
-        "year": 2023,
-        "score": 75,
-        "poster": "https://image.tmdb.org/t/p/w342/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt889699",
-        "type": "movie",
-        "title": "Svatý pavouk",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
   "p1700784": {
     "name": "Mathilde Ollivier",
     "img": "/hLTH1hHRi7jrAbKcS1cwFMk7RNb.jpg",
@@ -140221,6 +140129,17 @@
     "deathday": null,
     "age": 43,
     "works": [
+      {
+        "id": "st337372",
+        "type": "show",
+        "title": "Eşref Tek",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "mt1169361",
         "type": "movie",
@@ -148800,6 +148719,17 @@
     "age": 35,
     "works": [
       {
+        "id": "st337372",
+        "type": "show",
+        "title": "Eşref Tek",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
         "id": "mt1352821",
         "type": "movie",
         "title": "Pravý gentleman",
@@ -153267,57 +153197,6 @@
         "year": 2000,
         "score": null,
         "poster": "https://image.tmdb.org/t/p/w342/nSaHfy7uRImrs1WG5jVsqxjzb74.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p5135061": {
-    "name": "Nomi Bodnia",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1295400",
-        "type": "movie",
-        "title": "Poslední Viking",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/52tvR7dG2IoNbc0p0HrRqWzJUYu.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p1429865": {
-    "name": "Susanne Breuning",
-    "img": "/vQBVOYTizkpA99psptneoZcMMaz.jpg",
-    "birthday": "1952-05-26",
-    "deathday": null,
-    "age": 74,
-    "works": [
-      {
-        "id": "mt1295400",
-        "type": "movie",
-        "title": "Poslední Viking",
-        "year": 2025,
-        "score": 71,
-        "poster": "https://image.tmdb.org/t/p/w342/52tvR7dG2IoNbc0p0HrRqWzJUYu.jpg",
-        "roles": [
-          "actor"
-        ]
-      },
-      {
-        "id": "mt15961",
-        "type": "movie",
-        "title": "Královská hra",
-        "year": 2004,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/h3hUu80dYIwusnnU9mYA7lrLIf.jpg",
         "roles": [
           "actor"
         ]
@@ -181337,6 +181216,37 @@
         "year": 2026,
         "score": 42,
         "poster": "https://image.tmdb.org/t/p/w342/glALx6QaIgw1u4joXsnfHTjWi6D.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p3122050": {
+    "name": "John Leader",
+    "img": "/861Sr9u3AhZX0UIeOj3UnTm3gcF.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1386315",
+        "type": "movie",
+        "title": "Běžkyně",
+        "year": 2026,
+        "score": 41,
+        "poster": "https://image.tmdb.org/t/p/w342/rlLvKV9puSo0vor2P7XKkkRUVzV.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt976581",
+        "type": "movie",
+        "title": "Femme",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/ys0tzA5J0qW2mfMlrzJJdvipbmN.jpg",
         "roles": [
           "actor"
         ]
@@ -216550,6 +216460,17 @@
     "deathday": null,
     "age": 56,
     "works": [
+      {
+        "id": "st224377",
+        "type": "show",
+        "title": "Harry Potter",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
       {
         "id": "st254514",
         "type": "show",
@@ -255069,6 +254990,92 @@
         "year": 1991,
         "score": 64,
         "poster": "https://image.tmdb.org/t/p/w342/wnAcBVWvcQzHQEqS8SXXX3YyHbA.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1218005": {
+    "name": "Mia Dillon",
+    "img": "/xtRF1lmE52zeBU6adUoSqRC3zsB.jpg",
+    "birthday": "1955-07-09",
+    "deathday": null,
+    "age": 71,
+    "works": [
+      {
+        "id": "mt555285",
+        "type": "movie",
+        "title": "To jsem já, Margaret!",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt595671",
+        "type": "movie",
+        "title": "Nikdy výjimečně někdy vždycky",
+        "year": 2020,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/7yiSyQhhjTFphhfCUcn05tCQxyG.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt390777",
+        "type": "movie",
+        "title": "Ordinary World",
+        "year": 2016,
+        "score": 55,
+        "poster": "https://image.tmdb.org/t/p/w342/mEJGrkLvo34nJDLjmLGIqb3SvPb.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt46503",
+        "type": "movie",
+        "title": "V lepší společnosti",
+        "year": 2010,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/3RM8SyB0yHanJbYeHdgi5eLv21C.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt16072",
+        "type": "movie",
+        "title": "Bohové a generálové",
+        "year": 2003,
+        "score": 62,
+        "poster": "https://image.tmdb.org/t/p/w342/cgTb9rFEgAi2hq8B5AUABZHX8I.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt20876",
+        "type": "movie",
+        "title": "A Shock to the System",
+        "year": 1990,
+        "score": 66,
+        "poster": "https://image.tmdb.org/t/p/w342/8V0zLIEuMQicvhoSPAXZTT39GYT.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt10466",
+        "type": "movie",
+        "title": "Dům za všechny peníze",
+        "year": 1986,
+        "score": 64,
+        "poster": "https://image.tmdb.org/t/p/w342/bohhidIi1WWU5NNYF9l5wLQu3Ii.jpg",
         "roles": [
           "actor"
         ]
@@ -319132,6 +319139,37 @@
         "year": 2015,
         "score": 73,
         "poster": "https://image.tmdb.org/t/p/w342/r4vlUB71HpHhwF8P0QmI3z7Y67v.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1454351": {
+    "name": "Lisa Velten Smith",
+    "img": "/hxwJ2YCGURke4dFJMK4vatWJLsY.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt814340",
+        "type": "movie",
+        "title": "Cha Cha Real Smooth",
+        "year": 2022,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/iUvoVhvwTlP8DofoqeIu7QAGLAe.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt635885",
+        "type": "movie",
+        "title": "Feast of the Seven Fishes",
+        "year": 2019,
+        "score": 70,
+        "poster": "https://image.tmdb.org/t/p/w342/fMHw1PC2nHMicGURcb6ORtc7Zqa.jpg",
         "roles": [
           "actor"
         ]
@@ -415923,60 +415961,40 @@
       }
     ]
   },
-  "p2656453": {
-    "name": "Robert Behnken",
-    "img": "/xVdDaykwOG9HicdZUEWuDep3Z1l.jpg",
-    "birthday": "1970-07-28",
-    "deathday": null,
-    "age": 56,
-    "works": [
-      {
-        "id": "mt950445",
-        "type": "movie",
-        "title": "Návrat do vesmíru",
-        "year": 2022,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3546320": {
-    "name": "Anna Menon",
+  "p5983051": {
+    "name": "Edward Kumiega",
     "img": null,
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt950445",
+        "id": "mt988046",
         "type": "movie",
-        "title": "Návrat do vesmíru",
+        "title": "Ta dívka z fotky",
         "year": 2022,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
         "roles": [
           "actor"
         ]
       }
     ]
   },
-  "p5047490": {
-    "name": "Anwar Kethia",
-    "img": null,
+  "p3603784": {
+    "name": "Dana Mackin",
+    "img": "/dHtH856EWWnh3JEMpaFBwbNr841.jpg",
     "birthday": null,
     "deathday": null,
     "age": null,
     "works": [
       {
-        "id": "mt889699",
+        "id": "mt988046",
         "type": "movie",
-        "title": "Svatý pavouk",
+        "title": "Ta dívka z fotky",
         "year": 2022,
         "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/yXos8VpLUKOXqhrMnUQ9Pp0uZcE.jpg",
+        "poster": "https://image.tmdb.org/t/p/w342/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
         "roles": [
           "actor"
         ]
@@ -416513,6 +416531,101 @@
       }
     ]
   },
+  "p1512134": {
+    "name": "Aidan Wojtak-Hissong",
+    "img": "/iAf7SNYAikqwl9VDtuFrEWkEycv.jpg",
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "st286709",
+        "type": "show",
+        "title": "The Westies",
+        "year": 2026,
+        "score": 72,
+        "poster": "https://image.tmdb.org/t/p/w342/6nNxw6SsbEtSpktVEGdoYDqPH7C.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st257534",
+        "type": "show",
+        "title": "Ďábel v přestrojení: John Wayne Gacy",
+        "year": 2025,
+        "score": 74,
+        "poster": "https://image.tmdb.org/t/p/w342/vsXSxLYsAq0VsjWIMRpQGorjLjh.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt555285",
+        "type": "movie",
+        "title": "To jsem já, Margaret!",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st90260",
+        "type": "show",
+        "title": "I Am Not Okay with This",
+        "year": 2020,
+        "score": 75,
+        "poster": "https://image.tmdb.org/t/p/w342/kf3yX0ILNlLJ42X3lX2iYJ3QRp6.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "st65784",
+        "type": "show",
+        "title": "Slasher",
+        "year": 2016,
+        "score": 68,
+        "poster": "https://image.tmdb.org/t/p/w342/A4j6zNyypLbsn0vJfrajlgNazc5.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt290637",
+        "type": "movie",
+        "title": "Brána temnoty",
+        "year": 2015,
+        "score": 52,
+        "poster": "https://image.tmdb.org/t/p/w342/34tgE41Ft3wzpSJnpwJRFdDg7oO.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p4019870": {
+    "name": "Samantha LeBrocq",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt555285",
+        "type": "movie",
+        "title": "To jsem já, Margaret!",
+        "year": 2023,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/yb6UB4WC3znlwU0L4AqMnjR9G9S.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p2401781": {
     "name": "Dmytro Vivchariuk",
     "img": "/rrPP7S0LkZfu4VvtROJwum7VgfG.jpg",
@@ -416527,126 +416640,6 @@
         "year": 2023,
         "score": 73,
         "poster": "https://image.tmdb.org/t/p/w342/cI0AbBDhKLIheGDVazO2gCtT6cx.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547463": {
-    "name": "Heiko Lange",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4328882": {
-    "name": "Anna Marciniszyn",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547474": {
-    "name": "Tomasz Piwko",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547485": {
-    "name": "Christian Willy",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p4547496": {
-    "name": "Halina Drzymota",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt467244",
-        "type": "movie",
-        "title": "Zóna zájmu",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQXpE78DmCzsvtkHI08xDBi4Doq.jpg",
-        "roles": [
-          "actor"
-        ]
-      }
-    ]
-  },
-  "p3724586": {
-    "name": "Maher El Hares",
-    "img": null,
-    "birthday": null,
-    "deathday": null,
-    "age": null,
-    "works": [
-      {
-        "id": "mt1016084",
-        "type": "movie",
-        "title": "Fenomén BlackBerry",
-        "year": 2023,
-        "score": 73,
-        "poster": "https://image.tmdb.org/t/p/w342/nQSvHZDuMlrZdm7ooMo8gb4CXhW.jpg",
         "roles": [
           "actor"
         ]
@@ -418068,6 +418061,57 @@
       }
     ]
   },
+  "p5135061": {
+    "name": "Nomi Bodnia",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1295400",
+        "type": "movie",
+        "title": "Poslední Viking",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/52tvR7dG2IoNbc0p0HrRqWzJUYu.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p1429865": {
+    "name": "Susanne Breuning",
+    "img": "/vQBVOYTizkpA99psptneoZcMMaz.jpg",
+    "birthday": "1952-05-26",
+    "deathday": null,
+    "age": 74,
+    "works": [
+      {
+        "id": "mt1295400",
+        "type": "movie",
+        "title": "Poslední Viking",
+        "year": 2025,
+        "score": 71,
+        "poster": "https://image.tmdb.org/t/p/w342/52tvR7dG2IoNbc0p0HrRqWzJUYu.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt15961",
+        "type": "movie",
+        "title": "Královská hra",
+        "year": 2004,
+        "score": 73,
+        "poster": "https://image.tmdb.org/t/p/w342/h3hUu80dYIwusnnU9mYA7lrLIf.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
   "p6489392": {
     "name": "Noah Pierre D.",
     "img": "/3U2ohaLhSitMXJqIT2Xo0702zVa.jpg",
@@ -418217,6 +418261,26 @@
         "year": 2026,
         "score": 80,
         "poster": "https://image.tmdb.org/t/p/w342/9qc5CzjnxGpjpuwVlIziVr7ODcL.jpg",
+        "roles": [
+          "actor"
+        ]
+      }
+    ]
+  },
+  "p6648221": {
+    "name": "Sarah Switzer",
+    "img": null,
+    "birthday": null,
+    "deathday": null,
+    "age": null,
+    "works": [
+      {
+        "id": "mt1241052",
+        "type": "movie",
+        "title": "Mouse",
+        "year": 2026,
+        "score": 79,
+        "poster": "https://image.tmdb.org/t/p/w342/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
         "roles": [
           "actor"
         ]
@@ -560623,6 +560687,17 @@
         "year": 2026,
         "score": 70,
         "poster": "https://image.tmdb.org/t/p/w342/2yKEYlPdizkJmDvE6IrB7JnxqeE.jpg",
+        "roles": [
+          "actor"
+        ]
+      },
+      {
+        "id": "mt1664241",
+        "type": "movie",
+        "title": "Lajna – konečně film!",
+        "year": 2026,
+        "score": null,
+        "poster": "https://image.tmdb.org/t/p/w342/wAt5NT6R28XlJNOtXejxBPD4Kc8.jpg",
         "roles": [
           "actor"
         ]
