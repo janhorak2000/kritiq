@@ -1,15 +1,6 @@
 {
   "movies": [
     {
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "date": "2026-11-03",
-      "score": 95,
-      "poster": "https://image.tmdb.org/t/p/w342/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
-      "tmdb_id": 1381071,
-      "imdb_id": "tt34384661"
-    },
-    {
       "title": "Frequency of Fear",
       "year": 2026,
       "date": "2026-11-05",
@@ -17,33 +8,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/aUAHtBalyuiMMu8dz2iJN90kYm6.jpg",
       "tmdb_id": 1570467,
       "imdb_id": "tt38789002"
-    },
-    {
-      "title": "Hershey",
-      "year": 2026,
-      "date": "2026-11-25",
-      "score": 89,
-      "poster": "https://image.tmdb.org/t/p/w342/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "tmdb_id": 1461490,
-      "imdb_id": "tt17055444"
-    },
-    {
-      "title": "Já, Rocky",
-      "year": 2026,
-      "date": "2026-11-06",
-      "score": 87,
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "tmdb_id": 1286656,
-      "imdb_id": "tt11995650"
-    },
-    {
-      "title": "Jimmy",
-      "year": 2026,
-      "date": "2026-11-06",
-      "score": 86,
-      "poster": "https://image.tmdb.org/t/p/w342/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
-      "tmdb_id": 1241478,
-      "imdb_id": "tt31179962"
     },
     {
       "title": "The Night Driver",
@@ -55,6 +19,15 @@
       "imdb_id": "tt14538056"
     },
     {
+      "title": "Scorpion",
+      "year": 2026,
+      "date": "2026-11-26",
+      "score": 83,
+      "poster": "https://image.tmdb.org/t/p/w342/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+      "tmdb_id": 1767284,
+      "imdb_id": "tt33473834"
+    },
+    {
       "title": "Ebenezer: Vánoční koleda",
       "year": 2026,
       "date": "2026-11-11",
@@ -64,13 +37,22 @@
       "imdb_id": "tt38773219"
     },
     {
-      "title": "Divoký kůň Devítka",
+      "title": "Tenzing",
       "year": 2026,
-      "date": "2026-10-30",
-      "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "tmdb_id": 891621,
-      "imdb_id": "tt15799564"
+      "date": "2026-10-09",
+      "score": 83,
+      "poster": "https://image.tmdb.org/t/p/w342/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
+      "tmdb_id": 1288069,
+      "imdb_id": "tt6262770"
+    },
+    {
+      "title": "Ve jménu jiného",
+      "year": 2026,
+      "date": "2026-12-11",
+      "score": 83,
+      "poster": "https://image.tmdb.org/t/p/w342/weldO9h8Xob6GiDnWLufo2EixAn.jpg",
+      "tmdb_id": 1623160,
+      "imdb_id": "tt38973703"
     },
     {
       "title": "Drummer Boy",
@@ -82,25 +64,34 @@
       "imdb_id": "tt10098420"
     },
     {
-      "title": "Josephine",
+      "title": "Divoký kůň Devítka",
       "year": 2026,
-      "date": "2026-11-19",
+      "date": "2026-10-30",
+      "score": 82,
+      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "tmdb_id": 891621,
+      "imdb_id": "tt15799564"
+    },
+    {
+      "title": "You Can't Leave",
+      "year": 2026,
+      "date": "2026-10-16",
+      "score": 82,
+      "poster": "https://image.tmdb.org/t/p/w342/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "tmdb_id": 1760638,
+      "imdb_id": "tt42192423"
+    },
+    {
+      "title": "Poslední večeře",
+      "year": 2026,
+      "date": "2026-11-18",
       "score": 80,
-      "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-      "tmdb_id": 1299329,
-      "imdb_id": "tt32321285"
+      "poster": "https://image.tmdb.org/t/p/w342/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
+      "tmdb_id": 1561834,
+      "imdb_id": "tt50016818"
     }
   ],
   "shows": [
-    {
-      "title": "The Blame",
-      "year": 2026,
-      "date": "2026-09-20",
-      "score": 87,
-      "poster": "https://image.tmdb.org/t/p/w342/5ZeHhMqi7tDTgKvfUdy9rs7VKUt.jpg",
-      "tmdb_id": 319851,
-      "imdb_id": "tt36857537"
-    },
     {
       "title": "逐玉",
       "year": 2026,
@@ -120,13 +111,13 @@
       "imdb_id": "tt39368345"
     },
     {
-      "title": "Rytíř Sedmi království",
+      "title": "The Blame",
       "year": 2026,
-      "date": "2026-01-18",
-      "score": 86,
-      "poster": "https://image.tmdb.org/t/p/w342/49HuUcsWajw6Ca3zc3xLARvm5Xm.jpg",
-      "tmdb_id": 224372,
-      "imdb_id": "tt27497448"
+      "date": "2026-09-20",
+      "score": 87,
+      "poster": "https://image.tmdb.org/t/p/w342/5ZeHhMqi7tDTgKvfUdy9rs7VKUt.jpg",
+      "tmdb_id": 319851,
+      "imdb_id": "tt36857537"
     },
     {
       "title": "Asia Express",
@@ -138,22 +129,13 @@
       "imdb_id": "tt39397693"
     },
     {
-      "title": "My vás naučíme",
+      "title": "Scrubs",
       "year": 2026,
-      "date": "2026-06-05",
-      "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/unR9jBLm0j13XgIqMg1pcAZt2a0.jpg",
-      "tmdb_id": 276161,
-      "imdb_id": "tt34809853"
-    },
-    {
-      "title": "Small Prophets",
-      "year": 2026,
-      "date": "2026-02-09",
+      "date": "2026-02-25",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/dwa5S9efdYhnxMBjUtRdrmlHT5e.jpg",
-      "tmdb_id": 312693,
-      "imdb_id": "tt38504111"
+      "poster": "https://image.tmdb.org/t/p/w342/leeW24aFnD9s44RwnaB3wSFLuqh.jpg",
+      "tmdb_id": 295778,
+      "imdb_id": "tt40197357"
     },
     {
       "title": "Svědectví",
@@ -165,6 +147,33 @@
       "imdb_id": "tt10970762"
     },
     {
+      "title": "Druhá světová válka s Tomem Hanksem",
+      "year": 2026,
+      "date": "2026-05-25",
+      "score": 81,
+      "poster": "https://image.tmdb.org/t/p/w342/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+      "tmdb_id": 316992,
+      "imdb_id": "tt40385200"
+    },
+    {
+      "title": "The Vampire Lestat",
+      "year": 2026,
+      "date": "2026-06-07",
+      "score": 80,
+      "poster": "https://image.tmdb.org/t/p/w342/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+      "tmdb_id": 323411,
+      "imdb_id": "tt43717420"
+    },
+    {
+      "title": "クラスで２番目に可愛い女の子と友だちになった",
+      "year": 2026,
+      "date": "2026-04-07",
+      "score": 80,
+      "poster": "https://image.tmdb.org/t/p/w342/8Y90sEn06eQTf1hZ8qd3CnV3IAp.jpg",
+      "tmdb_id": 290019,
+      "imdb_id": "tt37532971"
+    },
+    {
       "title": "Poloviční chlap",
       "year": 2026,
       "date": "2026-04-28",
@@ -172,25 +181,16 @@
       "poster": "https://image.tmdb.org/t/p/w342/gEB5aqQBbOKdk8ZqPvNcS8ezUI5.jpg",
       "tmdb_id": 257994,
       "imdb_id": "tt32767294"
-    },
-    {
-      "title": "氷の城壁",
-      "year": 2026,
-      "date": "2026-04-02",
-      "score": 80,
-      "poster": "https://image.tmdb.org/t/p/w342/spPKOGhjNrOZuCUoTOzg0Q05Mum.jpg",
-      "tmdb_id": 283428,
-      "imdb_id": "tt39123061"
     }
   ],
   "games": [
     {
-      "title": "Star Wars Zero Company",
+      "title": "Servant of the Lake",
       "year": 2026,
-      "date": "2026-08-27",
+      "date": "2026-08-13",
       "score": 86,
-      "poster": "https://media.rawg.io/media/resize/640/-/games/dae/dae6fd03dd5edbf15b193f20bec3cd58.jpg",
-      "rawg_id": 1002691
+      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
+      "rawg_id": 1019497
     },
     {
       "title": "Onimusha: Way Of The Sword",
@@ -201,12 +201,12 @@
       "rawg_id": 994600
     },
     {
-      "title": "Servant of the Lake",
+      "title": "Star Wars Zero Company",
       "year": 2026,
-      "date": "2026-08-13",
+      "date": "2026-08-27",
       "score": 86,
-      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
-      "rawg_id": 1019497
+      "poster": "https://media.rawg.io/media/resize/640/-/games/dae/dae6fd03dd5edbf15b193f20bec3cd58.jpg",
+      "rawg_id": 1002691
     },
     {
       "title": "S.T.A.L.K.E.R. 2: Cost of Hope",
@@ -217,12 +217,12 @@
       "rawg_id": 1018108
     },
     {
-      "title": "The Blood Of Dawnwalker",
+      "title": "Mortal Shell II",
       "year": 2026,
-      "date": "2026-09-03",
-      "score": 83,
-      "poster": "https://media.rawg.io/media/resize/640/-/games/319/319d18680fd0233e0ff724f234c97d17.jpg",
-      "rawg_id": 996046
+      "date": "2026-08-20",
+      "score": 84,
+      "poster": "https://media.rawg.io/media/resize/640/-/games/c86/c8696c763ec825c6e4d49efbf2635a26.jpg",
+      "rawg_id": 1004515
     },
     {
       "title": "The Sinking City 2",
