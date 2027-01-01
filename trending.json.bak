@@ -1,6 +1,15 @@
 {
   "movies": [
     {
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "date": "2026-11-03",
+      "score": 95,
+      "poster": "https://image.tmdb.org/t/p/w342/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
+      "tmdb_id": 1381071,
+      "imdb_id": "tt34384661"
+    },
+    {
       "title": "Frequency of Fear",
       "year": 2026,
       "date": "2026-11-05",
@@ -10,13 +19,31 @@
       "imdb_id": "tt38789002"
     },
     {
-      "title": "The Night Driver",
+      "title": "Neskutečná máma",
       "year": 2026,
-      "date": "2026-10-06",
-      "score": 84,
-      "poster": "https://image.tmdb.org/t/p/w342/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
-      "tmdb_id": 1547905,
-      "imdb_id": "tt14538056"
+      "date": "2026-10-07",
+      "score": 91,
+      "poster": "https://image.tmdb.org/t/p/w342/wC63aSSosgURJpfDLadm4gbDpxd.jpg",
+      "tmdb_id": 1400837,
+      "imdb_id": "tt36586020"
+    },
+    {
+      "title": "Ghost Soldier",
+      "year": 2026,
+      "date": "2026-11-06",
+      "score": 90,
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "tmdb_id": 1562642,
+      "imdb_id": "tt38686316"
+    },
+    {
+      "title": "Rolling Loud: Bez zábran",
+      "year": 2026,
+      "date": "2026-10-02",
+      "score": 87,
+      "poster": "https://image.tmdb.org/t/p/w342/8NMYWNLrwLuiNgRKfuWNhzBH9pO.jpg",
+      "tmdb_id": 1336166,
+      "imdb_id": "tt33184695"
     },
     {
       "title": "Scorpion",
@@ -28,58 +55,22 @@
       "imdb_id": "tt33473834"
     },
     {
-      "title": "Ebenezer: Vánoční koleda",
+      "title": "Další (ne)zdary Cliffa Boothe",
       "year": 2026,
-      "date": "2026-11-11",
-      "score": 83,
-      "poster": "https://image.tmdb.org/t/p/w342/wbTHJ5VzOjEq02PYHkLAL7yhhBn.jpg",
-      "tmdb_id": 1567605,
-      "imdb_id": "tt38773219"
-    },
-    {
-      "title": "Tenzing",
-      "year": 2026,
-      "date": "2026-10-09",
-      "score": 83,
-      "poster": "https://image.tmdb.org/t/p/w342/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
-      "tmdb_id": 1288069,
-      "imdb_id": "tt6262770"
-    },
-    {
-      "title": "Ve jménu jiného",
-      "year": 2026,
-      "date": "2026-12-11",
-      "score": 83,
-      "poster": "https://image.tmdb.org/t/p/w342/weldO9h8Xob6GiDnWLufo2EixAn.jpg",
-      "tmdb_id": 1623160,
-      "imdb_id": "tt38973703"
-    },
-    {
-      "title": "Drummer Boy",
-      "year": 2026,
-      "date": "2026-11-05",
+      "date": "2026-11-24",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "tmdb_id": 1697911,
-      "imdb_id": "tt10098420"
+      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "tmdb_id": 1457866,
+      "imdb_id": "tt36408401"
     },
     {
-      "title": "Divoký kůň Devítka",
+      "title": "Madden",
       "year": 2026,
-      "date": "2026-10-30",
-      "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "tmdb_id": 891621,
-      "imdb_id": "tt15799564"
-    },
-    {
-      "title": "You Can't Leave",
-      "year": 2026,
-      "date": "2026-10-16",
-      "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
-      "tmdb_id": 1760638,
-      "imdb_id": "tt42192423"
+      "date": "2026-11-18",
+      "score": 81,
+      "poster": "https://image.tmdb.org/t/p/w342/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "tmdb_id": 1131943,
+      "imdb_id": "tt24818230"
     },
     {
       "title": "Poslední večeře",
@@ -89,18 +80,18 @@
       "poster": "https://image.tmdb.org/t/p/w342/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
       "tmdb_id": 1561834,
       "imdb_id": "tt50016818"
+    },
+    {
+      "title": "Josephine",
+      "year": 2026,
+      "date": "2026-11-19",
+      "score": 80,
+      "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "tmdb_id": 1299329,
+      "imdb_id": "tt32321285"
     }
   ],
   "shows": [
-    {
-      "title": "逐玉",
-      "year": 2026,
-      "date": "2026-03-06",
-      "score": 87,
-      "poster": "https://image.tmdb.org/t/p/w342/cYV1cn51qeu7aLqMUrSsmPe1QNo.jpg",
-      "tmdb_id": 279388,
-      "imdb_id": "tt35316225"
-    },
     {
       "title": "포핸즈",
       "year": 2026,
@@ -120,22 +111,31 @@
       "imdb_id": "tt36857537"
     },
     {
-      "title": "Asia Express",
+      "title": "とんがり帽子のアトリエ",
       "year": 2026,
-      "date": "2026-02-22",
-      "score": 85,
-      "poster": "https://image.tmdb.org/t/p/w342/8gZK6u3iZUfKJiYrJcCa8Na7d6N.jpg",
-      "tmdb_id": 314910,
-      "imdb_id": "tt39397693"
+      "date": "2026-04-06",
+      "score": 84,
+      "poster": "https://image.tmdb.org/t/p/w342/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
+      "tmdb_id": 196950,
+      "imdb_id": "tt32550889"
     },
     {
-      "title": "Scrubs",
+      "title": "My vás naučíme",
       "year": 2026,
-      "date": "2026-02-25",
+      "date": "2026-06-05",
+      "score": 84,
+      "poster": "https://image.tmdb.org/t/p/w342/unR9jBLm0j13XgIqMg1pcAZt2a0.jpg",
+      "tmdb_id": 276161,
+      "imdb_id": "tt34809853"
+    },
+    {
+      "title": "Ranč Duttonových",
+      "year": 2026,
+      "date": "2026-05-15",
       "score": 82,
-      "poster": "https://image.tmdb.org/t/p/w342/leeW24aFnD9s44RwnaB3wSFLuqh.jpg",
-      "tmdb_id": 295778,
-      "imdb_id": "tt40197357"
+      "poster": "https://image.tmdb.org/t/p/w342/szh9GIeSy3WLYAP5YsTgGpDto0B.jpg",
+      "tmdb_id": 299167,
+      "imdb_id": "tt34991493"
     },
     {
       "title": "Svědectví",
@@ -147,13 +147,13 @@
       "imdb_id": "tt10970762"
     },
     {
-      "title": "Druhá světová válka s Tomem Hanksem",
+      "title": "Scrubs",
       "year": 2026,
-      "date": "2026-05-25",
-      "score": 81,
-      "poster": "https://image.tmdb.org/t/p/w342/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
-      "tmdb_id": 316992,
-      "imdb_id": "tt40385200"
+      "date": "2026-02-25",
+      "score": 82,
+      "poster": "https://image.tmdb.org/t/p/w342/leeW24aFnD9s44RwnaB3wSFLuqh.jpg",
+      "tmdb_id": 295778,
+      "imdb_id": "tt40197357"
     },
     {
       "title": "The Vampire Lestat",
@@ -185,14 +185,6 @@
   ],
   "games": [
     {
-      "title": "Servant of the Lake",
-      "year": 2026,
-      "date": "2026-08-13",
-      "score": 86,
-      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/169/16983887be1563167b019c82be65cebe.jpg",
-      "rawg_id": 1019497
-    },
-    {
       "title": "Onimusha: Way Of The Sword",
       "year": 2026,
       "date": "2026-09-04",
@@ -209,20 +201,20 @@
       "rawg_id": 1002691
     },
     {
-      "title": "S.T.A.L.K.E.R. 2: Cost of Hope",
+      "title": "The Blood Of Dawnwalker",
       "year": 2026,
-      "date": "2026-08-20",
-      "score": 85,
-      "poster": "https://media.rawg.io/media/resize/640/-/screenshots/dfd/dfd84af21deeef2b53d2781023e484bc.jpg",
-      "rawg_id": 1018108
+      "date": "2026-09-03",
+      "score": 83,
+      "poster": "https://media.rawg.io/media/resize/640/-/games/319/319d18680fd0233e0ff724f234c97d17.jpg",
+      "rawg_id": 996046
     },
     {
-      "title": "Mortal Shell II",
+      "title": "Resonance: A Plague Tale Legacy",
       "year": 2026,
-      "date": "2026-08-20",
-      "score": 84,
-      "poster": "https://media.rawg.io/media/resize/640/-/games/c86/c8696c763ec825c6e4d49efbf2635a26.jpg",
-      "rawg_id": 1004515
+      "date": "2026-08-27",
+      "score": 80,
+      "poster": "https://media.rawg.io/media/resize/640/-/games/c55/c55cc53bdf3cc4ee6f0a39f3c8b1dca7.jpg",
+      "rawg_id": 1004520
     },
     {
       "title": "The Sinking City 2",
@@ -247,6 +239,14 @@
       "score": 77,
       "poster": "https://media.rawg.io/media/resize/640/-/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
       "rawg_id": 972995
+    },
+    {
+      "title": "Prince of Persia: The Sands of Time Remake",
+      "year": 2026,
+      "date": "2026-12-31",
+      "score": 77,
+      "poster": "https://media.rawg.io/media/resize/640/-/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
+      "rawg_id": 490430
     },
     {
       "title": "Enshrouded",
@@ -283,11 +283,11 @@
       "imdb_id": "tt37316163"
     },
     "game": {
-      "title": "Path of Exile 2",
+      "title": "Prince of Persia: The Sands of Time Remake",
       "year": 2026,
-      "score": 71,
-      "backdrop": "https://media.rawg.io/media/resize/640/-/screenshots/2b4/2b433e4c466a4bfa4cc0723a2f9b5cb5.jpg",
-      "rawg_id": 391403
+      "score": 77,
+      "backdrop": "https://media.rawg.io/media/resize/640/-/screenshots/27e/27eda6606d4c7a763ab0352319f6c601.jpg",
+      "rawg_id": 490430
     }
   }
 }
